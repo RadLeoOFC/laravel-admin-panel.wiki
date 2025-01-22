@@ -49,6 +49,7 @@ CREATE TABLE users (
 - **Description:** Adds a new user to the users table.
 - **Screenshot:** The table content after inserting the data.
 
+![The table content after inserting the data](https://github.com/RadLeoOFC/images/blob/main/task2/INSERT%20INTO%20users%201.jpg?raw=true)
 
 
 ***
