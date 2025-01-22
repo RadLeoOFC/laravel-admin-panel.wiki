@@ -136,6 +136,8 @@ DB_PASSWORD=secret
 
 ![.env file changes](https://github.com/RadLeoOFC/images/blob/main/task2/screenshot2.jpg?raw=true)
 
+![Laravel Database changed](https://github.com/RadLeoOFC/images/blob/main/task2/screenshot3.jpg?raw=true)
+
 
 ***
 
