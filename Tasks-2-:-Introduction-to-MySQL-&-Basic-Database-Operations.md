@@ -98,6 +98,8 @@ To view all data in the users table after performing operations like INSERT, UPD
 
 ![Warning for the Command DELETE FROM users](https://github.com/RadLeoOFC/images/blob/main/task2/Warning%20for%20the%20Command%20DELETE%20FROM%20users.jpg?raw=true)
 
+![Table content after the update query](https://github.com/RadLeoOFC/images/blob/main/task2/Table%20content%20after%20the%20update%20query.jpg?raw=true)
+
 ***
 
 ***
