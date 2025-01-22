@@ -7,10 +7,7 @@
 - **Description:** Creates the intern_db database to store project data.
 - **Screenshot:** Execution of the command and list of databases (SHOW DATABASES;).
 
-
-
-
-
+![Execution of the command and list of databases (SHOW DATABASES;)](https://github.com/RadLeoOFC/images/blob/main/task2/screenshot1.jpg?raw=true)
 
 
 ***
