@@ -51,6 +51,7 @@ CREATE TABLE users (
 
 ![The table content after inserting the data](https://github.com/RadLeoOFC/images/blob/main/task2/INSERT%20INTO%20users%201.jpg?raw=true)
 
+![The table content after inserting the data](https://github.com/RadLeoOFC/images/blob/main/task2/INSERT%20INTO%20users%202.jpg?raw=true)
 
 ***
 
