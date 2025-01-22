@@ -18,6 +18,7 @@
 
 - **Description:** Sets intern_db as the active database for operations.
 - **Screenshot:** Confirmation of the active database.
+
 ![Sets intern_db as the active database for operations](https://github.com/RadLeoOFC/images/blob/main/task2/USE%20intern_db.jpg?raw=true)
 
 ***
@@ -34,7 +35,9 @@ CREATE TABLE users (
 ```
 - **Description:** Creates a users table with columns for id, name, email, and created_at.
 - **Screenshot:** Table structure displayed using DESCRIBE users.
+
 ![CREATE TABLE users](https://github.com/RadLeoOFC/images/blob/main/task2/CREATE%20TABLE%20users.jpg?raw=true)
+
 ![Table structure displayed using DESCRIBE users](https://github.com/RadLeoOFC/images/blob/main/task2/CREATE%20TABLE%20users%202.jpg?raw=true)
 
 
