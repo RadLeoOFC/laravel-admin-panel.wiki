@@ -47,7 +47,7 @@ CREATE TABLE users (
 `INSERT INTO users (name, email) VALUES ('John Doe', 'john@example.com');`
 
 - **Description:** Adds a new user to the users table.
-- **Screenshot:** The table content after inserting the data (SELECT * FROM users).
+- **Screenshot:** The table content after inserting the data.
 
 
 
