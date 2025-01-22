@@ -79,7 +79,7 @@ To view all data in the users table after performing operations like INSERT, UPD
 `UPDATE users SET name = 'Jane Doe' WHERE email = 'john@example.com';`
 
 - **Description:** Updates the `name `of the user with the `email john@example.com` to `Jane Doe`.
-- **Screenshot:** Table content before and after the update query.
+- **Screenshot:** Table content after the update query.
 
 ![Table content after the update query](https://github.com/RadLeoOFC/images/blob/main/task2/UPDATE%20users%20SET%20name.jpg?raw=true)
 
