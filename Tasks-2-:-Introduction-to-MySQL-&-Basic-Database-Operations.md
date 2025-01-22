@@ -94,6 +94,7 @@ To view all data in the users table after performing operations like INSERT, UPD
 - **Description:** Deletes the user with the email `john@example.com` from the users table.
 - **Screenshot:** Table content before and after the delete query.
 
+![Table content before  update query](https://github.com/RadLeoOFC/images/blob/main/task2/Table%20content%20before%20%20update%20query.jpg?raw=true)
 
 ***
 
