@@ -18,8 +18,7 @@
 
 - **Description:** Sets intern_db as the active database for operations.
 - **Screenshot:** Confirmation of the active database.
-
-
+![Sets intern_db as the active database for operations](https://github.com/RadLeoOFC/images/blob/main/task2/USE%20intern_db.jpg?raw=true)
 
 ***
 
