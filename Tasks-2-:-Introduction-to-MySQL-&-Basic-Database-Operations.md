@@ -59,6 +59,13 @@ CREATE TABLE users (
 
 `SELECT * FROM users;`
 
+The command retrieves all rows and all columns from the users table.
+- SELECT: Retrieves data.
+- *: Selects all columns.
+- FROM users: Specifies the table.
+**Use Case:**
+To view all data in the users table after performing operations like INSERT, UPDATE, or DELETE.
+
 - **Description:** Retrieves all records from the `users `table.
 - **Screenshot:** Table content displaying all rows after the query.
 
