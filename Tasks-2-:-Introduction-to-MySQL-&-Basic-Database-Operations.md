@@ -83,6 +83,7 @@ To view all data in the users table after performing operations like INSERT, UPD
 
 ![Table content after the update query](https://github.com/RadLeoOFC/images/blob/main/task2/UPDATE%20users%20SET%20name.jpg?raw=true)
 
+![Table content after the update query](https://github.com/RadLeoOFC/images/blob/main/task2/UPDATE%20users%20SET%20name%202.jpg?raw=true)
 
 ***
 
