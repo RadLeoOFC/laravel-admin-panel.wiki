@@ -100,6 +100,8 @@ To view all data in the users table after performing operations like INSERT, UPD
 
 ![Table content after the update query](https://github.com/RadLeoOFC/images/blob/main/task2/Table%20content%20after%20the%20update%20query.jpg?raw=true)
 
+![Table content after the update query](https://github.com/RadLeoOFC/images/blob/main/task2/Table%20content%20after%20the%20update%20query%202.jpg?raw=true)
+
 ***
 
 ***
