@@ -123,6 +123,7 @@ DB_PASSWORD=secret
 - **Description:** Configures Laravel to connect to the intern_db MySQL database using the specified credentials.
 - **Screenshot:** The `.env `file with updated database credentials (sensitive data like passwords should to be blurred).
 
+![Laravel Database Configuration](https://github.com/RadLeoOFC/images/blob/main/task2/Laravel%20Database%20Configuration.jpg?raw=true)
 
 ***
 
