@@ -32,10 +32,9 @@ CREATE TABLE users (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 ```
-
 - **Description:** Creates a users table with columns for id, name, email, and created_at.
 - **Screenshot:** Table structure displayed using DESCRIBE users.
-
+![CREATE TABLE users](https://github.com/RadLeoOFC/images/blob/main/task2/CREATE%20TABLE%20users.jpg?raw=true)
 
 
 
