@@ -171,4 +171,71 @@ public function up()
 
 ***
 
+***
+
+
+## 4. Push Changes to GitHub
+
+### Adding and Committing Changes
+
+`git add .`
+
+`git commit -m "Added products table migration"`
+
+- **Description:** Stages all changes and commits them to the local Git repository with a clear commit message.
+- **Screenshot:** Terminal output of `git statu`s and `git commit` commands showing successful staging and commit.
+
+
+***
+
+### Pushing Changes to the Remote Repository
+
+`git push`
+
+- **Description:** Pushes the committed changes to the remote repository on GitHub.
+- **Screenshot:** Terminal output confirming that the changes were successfully pushed to the remote repository.
+
+***
+
+***
+
+
+## 5. Best Practices
+
+### 1. Use snake_case for Table and Column Names
+Consistently naming tables and columns in lowercase with underscores (e.g., users, order_items) enhances readability and ensures compatibility across various database systems.
+This naming convention is widely accepted and avoids conflicts that may arise due to case sensitivity in certain databases.
+
+**Examples:**
+- **Tables**: `products`, `user_profiles`
+- **Columns**: `first_name`, `created_at`
+
+### 2. Keep Migrations Atomic
+- Each migration should be limited to a single, specific change. For instance:
+  - Creating one table.
+  - Adding a single column to an existing table.
+  - Removing or modifying one specific database feature.
+- This approach simplifies debugging and makes it easier to identify the source of an issue if a migration fails.
+- Atomic migrations also allow for smoother rollback operations without affecting unrelated database changes.
+
+### 3. Write Clear Commit Messages
+- Commit messages should provide a brief and descriptive summary of the changes made, helping others (and future developers) quickly understand the purpose of the commit.
+- Use a simple structure for commit messages:
+  - Title: A concise description of the change (e.g., "Added products table migration").
+  - Optional Details: Additional context or explanation if necessary (e.g., "Added columns for name, price, and description.").
+- Clear commit messages improve version control transparency and make collaboration within teams more effective.
+
+
+***
+
+## Conclusion
+The task provided basic knowledge of working with MySQL and integrating it with Laravel, focusing on fundamental database operations and migrations.
+
+1. Learned basic SQL commands for managing databases and tables.
+2. Configured Laravel to connect to MySQL using the .env file.
+3. Applied migrations to create and manage database tables.
+
+These skills serve as a starting point for further exploration of database management and Laravel development.
+
+_Task completed by Radislav Lebedev_
 
