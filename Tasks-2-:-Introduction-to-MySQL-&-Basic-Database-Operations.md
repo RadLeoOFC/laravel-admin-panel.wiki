@@ -123,6 +123,7 @@ DB_PASSWORD=secret
 - **Description:** Configures Laravel to connect to the intern_db MySQL database using the specified credentials.
 - **Screenshot:** The `.env `file with updated database credentials (sensitive data like passwords should to be blurred).
 
+![.env file changes](https://github.com/RadLeoOFC/images/blob/main/task2/screenshot2.jpg?raw=true)
 
 
 ***
@@ -133,6 +134,7 @@ DB_PASSWORD=secret
 
 - **Description:** Verifies Laravel's connection to the database by running the default migrations.
 - **Screenshot:** Terminal output showing the success or errors of the migration command.
+
 
 
 
