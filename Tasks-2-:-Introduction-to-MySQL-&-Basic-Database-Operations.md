@@ -158,8 +158,9 @@ DB_PASSWORD=secret
 `php artisan make:migration create_products_table --create=products`
 
 - **Description:** Generates a new migration file to create the `products `table.
-- **Screenshot:** Display the generated migration file in the `database/migrations` directory.
+- **Screenshot:** The generated migration file in the `database/migrations` directory.
 
+![The generated migration file in the database/migrations directory](https://github.com/RadLeoOFC/images/blob/main/task2/The%20generated%20migration%20file%20in%20the%20database_migrations%20directory1.jpg?raw=true)
 
 ***
 
