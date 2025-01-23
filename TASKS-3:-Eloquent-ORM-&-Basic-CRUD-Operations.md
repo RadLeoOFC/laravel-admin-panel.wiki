@@ -71,6 +71,8 @@ public function index() {
 }
 ```
 
+![public function index()](https://github.com/RadLeoOFC/images/blob/main/task3/productscontroller1.jpg?raw=true)
+
 ***
 
 `create()` and `store()`:** Show a form and save a product**
@@ -90,6 +92,8 @@ public function store(Request $request) {
     return redirect()->route('products.index')->with('success', 'Product created successfully!');
 }
 ```
+
+
 
 ***
 
