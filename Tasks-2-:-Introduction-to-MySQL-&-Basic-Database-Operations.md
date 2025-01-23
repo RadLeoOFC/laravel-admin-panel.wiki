@@ -230,8 +230,6 @@ public function up()
 
 ![Terminal output confirming that the changes were successfully pushed to the remote repository.](https://github.com/RadLeoOFC/images/blob/main/task2/Terminal%20output%20confirming%20that%20the%20changes%20were%20successfully%20pushed%20to%20the%20remote%20repository..jpg?raw=true)
 
-![master had recent pushes 5 minutes ago](https://github.com/RadLeoOFC/images/blob/main/task2/master%20had%20recent%20pushes%205%20minutes%20ago.jpg?raw=true)
-
 ***
 
 ***
