@@ -19,6 +19,8 @@ Eloquent ORM in Laravel is used to interact with database tables using models. I
 
 `protected $fillable = ['name', 'price', 'description'];`
 
+![Product model](https://github.com/RadLeoOFC/images/blob/main/task3/productmodel.jpg?raw=true)
+
 ### Timestamps
 - Eloquent automatically manages created_at and updated_at columns. To disable this functionality:
 
