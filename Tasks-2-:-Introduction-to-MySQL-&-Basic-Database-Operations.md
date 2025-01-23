@@ -196,6 +196,7 @@ public function up()
 - **Description:** Applies the migration, creating the `products` table in the database.
 - **Screenshot:** Terminal output of the migration command and the `products`table visible in the database (e.g., MySQL Workbench or phpMyAdmin).
 
+![Terminal output of the migration command and the productstable visible in the database](https://github.com/RadLeoOFC/images/blob/main/task2/Terminal%20output%20of%20the%20migration%20command%20and%20the%20productstable%20visible%20in%20the%20database.jpg?raw=true)
 
 ***
 
