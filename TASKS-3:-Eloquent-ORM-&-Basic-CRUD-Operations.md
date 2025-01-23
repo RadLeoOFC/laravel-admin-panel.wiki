@@ -126,6 +126,8 @@ public function destroy(Product $product) {
 }
 ```
 
+![public function destroy()](https://github.com/RadLeoOFC/images/blob/main/task3/public%20function%20destroy.jpg?raw=true)
+
 ***
 
 ***
