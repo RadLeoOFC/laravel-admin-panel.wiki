@@ -221,10 +221,14 @@ public function up()
 
 ### Pushing Changes to the Remote Repository
 
+`git push --set-upstream origin master`
+
 `git push`
 
 - **Description:** Pushes the committed changes to the remote repository on GitHub.
 - **Screenshot:** Terminal output confirming that the changes were successfully pushed to the remote repository.
+
+![Terminal output confirming that the changes were successfully pushed to the remote repository.](https://github.com/RadLeoOFC/images/blob/main/task2/Terminal%20output%20confirming%20that%20the%20changes%20were%20successfully%20pushed%20to%20the%20remote%20repository..jpg?raw=true)
 
 ***
 
