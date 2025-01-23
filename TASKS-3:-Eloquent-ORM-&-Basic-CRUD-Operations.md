@@ -41,6 +41,8 @@ To define a resourceful route for the ProductController:
 
 `Route::resource('products', ProductController::class);`
 
+![routes](https://github.com/RadLeoOFC/images/blob/main/task3/Route.jpg?raw=true)
+
 ### Generated Routes
 
 The `Route::resource` statement creates the following routes automatically:
