@@ -215,6 +215,7 @@ public function up()
 - **Description:** Stages all changes and commits them to the local Git repository with a clear commit message.
 - **Screenshot:** Terminal output of `git statu`s and `git commit` commands showing successful staging and commit.
 
+![Terminal output of git status and git commit commands showing successful staging and commit](https://github.com/RadLeoOFC/images/blob/main/task2/Terminal%20output%20of%20git%20status%20and%20git%20commit%20commands.jpg?raw=true)
 
 ***
 
