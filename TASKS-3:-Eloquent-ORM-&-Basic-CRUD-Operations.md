@@ -140,8 +140,13 @@ public function destroy(Product $product) {
 **1. Generating a model and controller:**
 ```
 php artisan make:model Product
+
+![make model Products](https://github.com/RadLeoOFC/images/blob/main/task3/phpartisanmakemodel.jpg?raw=true)
+
 php artisan make:controller ProductController
 ```
+![php artisan controller](https://github.com/RadLeoOFC/images/blob/main/task3/phpartisancontroler.jpg?raw=true)
+
 
 ###2. Running migrations:
 
