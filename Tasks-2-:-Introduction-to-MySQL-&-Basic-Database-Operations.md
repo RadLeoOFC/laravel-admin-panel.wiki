@@ -186,6 +186,7 @@ public function up()
   - `timestamps`: created_at and updated_at fields.
 - **Screenshot:** Display the content of the migration file.
 
+![The generated migration file in the database/migrations directory](https://github.com/RadLeoOFC/images/blob/main/task2/The%20generated%20migration%20file%20in%20the%20database_migrations%20directory3.jpg?raw=true)
 
 ***
 
