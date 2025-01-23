@@ -146,11 +146,18 @@ DB_PASSWORD=secret
 
 ## 3. Introduction to Migrations
 
+### Laravel default migration
+
+- **Description:** Locate the create_users_table.php file in the database/migrations directory
+- **Screenshot:** A screenshot of the database/migrations directory showing the create_users_table.php file.
+
+![The users migration file](https://github.com/RadLeoOFC/images/blob/main/task2/The%20users%20migration%20file.jpg?raw=true)
+
 ### Generating a Migration for the products Table
 
 `php artisan make:migration create_products_table --create=products`
 
-- **Description: **Generates a new migration file to create the `products `table.
+- **Description:** Generates a new migration file to create the `products `table.
 - **Screenshot:** Display the generated migration file in the `database/migrations` directory.
 
 
