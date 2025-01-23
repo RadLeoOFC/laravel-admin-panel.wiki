@@ -141,8 +141,6 @@ public function destroy(Product $product) {
 ```
 php artisan make:model Product
 
-![make model Products](https://github.com/RadLeoOFC/images/blob/main/task3/phpartisanmakemodel.jpg?raw=true)
-
 php artisan make:controller ProductController
 ```
 ![php artisan controller](https://github.com/RadLeoOFC/images/blob/main/task3/phpartisancontroler.jpg?raw=true)
