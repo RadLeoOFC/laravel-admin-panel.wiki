@@ -186,9 +186,9 @@ php artisan make:controller ProductController
 
 ![](https://raw.githubusercontent.com/RadLeoOFC/images/cd32c47a333c50140ed343ba38d5a6889740bb6f/task3/photo_2025-01-24_03-33-18.jpg)
 
-### - There are errors in displaying the products list due to incorrect namespace detection and autoloading issues.
-### - It is necessary to verify the composer.json file, clear caches, and ensure proper namespaces are configured in models and controllers.
-### - Planned actions include running composer dump-autoload, clearing Laravel caches, and verifying the directory structure and routes.
+## There are errors in displaying the products list due to incorrect namespace detection and autoloading issues.
+## It is necessary to verify the composer.json file, clear caches, and ensure proper namespaces are configured in models and controllers.
+## Planned actions include running composer dump-autoload, clearing Laravel caches, and verifying the directory structure and routes.
 
 ***
 
