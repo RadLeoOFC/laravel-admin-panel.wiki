@@ -166,11 +166,20 @@ php artisan make:controller ProductController
 > Product List (Index Page)
 > A page displaying all products:
 
+![index.blade.jpg](https://github.com/RadLeoOFC/images/blob/main/task3/index.blade.jpg?raw=true)
+
+
 > Product Creation Form (Create Page)
 > A page to create a new product:
 
+![create.blade.jpg](https://github.com/RadLeoOFC/images/blob/main/task3/create.blade.jpg?raw=true)
+
+
+
 > Edit Product Form (Edit Page)
 > A page to edit an existing product:
+
+![edit.blade.jpg](https://github.com/RadLeoOFC/images/blob/main/task3/edit.blade.jpg?raw=true)
 
 > Success Messages
 > Messages confirming successful operations such as creation, update, or deletion:
