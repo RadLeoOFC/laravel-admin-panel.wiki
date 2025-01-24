@@ -156,6 +156,10 @@ php artisan make:controller ProductController
 
 `php artisan serve`
 
+![Starting the Laravel application img](https://github.com/RadLeoOFC/images/blob/main/task3/Starting%20the%20Laravel%20application.jpg?raw=true)
+
+![The Laravel application ](https://github.com/RadLeoOFC/images/blob/main/task3/Starting%20the%20Laravel%20application%201.jpg?raw=true)
+
 ***
 
 ### Screenshots of CRUD Operations
