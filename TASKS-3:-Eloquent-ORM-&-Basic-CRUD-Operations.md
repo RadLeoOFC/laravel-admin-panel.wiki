@@ -146,9 +146,11 @@ php artisan make:controller ProductController
 ![php artisan controller](https://github.com/RadLeoOFC/images/blob/main/task3/phpartisancontroler.jpg?raw=true)
 
 
-###2. Running migrations:
+### 2. Running migrations:
 
 `php artisan migrate`
+
+![Running migrations](https://raw.githubusercontent.com/RadLeoOFC/images/b842555abfb467556e14dcb75d2c92f7eb7a9895/task3/Running%20migrations.jpg)
 
 ### 3. Starting the Laravel application:
 
