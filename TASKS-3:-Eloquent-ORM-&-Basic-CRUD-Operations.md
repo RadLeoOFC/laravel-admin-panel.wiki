@@ -182,7 +182,7 @@ php artisan make:controller ProductController
 ![edit.blade.jpg](https://github.com/RadLeoOFC/images/blob/main/task3/edit.blade.jpg?raw=true)
 
 
-![](https://raw.githubusercontent.com/RadLeoOFC/images/cd32c47a333c50140ed343ba38d5a6889740bb6f/task3/photo_2025-01-24_03-32-45.jpg)
+![main page of the project products](https://github.com/RadLeoOFC/images/blob/main/task3/products%20%D0%B2%D1%81%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%BD%D0%BE.jpg?raw=true)
 
 ![](https://raw.githubusercontent.com/RadLeoOFC/images/cd32c47a333c50140ed343ba38d5a6889740bb6f/task3/photo_2025-01-24_03-33-18.jpg)
 
