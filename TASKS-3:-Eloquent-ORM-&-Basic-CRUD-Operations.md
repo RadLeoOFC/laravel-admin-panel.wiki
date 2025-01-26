@@ -283,6 +283,10 @@ php artisan make:controller ProductController
 
 ![index blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/index.blade.jpg?raw=true)
 
+- http://127.0.0.1:8000/products:
+
+![main page of the project products](https://github.com/RadLeoOFC/images/blob/main/task3/products%20%D0%B2%D1%81%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%BD%D0%BE.jpg?raw=true)
+
 ***
 
 **Product Creation Form (Create Page)**
