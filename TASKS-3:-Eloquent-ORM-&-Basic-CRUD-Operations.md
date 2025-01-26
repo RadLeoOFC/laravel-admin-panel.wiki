@@ -316,6 +316,10 @@ php artisan make:controller ProductController
 
 ![edit blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/edit.blade.jpg?raw=true)
 
+- _http://127.0.0.1:8000/products/1/edit_
+
+![Edit product form](https://github.com/RadLeoOFC/images/blob/main/task3/Edit%20product%20in%20work.jpg?raw=true)
+
 
 ***
 
