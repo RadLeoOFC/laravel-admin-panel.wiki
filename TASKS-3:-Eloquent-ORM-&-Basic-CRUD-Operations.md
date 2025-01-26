@@ -297,6 +297,10 @@ php artisan make:controller ProductController
 
 ![create blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/createblade.jpg?raw=true)
 
+- http://127.0.0.1:8000/products/create
+
+![products input name, price and description](https://github.com/RadLeoOFC/images/blob/main/task3/products%20input.jpg?raw=true)
+
 
 ***
 
