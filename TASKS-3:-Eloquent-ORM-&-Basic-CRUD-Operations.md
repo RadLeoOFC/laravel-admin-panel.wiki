@@ -50,8 +50,6 @@ Now the model will use product_id as the primary key.
 
 ### Mass Assignment Protection
 
-#### Mass Assignment
-
 - Mass assignment is a way to create or update multiple fields in a table at once. For example, here's how to create a product by passing it all the data (title, price and description) at once:
 
 ```php
