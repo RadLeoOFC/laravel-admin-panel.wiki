@@ -81,10 +81,31 @@ Now, if someone tries to mass-assign anything outside of these fields, Laravel w
 ![Product model](https://github.com/RadLeoOFC/images/blob/main/task3/productmodel.jpg?raw=true)
 
 ### Timestamps
-- Eloquent automatically manages created_at and updated_at columns. To disable this functionality:
+
+In Laravel, two special fields are automatically added to database tables:
+
+    `created_at` — stores the date and time when a record is created.
+    `updated_at` — stores the date and time when a record is last updated.
+
+Eloquent automatically manages `created_at` and `updated_at` columns. To disable this functionality:
 
 `public $timestamps = false;`
 
+If these fields are not needed in a table, the functionality can be disabled by setting the $timestamps property in the model:
+
+```php
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Product extends Model
+{
+    public $timestamps = false; // Disables timestamps
+}
+```
+When timestamps are enabled, they are automatically updated whenever a record is created or modified.
 
 ***
 
