@@ -119,10 +119,10 @@ use Illuminate\Database\Eloquent\Model;
 
 class Product extends Model
 {
-    protected $table = 'products'; // Таблица для модели
-    protected $primaryKey = 'id';  // Первичный ключ
-    public $timestamps = true;    // Использовать временные метки
-    protected $fillable = ['name', 'price', 'description']; // Разрешённые для массового присвоения поля
+    protected $table = 'products'; // Table associated with the model
+    protected $primaryKey = 'id';  // Primary key
+    public $timestamps = true;    // Use timestamps
+    protected $fillable = ['name', 'price', 'description']; // Fields allowed for mass assignment
 }
 ```
 
