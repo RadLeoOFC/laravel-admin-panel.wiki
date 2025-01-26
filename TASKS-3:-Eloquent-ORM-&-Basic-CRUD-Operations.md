@@ -71,7 +71,7 @@ public function index() {
 }
 ```
 
-![Product controller function index](https://github.com/RadLeoOFC/images/blob/main/task3/productscontroller1.jpg?raw=true)
+![Product controller function index()](https://github.com/RadLeoOFC/images/blob/main/task3/productscontroller1.jpg?raw=true)
 
 ***
 
