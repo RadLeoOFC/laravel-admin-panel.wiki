@@ -128,11 +128,11 @@ class Product extends Model
 
 ### Summary:
 
-- Eloquent automatically links a model to a table, but this can be customized if needed.
-- Use $table to specify a different table name.
-- Use $primaryKey if a non-standard primary key is used.
-- Use $fillable to protect against mass assignment vulnerabilities.
-- Disable $timestamps if timestamps are not required.
+- **Eloquent** automatically links a model to a table, but this can be customized if needed.
+- Use `$table` to specify a different table name.
+- Use `$primaryKey` if a non-standard primary key is used.
+- Use `$fillable` to protect against mass assignment vulnerabilities.
+- Disable `$timestamps` if timestamps are not required.
 
 These features simplify database operations and help ensure the code remains secure!
 
