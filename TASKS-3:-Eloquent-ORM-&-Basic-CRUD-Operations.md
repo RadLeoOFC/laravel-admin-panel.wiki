@@ -273,6 +273,7 @@ php artisan make:controller ProductController
 
 ### Screenshots of CRUD Operations
 > Product List (Index Page)
+> resources/views/products/index.blade.php
 > A page displaying all products:
 
 ![index blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/index.blade.jpg?raw=true)
