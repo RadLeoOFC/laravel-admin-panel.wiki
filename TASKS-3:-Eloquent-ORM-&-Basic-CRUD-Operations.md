@@ -9,6 +9,22 @@ Eloquent ORM in Laravel is used to interact with database tables using models. I
 
 `protected $table = 'custom_table_name';`
 
+If the table name doesn't follow this convention (e.g., the table is named shop_items instead of products), you can explicitly define which table the model should use. To do this, add the $table property to your model:
+
+```php
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Product extends Model
+{
+    protected $table = 'shop_items'; // Specify the exact table name
+}
+```
+Now, the Product model will interact with the shop_items table.
+
 ### Primary Key
 - The default primary key column in Eloquent is `id`. To specify a custom primary key column:
 
