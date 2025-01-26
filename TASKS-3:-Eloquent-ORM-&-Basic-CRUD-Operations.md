@@ -166,21 +166,21 @@ php artisan make:controller ProductController
 > Product List (Index Page)
 > A page displaying all products:
 
-![indwx blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/index.blade.jpg?raw=true)
+![index blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/index.blade.jpg?raw=true)
 
 
 > Product Creation Form (Create Page)
 > A page to create a new product:
 
-![create.blade.jpg](https://github.com/RadLeoOFC/images/blob/main/task3/create.blade.jpg?raw=true)
+![create blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/createblade.jpg?raw=true)
 
 
 
 > Edit Product Form (Edit Page)
 > A page to edit an existing product:
 
-![edit.blade.jpg](https://github.com/RadLeoOFC/images/blob/main/task3/edit.blade.jpg?raw=true)
 
+![edit blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/edit.blade.jpg?raw=true)
 
 ![main page of the project products](https://github.com/RadLeoOFC/images/blob/main/task3/products%20%D0%B2%D1%81%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%BD%D0%BE.jpg?raw=true)
 
