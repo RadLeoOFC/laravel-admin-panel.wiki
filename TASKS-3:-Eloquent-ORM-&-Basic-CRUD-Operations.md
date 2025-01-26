@@ -26,9 +26,27 @@ class Product extends Model
 Now, the Product model will interact with the shop_items table.
 
 ### Primary Key
-- The default primary key column in Eloquent is `id`. To specify a custom primary key column:
+
+- A primary key is a unique identifier for a record in a table. The default primary key column in Eloquent is `id`.  However, if the table uses a different column, we can specify it in the model using the $primaryKey property. 
 
 `protected $primaryKey = 'custom_id';`
+
+To specify a custom primary key column (e.g., product_id):
+
+```php
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Product extends Model
+{
+    protected $primaryKey = 'product_id'; // Specify the name of the primary key column
+}
+```
+Now the model will use product_id as the primary key.
+
 
 ### Mass Assignment Protection
 - To safeguard against mass assignment vulnerabilities, Eloquent uses the `$fillable` property:
