@@ -166,7 +166,7 @@ php artisan make:controller ProductController
 > Product List (Index Page)
 > A page displaying all products:
 
-![index.blade.jpg](https://github.com/RadLeoOFC/images/blob/main/task3/index.blade.jpg?raw=true)
+![indwx blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/index.blade.jpg?raw=true)
 
 
 > Product Creation Form (Create Page)
