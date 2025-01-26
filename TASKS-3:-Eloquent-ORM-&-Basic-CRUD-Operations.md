@@ -49,9 +49,36 @@ Now the model will use product_id as the primary key.
 
 
 ### Mass Assignment Protection
-- To safeguard against mass assignment vulnerabilities, Eloquent uses the `$fillable` property:
+
+#### Mass Assignment
+
+- Mass assignment is a way to create or update multiple fields in a table at once. For example, here's how to create a product by passing it all the data (title, price and description) at once:
+
+```php
+Product::create([
+    'name' => 'Laptop',
+    'price' => 1500,
+    'description' => 'High-performance laptop'
+]);
+```
+- Without protection, an attacker could attempt to assign values to hidden or sensitive fields in your table (e.g., is_admin, password, user_id, etc.). To prevent this, Laravel requires you to explicitly specify which fields are allowed for mass assignment. To safeguard against mass assignment vulnerabilities, Eloquent uses the `$fillable` property:
 
 `protected $fillable = ['name', 'price', 'description'];`
+
+```php
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Product extends Model
+{
+    protected $fillable = ['name', 'price', 'description']; // Allow only these fields
+}
+```
+
+Now, if someone tries to mass-assign anything outside of these fields, Laravel will block the operation.
 
 ![Product model](https://github.com/RadLeoOFC/images/blob/main/task3/productmodel.jpg?raw=true)
 
