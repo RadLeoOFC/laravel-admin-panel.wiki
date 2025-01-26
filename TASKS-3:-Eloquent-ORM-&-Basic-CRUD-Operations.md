@@ -107,6 +107,35 @@ class Product extends Model
 ```
 When timestamps are enabled, they are automatically updated whenever a record is created or modified.
 
+### An example of a complete model:
+
+```php
+
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Product extends Model
+{
+    protected $table = 'products'; // Таблица для модели
+    protected $primaryKey = 'id';  // Первичный ключ
+    public $timestamps = true;    // Использовать временные метки
+    protected $fillable = ['name', 'price', 'description']; // Разрешённые для массового присвоения поля
+}
+```
+
+### Summary:
+
+- Eloquent automatically links a model to a table, but this can be customized if needed.
+- Use $table to specify a different table name.
+- Use $primaryKey if a non-standard primary key is used.
+- Use $fillable to protect against mass assignment vulnerabilities.
+- Disable $timestamps if timestamps are not required.
+
+These features simplify database operations and help ensure the code remains secure!
+
 ***
 
 ***
