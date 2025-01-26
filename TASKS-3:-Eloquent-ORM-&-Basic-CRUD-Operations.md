@@ -322,6 +322,10 @@ php artisan make:controller ProductController
 
 
 ***
+### Delete products
+
+![Delete products](https://github.com/RadLeoOFC/images/blob/main/task3/Delete%20product.jpg?raw=true)
+***
 
 ***
 
