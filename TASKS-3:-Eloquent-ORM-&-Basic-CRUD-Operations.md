@@ -277,13 +277,13 @@ php artisan make:controller ProductController
 
 **Product List (Index Page)**
 
-- resources/views/products/index.blade.php
+- _resources/views/products/index.blade.php_
 
 - A page displaying all products:
 
 ![index blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/index.blade.jpg?raw=true)
 
-- http://127.0.0.1:8000/products:
+- _http://127.0.0.1:8000/products:_
 
 ![main page of the project products](https://github.com/RadLeoOFC/images/blob/main/task3/products%20%D0%B2%D1%81%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%BD%D0%BE.jpg?raw=true)
 
@@ -293,13 +293,13 @@ php artisan make:controller ProductController
 
 **Product Creation Form (Create Page)**
 
-- resources/views/products/create.blade.php
+- _resources/views/products/create.blade.php_
 
 - A page to create a new product:
 
 ![create blade html file](https://github.com/RadLeoOFC/images/blob/main/task3/createblade.jpg?raw=true)
 
-- http://127.0.0.1:8000/products/create
+- _http://127.0.0.1:8000/products/create_
 
 ![products input name, price and description](https://github.com/RadLeoOFC/images/blob/main/task3/products%20input.jpg?raw=true)
 
@@ -309,7 +309,7 @@ php artisan make:controller ProductController
 
 **Edit Product Form (Edit Page)**
 
-- resources/views/products/edit.blade.php
+-_ resources/views/products/edit.blade.php_
 
 - A page to edit an existing product:
 
