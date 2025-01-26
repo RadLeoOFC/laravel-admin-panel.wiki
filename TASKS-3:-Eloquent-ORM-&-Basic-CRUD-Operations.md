@@ -93,7 +93,7 @@ public function store(Request $request) {
 }
 ```
 
-![public functions create() and store()](https://github.com/RadLeoOFC/images/blob/main/task3/productscontroller2.jpg?raw=true)
+![Product Controller functions create() and store()](https://github.com/RadLeoOFC/images/blob/main/task3/products%20controller%20functions%20edit%20and%20store.jpg?raw=true)
 
 ***
 
