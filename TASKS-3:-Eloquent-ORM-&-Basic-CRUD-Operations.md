@@ -301,6 +301,7 @@ php artisan make:controller ProductController
 
 ![products input name, price and description](https://github.com/RadLeoOFC/images/blob/main/task3/products%20input.jpg?raw=true)
 
+![Product creation](https://github.com/RadLeoOFC/images/blob/main/task3/Create%20product%20in%20work.jpg?raw=true)
 
 ***
 
