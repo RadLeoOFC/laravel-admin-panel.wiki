@@ -41,6 +41,8 @@ File Name: vite_compilation.png
 Description (EN): Successful Vite compilation of frontend assets.
 Описание (RU): Успешная компиляция фронтенд-ресурсов через Vite.
 
+![Successful Vite copilation](https://github.com/RadLeoOFC/images/blob/main/task5/succesful%20vite%20installation.jpg?raw=true)
+
 
 ***
 
