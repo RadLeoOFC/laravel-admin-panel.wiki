@@ -59,7 +59,7 @@ Schema::table('products', function (Blueprint $table) {
     $table->foreignId('category_id')->nullable()->constrained('categories')->onDelete('cascade');
 });
 ```
-**- Executed the migration:**
+- **Executed the migration:**
 
 `php artisan migrate`
 
