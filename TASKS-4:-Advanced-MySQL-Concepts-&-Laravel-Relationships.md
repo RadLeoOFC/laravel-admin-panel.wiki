@@ -9,10 +9,9 @@ The goal of this task was to implement a `categories` table and establish a "one
 
 - **Created a migration with the command:** 
 
-  ```bash
-  php artisan make:migration create_categories_table --create=categories
-```
-- Added the following structure to the up method of the migration:
+`php artisan make:migration create_categories_table --create=categories`
+
+- **Added the following structure to the up method of the migration:**
 
 ```php
 Schema::create('categories', function (Blueprint $table) {
