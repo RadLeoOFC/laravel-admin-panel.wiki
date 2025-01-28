@@ -17,7 +17,7 @@ php artisan breeze:install
 - Chose not to include dark mode for simplicity.
 - Confirmed the usage of Pest for testing (default choice).
 
-_Successful installation of Laravel Breeze._
+_Successful installation of Laravel Breeze_
 
 ![instalation of Breese](https://github.com/RadLeoOFC/images/blob/main/task5/start%20instalation%20of%20breese.jpg?raw=true)
 
@@ -76,7 +76,7 @@ _Login page displayed correctly for user authentication_
 - Created `resources/views/layouts/admin.blade.php` for the admin panel layout.
 - Added navigation and styled it using Tailwind CSS.
 
-_Initial layout of the admin panel with navigation and styling._
+_Initial layout of the admin panel with navigation and styling_
 
 ![Admin panel layout](https://github.com/RadLeoOFC/images/blob/main/task5/admin%20panel%20in%20web.jpg?raw=true)
 
