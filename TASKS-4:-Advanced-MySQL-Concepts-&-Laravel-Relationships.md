@@ -152,17 +152,19 @@ public function store(Request $request)
 
 ### Screenshots:
 
-**7. Product creation/edit form with dropdown.**
+- **Product creation/edit form with dropdown.**
 
-English: This screenshot shows the product creation/edit form with a dropdown for category selection.
+This screenshot shows the product creation/edit form with a dropdown for category selection.
 
-Russian: Этот скриншот показывает форму создания/редактирования продукта с выпадающим списком для выбора категории.
+![Product creation/edit form with dropdown](https://github.com/RadLeoOFC/images/blob/main/task4/Create%20product%20form%20with%20dropping%20list.jpg?raw=true)
 
-**8. Controller's create method.**
+***
 
-English: This screenshot shows the create method in the controller, which loads categories for the form.
+- **Controller's create method.**
 
-Russian: Этот скриншот показывает метод create в контроллере, который загружает категории для формы.
+This screenshot shows the create method in the controller, which loads categories for the form.
+
+![Controller's create method](https://github.com/RadLeoOFC/images/blob/main/task4/Controller's%20create%20method.jpg?raw=true)
 
 
 ***
