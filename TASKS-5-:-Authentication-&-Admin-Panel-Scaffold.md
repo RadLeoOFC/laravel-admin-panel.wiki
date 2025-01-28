@@ -85,6 +85,8 @@ Description (EN): Login page displayed correctly for user authentication.
 
 Описание (RU): Страница входа отображается корректно для аутентификации пользователя.
 
+![log in page](https://github.com/RadLeoOFC/images/blob/main/task5/The%20user%20need%20to%20log%20in.jpg?raw=true)
+
 ***
 
 ***
