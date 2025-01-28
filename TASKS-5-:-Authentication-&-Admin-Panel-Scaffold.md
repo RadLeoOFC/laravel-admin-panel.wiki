@@ -104,6 +104,8 @@ Description (EN): Initial layout of the admin panel with navigation and styling.
 
 Описание (RU): Начальный макет админ-панели с навигацией и стилями.
 
+![Admin panel layout](https://github.com/RadLeoOFC/images/blob/main/task5/admin%20panel%20in%20web.jpg?raw=true)
+
 ***
 
 ### 6. Route Protection
