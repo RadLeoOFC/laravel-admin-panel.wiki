@@ -118,7 +118,7 @@ Russian: Этот скриншот показывает метод products в �
 ***
 ## 2.4 Updating CRUD Forms
 
-**- Added a dropdown for selecting categories in the product creation/edit form:**
+- **Added a dropdown for selecting categories in the product creation/edit form:**
 
 ```php
 <label for="category_id">Category</label>
