@@ -184,11 +184,11 @@ Schema::table('products', function (Blueprint $table) {
 
 ### Screenshots:
 
-9. Migration file add_index_to_category_id_on_products_table.
+- **Migration file add_index_to_category_id_on_products_table.**
 
-English: This screenshot shows the migration file that adds an index to the category_id column in the products table.
+This screenshot shows the migration file that adds an index to the category_id column in the products table.
 
-Russian: Этот скриншот показывает файл миграции, добавляющий индекс на колонку category_id в таблице products.
+![2025_01_27_091442_add_category_id_to_products_table](https://github.com/RadLeoOFC/images/blob/main/task4/unite%20table.jpg?raw=true)
 
 ***
 ***
