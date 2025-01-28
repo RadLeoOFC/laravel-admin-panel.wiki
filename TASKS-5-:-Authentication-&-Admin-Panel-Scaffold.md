@@ -50,8 +50,11 @@ _Successful Vite compilation_
    - _Migration status showing that authentication tables have been successfully created_
 ![Migration status showing that authentication tables have been successfully created](https://github.com/RadLeoOFC/images/blob/main/task5/php%20artisan%20migrate%20status.jpg?raw=true)
 
-   - _Output of php artisan migrate showing that all migrations have already been applied_
+   - _Screenshot of the users table structure, showing authentication-related fields_
 ![Output of php artisan migrate showing that all migrations have already been applied](https://github.com/RadLeoOFC/images/blob/main/task5/Output%20of%20php%20artisan%20migrate%20showing%20that%20all%20migrations%20have%20already%20been%20applied.jpg?raw=true)
+
+   - _Output of php artisan migrate showing that all migrations have already been applied_
+![Output of php artisan migrate showing that all migrations have already been applied](https://github.com/RadLeoOFC/images/blob/main/task5/Output%20of%20php%20artisan%20migrate%20showing%20that%20all%20migrations%20have%20already%20been%20applied%201.jpg?raw=true)
 
 ***
 
