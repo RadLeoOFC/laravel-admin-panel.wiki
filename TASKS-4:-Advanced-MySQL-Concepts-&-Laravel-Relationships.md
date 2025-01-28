@@ -169,7 +169,7 @@ Russian: Этот скриншот показывает метод create в к�
 
 ***
 ## 2.5 Adding Indexing
-**- Created a migration:**
+- **Created a migration:**
 `php artisan make:migration add_index_to_category_id_on_products_table --table=products`
 
 - **Added an index to the category_id column:**
