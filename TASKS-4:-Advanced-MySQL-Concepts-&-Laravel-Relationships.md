@@ -7,7 +7,7 @@ The goal of this task was to implement a `categories` table and establish a "one
 
 ### **2.1 Creating the `categories` Table**
 
-**- Created a migration with the command:  **
+- **Created a migration with the command:** 
 
   ```bash
   php artisan make:migration create_categories_table --create=categories
@@ -21,7 +21,7 @@ Schema::create('categories', function (Blueprint $table) {
     $table->timestamps(); // created_at and updated_at columns
 });
 ```
-**- Executed the migration:**
+- **Executed the migration:**
 
 `php artisan migrate`
 
@@ -48,11 +48,11 @@ Russian: Скриншот таблицы `categories `в базе данных �
 
 ## 2.2 Adding Foreign Key to products Table
 
-**- Created a migration:**
+- **Created a migration:**
 
 `php artisan make:migration add_category_id_to_products_table --table=products`
 
-**- Added a foreign key in the `up` method:**
+- **Added a foreign key in the `up` method:**
 
 ```php
 Schema::table('products', function (Blueprint $table) {
@@ -83,14 +83,14 @@ Russian: Скриншот таблицы products с добавленным ст
 ***
 ## 2.3 Defining Relationships in Models
 
-**- In the `Product.php` model, added the `category` method:**
+- **In the `Product.php` model, added the `category` method:**
 ```php
 public function category()
 {
     return $this->belongsTo(Category::class);
 }
 ```
-**- In the `Category.php` model, added the `products` method:**
+- **In the `Category.php` model, added the `products` method:**
 ```php
 public function products()
 {
@@ -128,7 +128,7 @@ Russian: Этот скриншот показывает метод products в �
     @endforeach
 </select>
 ```
-**- Loaded categories in the controller:**
+- **Loaded categories in the controller:**
 ```php
 public function create()
 {
@@ -137,7 +137,7 @@ public function create()
 }
 ```
 
-**- Ensured category_id is saved during product creation:**
+- **Ensured category_id is saved during product creation:**
 ```php
 public function store(Request $request)
 {
@@ -172,13 +172,13 @@ Russian: Этот скриншот показывает метод create в к�
 **- Created a migration:**
 `php artisan make:migration add_index_to_category_id_on_products_table --table=products`
 
-**- Added an index to the category_id column:**
+- **Added an index to the category_id column:**
 ```php
 Schema::table('products', function (Blueprint $table) {
     $table->index('category_id');
 });
 ```
-**- Executed the migration:**
+- **Executed the migration:**
 
 `php artisan migrate`
 
