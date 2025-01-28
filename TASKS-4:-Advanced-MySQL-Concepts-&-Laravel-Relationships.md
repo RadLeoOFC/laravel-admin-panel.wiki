@@ -94,17 +94,17 @@ public function products()
 
 ### Screenshots:
 
-**5. Product.php with category method.**
+**Product.php with category method.**
 
-English: This screenshot shows the category method in the Product model, representing the belongsTo relationship.
+This screenshot shows the category method in the Product model, representing the belongsTo relationship.
 
-Russian: Этот скриншот показывает метод category в модели Product, представляющий связь belongsTo.
+![Product.php with category method](https://github.com/RadLeoOFC/images/blob/main/task4/Product.php%20with%20category%20method.jpg?raw=true)
 
 **6. Category.php with products method.**
 
-English: This screenshot shows the products method in the Category model, representing the hasMany relationship.
+This screenshot shows the products method in the Category model, representing the hasMany relationship.
 
-Russian: Этот скриншот показывает метод products в модели Category, представляющий связь hasMany.
+![Category.php with products method](https://github.com/RadLeoOFC/images/blob/main/task4/Category.php%20with%20products%20method.jpg?raw=true)
 
 
 ***
