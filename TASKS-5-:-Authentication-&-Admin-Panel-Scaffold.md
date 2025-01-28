@@ -22,7 +22,6 @@ _Successful installation of Laravel Breeze_
 ![instalation of Breese](https://github.com/RadLeoOFC/images/blob/main/task5/start%20instalation%20of%20breese.jpg?raw=true)
 
 ***
-***
 
 ### 2. Setting Up Frontend Dependencies
 
@@ -40,7 +39,6 @@ _Successful Vite compilation_
 
 ***
 
-***
 ### 3. Database Migration for Authentication
 
 - Ran migrations to create necessary tables (users, password_resets, etc.):
@@ -49,8 +47,6 @@ _Successful Vite compilation_
 
 - Verified tables are created without errors.
 
-
-***
 
 ***
 
@@ -66,8 +62,6 @@ _Successful Vite compilation_
 _Login page displayed correctly for user authentication_
 
 ![log in page](https://github.com/RadLeoOFC/images/blob/main/task5/The%20user%20need%20to%20log%20in.jpg?raw=true)
-
-***
 
 ***
 
@@ -100,7 +94,6 @@ _Access denied message for unauthenticated users_
 
 
 ***
-***
 
 ### 7. GitHub Commit
 
@@ -121,7 +114,6 @@ _Successful commit and push to GitHub repository_
 ![Successful push on github](https://github.com/RadLeoOFC/images/blob/main/task5/succesful%20push%20on%20githab.jpg?raw=true)
 
 
-***
 ***
 
 ## Conclusion
