@@ -26,7 +26,7 @@ Schema::create('categories', function (Blueprint $table) {
 
 ### **Screenshots:**
 
-**Migration file `create_categories_table`.**
+- **Migration file `create_categories_table`.**
 
 This screenshot shows the migration file that creates the `categories `table.
 
@@ -34,7 +34,7 @@ This screenshot shows the migration file that creates the `categories `table.
 
 ***
 
-**Database `categories `table (phpMyAdmin).**
+- **Database `categories `table (phpMyAdmin).**
 
 Screenshot of the `categories` table in the database after migration.
 ![categories table in phpmyAdmin](https://github.com/RadLeoOFC/images/blob/main/task4/categories%20table%20in%20phpmyAdmin.jpg?raw=true)
@@ -62,11 +62,13 @@ Schema::table('products', function (Blueprint $table) {
 
 ### Screenshots:
 
-** Migration add_category_id_to_products_table.**
+- ** Migration add_category_id_to_products_table.**
 
 ![php artisan migrate](https://github.com/RadLeoOFC/images/blob/main/task4/php%20artisan%20migrate.jpg?raw=true)
 
-**Database products table with category_id (phpMyAdmin).**
+***
+
+- **Database products table with category_id (phpMyAdmin).**
 
 Screenshot of the products table with the added category_id column.
 
@@ -94,13 +96,15 @@ public function products()
 
 ### Screenshots:
 
-**Product.php with category method.**
+- **Product.php with category method.**
 
 This screenshot shows the category method in the Product model, representing the belongsTo relationship.
 
 ![Product.php with category method](https://github.com/RadLeoOFC/images/blob/main/task4/Product.php%20with%20category%20method.jpg?raw=true)
 
-**6. Category.php with products method.**
+***
+
+- **Category.php with products method.**
 
 This screenshot shows the products method in the Category model, representing the hasMany relationship.
 
