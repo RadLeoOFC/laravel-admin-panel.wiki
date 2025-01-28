@@ -37,7 +37,7 @@ This screenshot shows the migration file that creates the `categories `table.
 **Database `categories `table (phpMyAdmin).**
 
 Screenshot of the `categories` table in the database after migration.
-![Database products table with category_id](https://github.com/RadLeoOFC/images/blob/main/task4/Database%20products%20table%20with%20category_id.jpg?raw=true)
+![categories table in phpmyAdmin](https://github.com/RadLeoOFC/images/blob/main/task4/categories%20table%20in%20phpmyAdmin.jpg?raw=true)
 
 ***
 
