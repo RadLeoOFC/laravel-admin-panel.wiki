@@ -154,6 +154,8 @@ Description (EN): Successful commit and push to GitHub repository.
 
 Описание (RU): Успешный коммит и отправка изменений в репозиторий GitHub.
 
+![Successful push on github](https://github.com/RadLeoOFC/images/blob/main/task5/succesful%20push%20on%20githab.jpg?raw=true)
+
 
 ***
 ***
