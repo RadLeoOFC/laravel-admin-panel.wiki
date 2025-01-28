@@ -65,8 +65,6 @@ _Successful Vite compilation_
 
 _Login page displayed correctly for user authentication_
 
-Описание (RU): Страница входа отображается корректно для аутентификации пользователя.
-
 ![log in page](https://github.com/RadLeoOFC/images/blob/main/task5/The%20user%20need%20to%20log%20in.jpg?raw=true)
 
 ***
@@ -96,13 +94,7 @@ Route::middleware(['auth'])->group(function () {
 ```
 - Confirmed that unauthorized users are redirected to the login page.
 
-### Screenshot 6:
-
-File Name: access_denied.png
-
-Description (EN): Access denied message for unauthenticated users.
-
-Описание (RU): Сообщение об отказе в доступе для неаутентифицированных пользователей.
+_Access denied message for unauthenticated users_
 
 ![Acess denied messege of unauthenticated users](https://github.com/RadLeoOFC/images/blob/main/task5/The%20user%20trying%20to%20enter%20without%20registration%20but%20falled.jpg?raw=true)
 
@@ -124,11 +116,7 @@ Description (EN): Access denied message for unauthenticated users.
 
 ### Screenshot 7:
 
-File Name: github_commit.png
-
-Description (EN): Successful commit and push to GitHub repository.
-
-Описание (RU): Успешный коммит и отправка изменений в репозиторий GitHub.
+_Successful commit and push to GitHub repository_
 
 ![Successful push on github](https://github.com/RadLeoOFC/images/blob/main/task5/succesful%20push%20on%20githab.jpg?raw=true)
 
