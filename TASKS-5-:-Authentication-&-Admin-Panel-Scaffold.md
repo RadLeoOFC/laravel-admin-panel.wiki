@@ -13,16 +13,13 @@ Set up basic user authentication in Laravel and scaffold an admin panel layout u
 composer require laravel/breeze --dev
 php artisan breeze:install
 ```
-![instalation of Breese](https://github.com/RadLeoOFC/images/blob/main/task5/start%20instalation%20of%20breese.jpg?raw=true)
-
 - Selected Blade with Alpine as the preferred stack.
 - Chose not to include dark mode for simplicity.
 - Confirmed the usage of Pest for testing (default choice).
 
-### Screenshot 1:
-File Name: breeze_installation.png
-Description (EN): Successful installation of Laravel Breeze.
-Описание (RU): Успешная установка Laravel Breeze.
+_Successful installation of Laravel Breeze._
+
+![instalation of Breese](https://github.com/RadLeoOFC/images/blob/main/task5/start%20instalation%20of%20breese.jpg?raw=true)
 
 ***
 ***
@@ -35,11 +32,8 @@ Description (EN): Successful installation of Laravel Breeze.
 
 - Confirmed that Vite successfully compiled CSS and JS.
 
-### Screenshot 2:
 
-File Name: vite_compilation.png
-Description (EN): Successful Vite compilation of frontend assets.
-Описание (RU): Успешная компиляция фронтенд-ресурсов через Vite.
+_Successful Vite compilation_
 
 ![Successful Vite copilation](https://github.com/RadLeoOFC/images/blob/main/task5/succesful%20vite%20installation.jpg?raw=true)
 
@@ -54,14 +48,6 @@ Description (EN): Successful Vite compilation of frontend assets.
 `php artisan migrate`
 
 - Verified tables are created without errors.
-
-### Screenshot 3:
-
-File Name: migration_status.png
-
-Description (EN): Migration status showing successful creation of authentication tables.
-
-Описание (RU): Статус миграций с успешным созданием таблиц аутентификации.
 
 
 ***
