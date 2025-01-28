@@ -63,11 +63,7 @@ _Successful Vite compilation_
 
 - Verified user is redirected to `/dashboard` upon login.
 
-### Screenshot 4:
-
-File Name: auth_login_page.png
-
-Description (EN): Login page displayed correctly for user authentication.
+_Login page displayed correctly for user authentication_
 
 Описание (RU): Страница входа отображается корректно для аутентификации пользователя.
 
@@ -82,13 +78,7 @@ Description (EN): Login page displayed correctly for user authentication.
 - Created `resources/views/layouts/admin.blade.php` for the admin panel layout.
 - Added navigation and styled it using Tailwind CSS.
 
-### Screenshot 5:
-
-File Name: admin_panel_layout.png
-
-Description (EN): Initial layout of the admin panel with navigation and styling.
-
-Описание (RU): Начальный макет админ-панели с навигацией и стилями.
+_Initial layout of the admin panel with navigation and styling._
 
 ![Admin panel layout](https://github.com/RadLeoOFC/images/blob/main/task5/admin%20panel%20in%20web.jpg?raw=true)
 
