@@ -111,7 +111,6 @@ Route::middleware(['auth'])->group(function () {
 - Verified changes are available in the repository.
 
    - _Successful commit and push to GitHub repository_
-
 ![Successful push on github](https://github.com/RadLeoOFC/images/blob/main/task5/succesful%20push%20on%20githab.jpg?raw=true)
 
 
