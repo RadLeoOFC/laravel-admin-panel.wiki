@@ -47,6 +47,7 @@ _Successful Vite compilation_
 
 - Verified tables are created without errors.
 
+![Migration status showing that authentication tables have been successfully created](https://github.com/RadLeoOFC/images/blob/main/task5/php%20artisan%20migrate%20status.jpg?raw=true)
 
 ***
 
