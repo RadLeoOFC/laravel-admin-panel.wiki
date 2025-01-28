@@ -203,10 +203,13 @@ This screenshot shows the migration file that adds an index to the category_id c
 
 **Relationships in the database:**
 
-- Simplify managing related data (e.g., products tied to categories).
-- Maintain data integrity using foreign keys.
-- Improve query performance through indexing.
-- Enhance code readability with Eloquent methods like `belongsTo` and `hasMany`.
+- **Data Integrity:** Relationships ensure that data between tables is connected and valid using foreign keys.
+
+- **Simplified Code:** With relationships, accessing related data is straightforward using methods like belongsTo or hasMany.
+
+- **Improved Query Performance:** Using relationships with eager loading (with) reduces the number of database queries.
+
+- **Maintainability:** Relationships make the codebase clean and maintainable by abstracting the complexity of SQL joins.
 
 
 ***
