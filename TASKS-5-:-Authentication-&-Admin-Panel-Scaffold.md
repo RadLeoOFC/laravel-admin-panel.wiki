@@ -17,8 +17,7 @@ php artisan breeze:install
 - Chose not to include dark mode for simplicity.
 - Confirmed the usage of Pest for testing (default choice).
 
-_Successful installation of Laravel Breeze_
-
+   - _Successful installation of Laravel Breeze_
 ![instalation of Breese](https://github.com/RadLeoOFC/images/blob/main/task5/start%20instalation%20of%20breese.jpg?raw=true)
 
 ***
@@ -32,8 +31,7 @@ _Successful installation of Laravel Breeze_
 - Confirmed that Vite successfully compiled CSS and JS.
 
 
-_Successful Vite compilation_
-
+   - _Successful Vite compilation_
 ![Successful Vite copilation](https://github.com/RadLeoOFC/images/blob/main/task5/succesful%20vite%20installation.jpg?raw=true)
 
 
@@ -67,8 +65,7 @@ _Successful Vite compilation_
 
 - Verified user is redirected to `/dashboard` upon login.
 
-_Login page displayed correctly for user authentication_
-
+   - _Login page displayed correctly for user authentication_
 ![log in page](https://github.com/RadLeoOFC/images/blob/main/task5/The%20user%20need%20to%20log%20in.jpg?raw=true)
 
 ***
@@ -78,8 +75,7 @@ _Login page displayed correctly for user authentication_
 - Created `resources/views/layouts/admin.blade.php` for the admin panel layout.
 - Added navigation and styled it using Tailwind CSS.
 
-_Initial layout of the admin panel with navigation and styling_
-
+   - _Initial layout of the admin panel with navigation and styling_
 ![Admin panel layout](https://github.com/RadLeoOFC/images/blob/main/task5/admin%20panel%20in%20web.jpg?raw=true)
 
 ***
@@ -96,8 +92,7 @@ Route::middleware(['auth'])->group(function () {
 ```
 - Confirmed that unauthorized users are redirected to the login page.
 
-_Access denied message for unauthenticated users_
-
+   - _Access denied message for unauthenticated users_
 ![Acess denied messege of unauthenticated users](https://github.com/RadLeoOFC/images/blob/main/task5/The%20user%20trying%20to%20enter%20without%20registration%20but%20falled.jpg?raw=true)
 
 
@@ -115,9 +110,7 @@ _Access denied message for unauthenticated users_
 
 - Verified changes are available in the repository.
 
-### Screenshot 7:
-
-_Successful commit and push to GitHub repository_
+   - _Successful commit and push to GitHub repository_
 
 ![Successful push on github](https://github.com/RadLeoOFC/images/blob/main/task5/succesful%20push%20on%20githab.jpg?raw=true)
 
