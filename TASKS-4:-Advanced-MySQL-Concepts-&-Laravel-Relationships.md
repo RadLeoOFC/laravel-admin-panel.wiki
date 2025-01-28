@@ -28,9 +28,9 @@ Schema::create('categories', function (Blueprint $table) {
 
 **1. Migration file `create_categories_table`.**
 
-English: This screenshot shows the migration file that creates the `categories `table.
+This screenshot shows the migration file that creates the `categories `table.
 
-Russian: Этот скриншот показывает файл миграции, создающий таблицу `categories`.
+![categories table in code](https://github.com/RadLeoOFC/images/blob/main/task4/categories%20table%20in%20code.jpg?raw=true)
 
 ***
 
