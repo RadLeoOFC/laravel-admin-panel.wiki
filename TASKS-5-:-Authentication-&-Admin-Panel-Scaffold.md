@@ -13,6 +13,8 @@ Set up basic user authentication in Laravel and scaffold an admin panel layout u
 composer require laravel/breeze --dev
 php artisan breeze:install
 ```
+![instalation of Breese](https://github.com/RadLeoOFC/images/blob/main/task5/start%20instalation%20of%20breese.jpg?raw=true)
+
 - Selected Blade with Alpine as the preferred stack.
 - Chose not to include dark mode for simplicity.
 - Confirmed the usage of Pest for testing (default choice).
