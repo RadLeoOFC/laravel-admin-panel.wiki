@@ -126,7 +126,7 @@ Database migrations were successfully performed, creating the necessary tables f
 
 ---
 
-## **Completed Tasks**
+### **Completed Tasks**
 - **User Authentication:** Functionality for user registration, login, and logout was implemented.  
 - **Admin Panel Layout:** A basic admin panel layout with a section for managing products was developed.  
 - **Database Migrations:** Tables (`users`, `password_reset_tokens`, and more) were successfully created and verified.  
