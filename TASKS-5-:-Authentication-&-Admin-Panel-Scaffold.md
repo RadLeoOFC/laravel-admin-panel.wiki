@@ -126,6 +126,8 @@ Description (EN): Access denied message for unauthenticated users.
 
 Описание (RU): Сообщение об отказе в доступе для неаутентифицированных пользователей.
 
+![Acess denied messege of unauthenticated users](https://github.com/RadLeoOFC/images/blob/main/task5/The%20user%20trying%20to%20enter%20without%20registration%20but%20falled.jpg?raw=true)
+
 
 ***
 ***
