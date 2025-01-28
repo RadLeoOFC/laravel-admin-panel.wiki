@@ -36,9 +36,9 @@ This screenshot shows the migration file that creates the `categories `table.
 
 **2. Database `categories `table (phpMyAdmin).**
 
-English: Screenshot of the `categories` table in the database after migration.
+Screenshot of the `categories` table in the database after migration.
 
-Russian: Скриншот таблицы `categories `в базе данных после миграции.
+![categories table in phpmyAdmin](https://github.com/RadLeoOFC/images/blob/main/task4/categories%20table%20in%20phpmyAdmin.jpg?raw=true)
 
 
 ***
