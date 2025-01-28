@@ -159,6 +159,12 @@ This screenshot shows the product creation/edit form with a dropdown for categor
 ![Product creation/edit form with dropdown](https://github.com/RadLeoOFC/images/blob/main/task4/Create%20product%20form%20with%20dropping%20list.jpg?raw=true)
 
 ***
+- **Product table in web**
+
+![Product table in web](https://github.com/RadLeoOFC/images/blob/main/task4/Product%20table%20in%20web.jpg?raw=true)
+
+***
+
 
 - **Controller's create method.**
 
