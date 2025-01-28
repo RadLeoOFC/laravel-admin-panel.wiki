@@ -215,5 +215,121 @@ This screenshot shows the migration file that adds an index to the category_id c
 ***
 
 ***
+***
+
+## Eloquent Relationship Examples
+
+### 1. One-to-Many Relationship
+
+> **Example:** A `Category` has many `Products`.
+
+- **In `Category.php`:**
+
+```php
+
+public function products()
+{
+    return $this->hasMany(Product::class);
+}
+```
+- **In `Product.php`:**
+
+```php
+
+public function category()
+{
+    return $this->belongsTo(Category::class);
+}
+```
+
+***
+
+### 2. One-to-One Relationship
+
+> **Example:** A `User` has one `Profile`.
+
+- **In `User.php`:**
+
+```php
+public function profile()
+{
+    return $this->hasOne(Profile::class);
+}
+```
+
+- **In `Profile.php`:**
+
+```php
+public function user()
+{
+    return $this->belongsTo(User::class);
+}
+```
+
+***
+
+### 3. Many-to-Many Relationship
+
+> **Example:** `Post `can have many `Tags`, and `Tag `can belong to many `Posts`.
+
+- **In `Post.php`:**
+
+```php
+
+public function tags()
+{
+    return $this->belongsToMany(Tag::class);
+}
+```
+- **In `Tag.php`:**
+
+```php
+public function posts()
+{
+    return $this->belongsToMany(Post::class);
+}
+```
+
+***
+
+### 4. Polymorphic Relationships
+
+>** Example:** A `Photo `can belong to a `Post `or a `User`.
+
+- **In `Photo.php`:**
+
+```php
+public function imageable()
+{
+    return $this->morphTo();
+}
+```
+
+- **In `Post.php`:**
+
+```php
+public function photos()
+{
+    return $this->morphMany(Photo::class, 'imageable');
+}
+```
+
+- **In `User.php`:**
+
+```php
+public function photos()
+{
+    return $this->morphMany(Photo::class, 'imageable');
+}
+```
+
+***
+
+By following these steps and examples, any type of relationship in Laravel can be set up effectively, ensuring efficient and maintainable code.
+
+
+***
+
+
 
 
