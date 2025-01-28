@@ -97,3 +97,57 @@ File Name: admin_panel_layout.png
 Description (EN): Initial layout of the admin panel with navigation and styling.
 
 Описание (RU): Начальный макет админ-панели с навигацией и стилями.
+
+***
+
+### 6. Route Protection
+
+- Restricted access to product and category management routes:
+
+```php
+Route::middleware(['auth'])->group(function () {
+    Route::resource('products', ProductController::class);
+    Route::resource('categories', CategoryController::class);
+});
+```
+- Confirmed that unauthorized users are redirected to the login page.
+
+### Screenshot 6:
+
+File Name: access_denied.png
+
+Description (EN): Access denied message for unauthenticated users.
+
+Описание (RU): Сообщение об отказе в доступе для неаутентифицированных пользователей.
+
+
+***
+***
+
+### 7. GitHub Commit
+
+- Committed changes to GitHub repository:
+
+`git add .`
+
+`git commit -m "Added authentication and admin panel layout"`
+
+`git push origin main`
+
+- Verified changes are available in the repository.
+
+### Screenshot 7:
+
+File Name: github_commit.png
+
+Description (EN): Successful commit and push to GitHub repository.
+
+Описание (RU): Успешный коммит и отправка изменений в репозиторий GitHub.
+
+
+***
+***
+
+## Conclusion
+
+Successfully implemented user authentication using Laravel Breeze and designed a basic admin panel layout. The project is now secured with restricted routes for product and category management, ensuring only authenticated users have access. 
