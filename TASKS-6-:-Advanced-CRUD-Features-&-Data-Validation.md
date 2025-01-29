@@ -44,3 +44,9 @@ public function index(Request $request)
 }
 ```
 ### **Updated index.blade.php | Обновленный код index.blade.php**
+```
+<div class="mt-3 d-flex justify-content-center">
+    {{ $products->links('pagination::bootstrap-5') }}
+</div>
+```
+### **Screenshot after implementing pagination | Скриншот после внедрения пагинации**
