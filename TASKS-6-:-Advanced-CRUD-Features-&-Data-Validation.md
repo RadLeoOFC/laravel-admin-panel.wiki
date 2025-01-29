@@ -113,6 +113,37 @@ public function store(Request $request)
 
 
 
-***
 
 ***
+***
+
+## 4. Displaying Validation Errors
+
+### Steps
+
+1. Updated `create.blade.php` and `edit.blade.php` to display validation errors in Bootstrap alert style.
+
+### Updated validation error block in `create.blade.php` & `edit.blade.php` 
+
+```php
+@if ($errors->any())
+    <div class="alert alert-danger">
+        <strong>Error!</strong> Please fix the following issues:
+        <ul>
+            @foreach ($errors->all() as $error)
+                <li>{{ $error }}</li>
+            @endforeach
+        </ul>
+    </div>
+@endif
+```
+### Screenshot of error message display
+
+
+
+
+
+***
+***
+
+
