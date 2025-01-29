@@ -113,7 +113,7 @@ public function store(Request $request)
 
 ### Screenshot of validation error on product creation
 
-![Using function store() to to check for an error](https://github.com/RadLeoOFC/images/blob/main/task_6/Warning%20of%20incorrect%20data%20of%20creating%20product%20function%20store().jpg?raw=true)
+![Error on product creation](https://github.com/RadLeoOFC/images/blob/main/task_6/Warning%20of%20incorrect%20data%20of%20creating%20product.jpg?raw=true)
 
 
 ***
@@ -142,7 +142,7 @@ public function store(Request $request)
 ### Screenshot of error message display
 
 
-![Error on product creation](https://github.com/RadLeoOFC/images/blob/main/task_6/Warning%20of%20incorrect%20data%20of%20creating%20product.jpg?raw=true)
+![Product create with bootstrap styles](https://github.com/RadLeoOFC/images/blob/main/task_6/Product%20create%20error%20with%20bootstrap%20styles.jpg?raw=true)
 
 
 ***
