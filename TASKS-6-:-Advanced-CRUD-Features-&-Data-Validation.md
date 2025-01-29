@@ -11,7 +11,9 @@
 ---
 
 ## **1. Adding Pagination**
+
 ### **Steps**
+
 1. Opened `ProductController.php` and updated the `index()` method to include **pagination**.  
    
 2. Updated `index.blade.php` to display pagination links using `{{ $products->links() }}`.  
@@ -41,3 +43,16 @@ public function index(Request $request)
 </div>
 ```
 ### **Screenshot after implementing pagination**
+
+
+
+***
+## 2. Implementing Search
+
+Steps | Шаги:
+
+Added a search bar in index.blade.php above the product table.
+
+Updated the index() method to filter products based on the search parameter.
+✅ Обновили метод index(), добавив фильтрацию по search.
+Search bar in index.blade.php | Поисковая строка в index.blade.php
