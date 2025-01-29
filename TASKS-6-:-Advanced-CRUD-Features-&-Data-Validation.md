@@ -2,14 +2,10 @@
 ---
 
 ## **Objectives | Цели**
-- **Add pagination to the product listing page.**  
-  
-- **Implement search and filtering by product name.**  
- 
-- **Introduce advanced validation for product creation and editing.**  
-
+- **Add pagination to the product listing page.**    
+- **Implement search and filtering by product name.**   
+- **Introduce advanced validation for product creation and editing.** 
 - **Enhance UI forms to display validation errors.**  
- 
 - **Commit changes to GitHub.**  
   
 ---
