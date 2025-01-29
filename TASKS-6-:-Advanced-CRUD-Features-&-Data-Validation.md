@@ -1,7 +1,7 @@
 # **Task Report: Advanced CRUD Features & Data Validation**  
 ---
 
-## **Objectives | Цели**
+## **Objectives**
 - **Add pagination to the product listing page.**    
 - **Implement search and filtering by product name.**   
 - **Introduce advanced validation for product creation and editing.** 
@@ -12,7 +12,7 @@
 
 ## **1. Adding Pagination**
 
-### **Steps**
+### **Steps:**
 
 1. Opened `ProductController.php` and updated the `index()` method to include **pagination**.  
    
@@ -52,7 +52,7 @@ public function index(Request $request)
 
 ## 2. Implementing Search
 
-### Steps | Шаги:
+### Steps:
 
 1. Added a search bar in `index.blade.php` above the product table.
 
@@ -119,7 +119,7 @@ public function store(Request $request)
 
 ## 4. Displaying Validation Errors
 
-### Steps
+### Steps:
 
 1. Updated `create.blade.php` and `edit.blade.php` to display validation errors in Bootstrap alert style.
 
