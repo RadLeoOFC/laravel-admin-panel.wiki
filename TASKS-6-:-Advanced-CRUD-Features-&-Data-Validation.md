@@ -44,7 +44,7 @@ public function index(Request $request)
 ```
 ### **Screenshot after implementing pagination**
 
-![Product table with plagination buttons](https://github.com/RadLeoOFC/images/blob/main/task_6/Product%20table%20with%20plagination%20buttons.jpg?raw=true)
+
 
 ***
 
@@ -71,7 +71,7 @@ public function index(Request $request)
 ```
 ### Screenshot of search bar and results
 
-![Search bar](https://github.com/RadLeoOFC/images/blob/main/task_6/Serch%20string%20of%20product%20table.jpg?raw=true)
+
 
 ![Result by searching with search bar](https://github.com/RadLeoOFC/images/blob/main/task_6/Search%20validated%20product.jpg?raw=true)
 
