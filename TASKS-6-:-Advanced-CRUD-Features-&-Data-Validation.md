@@ -47,12 +47,33 @@ public function index(Request $request)
 
 
 ***
+
+***
+
 ## 2. Implementing Search
 
-Steps | Шаги:
+### Steps | Шаги:
 
-Added a search bar in index.blade.php above the product table.
+1. Added a search bar in index.blade.php above the product table.
 
-Updated the index() method to filter products based on the search parameter.
-✅ Обновили метод index(), добавив фильтрацию по search.
-Search bar in index.blade.php | Поисковая строка в index.blade.php
+2. Updated the index() method to filter products based on the search parameter.
+
+### Search bar in index.blade.php 
+
+```php
+
+<form method="GET" action="{{ route('products.index') }}" class="mb-3">
+    <div class="input-group">
+        <input type="text" name="search" class="form-control" placeholder="Search by name..." value="{{ request('search') }}">
+        <button type="submit" class="btn btn-secondary">Search</button>
+    </div>
+</form>
+```
+### Screenshot of search bar and results
+
+
+
+
+***
+
+***
