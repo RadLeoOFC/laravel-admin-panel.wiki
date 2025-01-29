@@ -44,7 +44,7 @@ public function index(Request $request)
 ```
 ### **Screenshot after implementing pagination**
 
-
+![Product table with plagination buttons](https://github.com/RadLeoOFC/images/blob/main/task_6/Product%20table%20with%20plagination%20buttons.jpg?raw=true)
 
 ***
 
@@ -71,7 +71,9 @@ public function index(Request $request)
 ```
 ### Screenshot of search bar and results
 
+![Search bar](https://github.com/RadLeoOFC/images/blob/main/task_6/Serch%20string%20of%20product%20table.jpg?raw=true)
 
+![Result by searching with search bar](https://github.com/RadLeoOFC/images/blob/main/task_6/Search%20validated%20product.jpg?raw=true)
 
 
 ***
@@ -140,7 +142,7 @@ public function store(Request $request)
 ### Screenshot of error message display
 
 
-
+![Error on product creation](https://github.com/RadLeoOFC/images/blob/main/task_6/Warning%20of%20incorrect%20data%20of%20creating%20product.jpg?raw=true)
 
 
 ***
@@ -162,7 +164,7 @@ public function store(Request $request)
 
 ### Screenshot of terminal with `git commit` and `git push`
 
-
+![Successful push on GitHab](https://github.com/RadLeoOFC/images/blob/main/task_6/Successful%20push%20on%20githab.jpg?raw=true)
 
 
 
