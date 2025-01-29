@@ -52,16 +52,17 @@ Updated index.blade.php | Обновленный код index.blade.php
 
 Screenshot after implementing pagination | Скриншот после внедрения пагинации
 
-2. Implementing Search | Реализация поиска
-Steps | Шаги:
+---
 
-    Added a search bar in index.blade.php above the product table.
-    ✅ Добавили поисковую строку в index.blade.php над таблицей продуктов.
-    Updated the index() method to filter products based on the search parameter.
-    ✅ Обновили метод index(), добавив фильтрацию по search.
+## **2. Implementing Search | Реализация поиска**
+### **Steps | Шаги:**
+1. Added a **search bar** in `index.blade.php` **above the product table**.  
+   ✅ Добавили **поисковую строку** в `index.blade.php` **над таблицей продуктов**.  
+2. Updated the `index()` method to filter products based on the `search` parameter.  
+   ✅ Обновили метод `index()`, добавив фильтрацию по `search`.  
 
-Search bar in index.blade.php | Поисковая строка в index.blade.php
-
+### **Search bar in `index.blade.php` | Поисковая строка в `index.blade.php`**
+```blade
 <form method="GET" action="{{ route('products.index') }}" class="mb-3">
     <div class="input-group">
         <input type="text" name="search" class="form-control" placeholder="Search by name..." value="{{ request('search') }}">
@@ -70,6 +71,7 @@ Search bar in index.blade.php | Поисковая строка в index.blade.p
 </form>
 
 Screenshot of search bar and results | Скриншот поисковой строки и результатов
+
 
 3. Improving Validation | Улучшение валидации
 Steps | Шаги:
