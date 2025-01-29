@@ -71,7 +71,7 @@ public function index(Request $request)
 ```
 ### Screenshot of search bar and results
 
-
+![Product table search bar](https://github.com/RadLeoOFC/images/blob/main/task_6/Product%20table%20search%20bar.jpg?raw=true)
 
 ![Result by searching with search bar](https://github.com/RadLeoOFC/images/blob/main/task_6/Search%20validated%20product.jpg?raw=true)
 
