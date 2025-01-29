@@ -77,3 +77,42 @@ public function index(Request $request)
 ***
 
 ***
+
+## 3. Improving Validation
+
+### Steps
+
+1. Updated `store()` and `update()` methods to enforce **unique product names** and **price limits**.
+
+2. Used `firstOrCreate()` to **prevent duplicate categories** when a new one is added.
+
+### Updated store() method 
+
+```php
+public function store(Request $request)
+{
+    $validated = $request->validate([
+        'name' => 'required|string|max:255|unique:products,name',
+        'price' => 'required|numeric|min:0|max:999999.99',
+        'description' => 'nullable|string',
+        'category_id' => 'nullable|exists:categories,id',
+        'new_category' => 'nullable|string|max:255',
+    ]);
+
+    if ($request->filled('new_category')) {
+        $category = Category::firstOrCreate(['name' => $request->new_category]);
+        $validated['category_id'] = $category->id;
+    }
+
+    Product::create($validated);
+    return redirect()->route('products.index')->with('success', 'Product created successfully.');
+}
+```
+
+### Screenshot of validation error on product creation
+
+
+
+***
+
+***
