@@ -44,7 +44,7 @@ public function index(Request $request)
 ```
 ### **Screenshot after implementing pagination**
 
-
+![Product table with plagination buttons](https://github.com/RadLeoOFC/images/blob/main/task_6/Table%20with%20plagination%20buttons.jpg?raw=true)
 
 ***
 
