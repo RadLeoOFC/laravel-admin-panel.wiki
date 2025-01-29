@@ -54,9 +54,9 @@ public function index(Request $request)
 
 ### Steps | Шаги:
 
-1. Added a search bar in index.blade.php above the product table.
+1. Added a search bar in `index.blade.php` above the product table.
 
-2. Updated the index() method to filter products based on the search parameter.
+2. Updated the `index()` method to filter products based on the `search `parameter.
 
 ### Search bar in index.blade.php 
 
