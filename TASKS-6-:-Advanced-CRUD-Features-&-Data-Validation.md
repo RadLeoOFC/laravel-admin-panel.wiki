@@ -42,3 +42,5 @@ public function index(Request $request)
 
     return view('products.index', compact('products'));
 }
+```
+### **Updated index.blade.php | Обновленный код index.blade.php**
