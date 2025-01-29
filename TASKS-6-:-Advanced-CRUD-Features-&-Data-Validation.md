@@ -144,6 +144,8 @@ public function store(Request $request)
 
 ![Product create with bootstrap styles](https://github.com/RadLeoOFC/images/blob/main/task_6/Product%20create%20error%20with%20bootstrap%20styles.jpg?raw=true)
 
+![Product create error: enter the same product with bootstrap styles](https://github.com/RadLeoOFC/images/blob/main/task_6/Product%20create%20error%20-%20enter%20the%20same%20product%20with%20bootstrap%20styles.jpg?raw=true)
+
 
 ***
 ***
