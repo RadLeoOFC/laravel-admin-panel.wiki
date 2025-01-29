@@ -113,7 +113,7 @@ public function store(Request $request)
 
 ### Screenshot of validation error on product creation
 
-
+![Using function store() to to check for an error](https://github.com/RadLeoOFC/images/blob/main/task_6/Warning%20of%20incorrect%20data%20of%20creating%20product%20function%20store().jpg?raw=true)
 
 
 ***
