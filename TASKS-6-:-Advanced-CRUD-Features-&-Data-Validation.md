@@ -146,4 +146,35 @@ public function store(Request $request)
 ***
 ***
 
+## 5. Committing and Pushing Changes to GitHub
 
+### Steps:
+
+1. Added modified files to Git
+2. Committed with a meaningful message
+3. Pushed changes to GitHub
+
+`git add .`
+
+`git commit -m "Added pagination, search, and advanced validation for products"`
+
+`git push origin main`
+
+### Screenshot of terminal with `git commit` and `git push`
+
+
+
+
+
+***
+***
+
+## Final Results 
+
+1. Pagination added with 10 items per page.
+2. Search functionality implemented for filtering products.
+3. Advanced validation applied with unique names and price limits.
+5. Error messages displayed properly in forms.
+6. Changes committed and pushed to GitHub.
+
+CRUD operations are now fully functional with pagination, search, and validation.
