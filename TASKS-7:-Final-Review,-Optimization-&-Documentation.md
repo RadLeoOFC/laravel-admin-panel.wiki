@@ -28,10 +28,11 @@ Repetitive CRUD operations have been identified in the `CategoryController.php` 
 
 ![Before Refactoring](./screenshots/code-refactoring-before.png)
 
+![ProductController before refactoring function index()](https://github.com/RadLeoOFC/images/blob/main/task7/ProductController%20before%20rafactoring%20page1.jpg?raw=true)
 
+![ProductController before refactoring function store()](https://github.com/RadLeoOFC/images/blob/main/task7/ProductController%20after%20rafactoring%20page2.jpg?raw=true)
 
-
-
+![ProductController before refactoring functions update() and destroy() ](https://github.com/RadLeoOFC/images/blob/main/task7/ProductController%20before%20rafactoring%20page3.jpg?raw=true)
 
 ***
 ***
