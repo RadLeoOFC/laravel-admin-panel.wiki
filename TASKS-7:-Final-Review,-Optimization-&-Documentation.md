@@ -34,6 +34,39 @@ Repetitive CRUD operations have been identified in the `CategoryController.php` 
 
 
 ***
+***
+
+### 2.2 Creating ProductService.php
+
+A new service class, `ProductService.php`, was created in the `app/Services/` directory.
+
+`ProductService.php` Code:
+
+```php
+namespace App\Services;
+
+use App\Models\Product;
+use App\Models\Category;
+
+class ProductService
+{
+    public function getAllProducts($search = null)
+    {
+        $query = Product::with('category');
+        if ($search) {
+            $query->where('name', 'LIKE', "%$search%");
+        }
+        return $query->paginate(10);
+    }
+}
+```
+
+###Screenshot:
+![ProductService Created](./screenshots/product-service-created.png)
 
 
+
+
+
+***
 ***
