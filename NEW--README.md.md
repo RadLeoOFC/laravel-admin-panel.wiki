@@ -95,12 +95,58 @@ You can change the default admin credentials in the database.
 │── README.md
 ```
 
-## HTTP Routes
+## Available Routes (Доступные маршруты)
 
-| Method  | Endpoint              | Description            | Middleware |
-|---------|----------------------|------------------------|------------|
-| **GET**    | `/products`         | List all products      | `auth`     |
-| **POST**   | `/products`         | Create a new product   | `auth`     |
-| **GET**    | `/products/{id}/edit` | Edit a product        | `auth`     |
-| **PUT**    | `/products/{id}`    | Update product details | `auth`     |
-| **DELETE** | `/products/{id}`    | Delete a product       | `auth`     |
+| Method  | URL                                     | Description                      | Middleware |
+|---------|-----------------------------------------|----------------------------------|------------|
+| **GET**  | `http://127.0.0.1:8000/`              | Home Page                        | -          |
+| **GET**  | `http://127.0.0.1:8000/login`         | Login Page                       | -          |
+| **GET**  | `http://127.0.0.1:8000/admin`         | Admin Dashboard                  | `auth`     |
+| **GET**  | `http://127.0.0.1:8000/products`      | List all products                | `auth`     |
+| **GET**  | `http://127.0.0.1:8000/products/create` | Show create product form      | `auth`     |
+| **POST** | `http://127.0.0.1:8000/products`      | Store a new product              | `auth`     |
+| **GET**  | `http://127.0.0.1:8000/products/1/edit` | Edit product with ID 1        | `auth`     |
+| **PUT**  | `http://127.0.0.1:8000/products/1`    | Update product with ID 1         | `auth`     |
+| **DELETE** | `http://127.0.0.1:8000/products/1`  | Delete product with ID 1         | `auth`     |
+
+
+
+
+***
+
+## Caching Implementation
+
+To optimize query performance, caching is implemented in `ProductController.php`:
+
+```php
+use Illuminate\Support\Facades\Cache;
+
+public function index(Request $request)
+{
+    $search = $request->input('search');
+
+    $products = Cache::remember("products_search_{$search}", 600, function () use ($search) {
+        return Product::with('category')
+            ->where('name', 'LIKE', "%$search%")
+            ->paginate(10);
+    });
+
+    return view('products.index', compact('products'));
+}
+```
+
+### Clear Cache Manually
+
+`php artisan cache:clear`
+
+
+***
+
+## Security & Best Practices
+
+- Environment Variables are excluded from Git (.env is in .gitignore).
+- Middleware Protection ensures only authenticated users can access admin pages.
+- Validation Rules prevent invalid data entry.
+
+***
+
