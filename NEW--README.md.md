@@ -109,15 +109,11 @@ You can change the default admin credentials in the database.
 | **GET**  | `http://127.0.0.1:8000/products`         | List all products                | `auth`     |
 | **GET**  | `http://127.0.0.1:8000/products/create`  | Show create product form         | `auth`     |
 | **POST** | `http://127.0.0.1:8000/products`         | Store a new product              | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/products/1/edit`  | Edit product with ID 1           | `auth`     |
-| **PUT**  | `http://127.0.0.1:8000/products/1`       | Update product with ID 1         | `auth`     |
-| **DELETE** | `http://127.0.0.1:8000/products/1`     | Delete product with ID 1         | `auth`     |
+| **GET**  | `http://127.0.0.1:8000/products/16/edit` | Edit product with ID 16          | `auth`     |
 | **GET**  | `http://127.0.0.1:8000/categories`       | List all categories              | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/categories/create` | Show create category form       | `auth`     |
+| **GET**  | `http://127.0.0.1:8000/categories/create`| Show create category form        | `auth`     |
 | **POST** | `http://127.0.0.1:8000/categories`       | Store a new category             | `auth`     |
 | **GET**  | `http://127.0.0.1:8000/categories/1/edit`| Edit category with ID 1          | `auth`     |
-| **PUT**  | `http://127.0.0.1:8000/categories/1`     | Update category with ID 1        | `auth`     |
-| **DELETE** | `http://127.0.0.1:8000/categories/1`   | Delete category with ID 1        | `auth`     |
 
 
 
