@@ -55,7 +55,8 @@ DB_PASSWORD=
 
 `php artisan serve`
 
-Now, visit `http://localhost:8000/` in your browser.
+Visit `http://localhost:8000/` in your browser.
+
 
 
 ***
