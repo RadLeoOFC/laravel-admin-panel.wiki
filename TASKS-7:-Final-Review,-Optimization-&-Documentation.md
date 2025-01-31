@@ -144,7 +144,6 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
    - Removed duplicate Route::resource('products', ProductController::class);
    - Fixed incorrect Route::resource('categories', ProductController::class); (changed to CategoryController)
    - Grouped dashboard, admin panel, products, and categories inside an auth middleware
-   - Removed unnecessary /admin route if it was redundant
 
 
 
