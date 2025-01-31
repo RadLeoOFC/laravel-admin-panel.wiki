@@ -137,8 +137,16 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 ## 4. Project Cleanup & Documentation
 ### 4.1. Removing Unused Routes, Controllers, and Views
 
-Reviewed routes/web.php and removed unused routes.
-Deleted unnecessary controllers and views.
+- Reviewed routes/web.php and removed unused routes.
+- Deleted unnecessary controllers and views.
+
+ What Was Fixed
+   - Removed duplicate Route::resource('products', ProductController::class);
+   - Fixed incorrect Route::resource('categories', ProductController::class); (changed to CategoryController)
+   - Grouped dashboard, admin panel, products, and categories inside an auth middleware
+   - Removed unnecessary /admin route if it was redundant
+
+
 
 ### Screenshot 8: List of removed routes in routes/web.php.
 
