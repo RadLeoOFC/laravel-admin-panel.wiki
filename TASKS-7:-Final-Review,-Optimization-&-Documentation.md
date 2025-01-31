@@ -128,6 +128,8 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 
 ###  Screenshot 7: Updated index() method in ProductController.php with caching
 
+![Store search results in cache for 10 minutes](https://github.com/RadLeoOFC/images/blob/main/task7/Store%20search%20results%20in%20cache%20for%2010%20minutes.jpg?raw=true)
+
 ***
 
 ***
