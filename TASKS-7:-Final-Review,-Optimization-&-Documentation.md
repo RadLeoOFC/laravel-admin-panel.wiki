@@ -103,3 +103,19 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 ![CategoryController after optimization](https://github.com/RadLeoOFC/images/blob/main/task7/CategoriesController%20after%20optimization.jpg?raw=true)
 
 ***
+
+***
+
+## 2. Database Optimization
+
+### 2.1. Query Performance Analysis (EXPLAIN in MySQL)
+
+- Used EXPLAIN in MySQL to analyze slow queries and reviewed indexing.
+- Confirmed that appropriate indexes were added for products and categories tables.
+
+### Screenshot : Results of EXPLAIN command for a sample query.
+
+
+***
+
+***
