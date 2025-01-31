@@ -94,3 +94,15 @@ You can change the default admin credentials in the database.
 │── .env
 │── README.md
 ```
+
+## HTTP Routes
+
+## 📌 API Endpoints
+
+| Method  | Endpoint              | Description            | Middleware |
+|---------|----------------------|------------------------|------------|
+| **GET**    | `/products`         | List all products      | `auth`     |
+| **POST**   | `/products`         | Create a new product   | `auth`     |
+| **GET**    | `/products/{id}/edit` | Edit a product        | `auth`     |
+| **PUT**    | `/products/{id}`    | Update product details | `auth`     |
+| **DELETE** | `/products/{id}`    | Delete a product       | `auth`     |
