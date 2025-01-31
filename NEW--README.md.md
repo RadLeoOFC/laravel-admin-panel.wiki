@@ -65,8 +65,32 @@ Now, visit `http://localhost:8000/` in your browser.
 Login Credentials (Default Admin User)
 
 - Email: `admin@example.com`
-
 - Password: `password`
 
 You can change the default admin credentials in the database.
 
+
+***
+
+## Project Structure
+
+```
+/laravel-admin-panel
+│── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   │   ├── ProductController.php
+│   │   │   ├── CategoryController.php
+│   │   │   ├── ProfileController.php
+│   ├── Models/
+│   │   ├── Product.php
+│   │   ├── Category.php
+│── resources/
+│   ├── views/
+│   │   ├── products/
+│   │   ├── categories/
+│── routes/
+│   ├── web.php
+│── .env
+│── README.md
+```
