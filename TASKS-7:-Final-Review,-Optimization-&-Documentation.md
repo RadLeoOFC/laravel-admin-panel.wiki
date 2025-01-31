@@ -147,11 +147,6 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 
 
 
-### Screenshot 8: List of removed routes in routes/web.php.
-
-### Screenshot 9: List of deleted files in app/Http/Controllers/ and resources/views/.
-
-
 ***
 
 ***
