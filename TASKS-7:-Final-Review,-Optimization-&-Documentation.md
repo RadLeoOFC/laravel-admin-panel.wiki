@@ -180,8 +180,24 @@ The project has been successfully pushed to GitHub in the `main `branch.
 ![Project Pushed to GitHub (main branch)](https://github.com/RadLeoOFC/images/blob/main/task7/GitHub%20(main%20branch).jpg?raw=true)
 
 
+***
+***
+
+
 
 ## 6. Updating README.md
 
 - Updated installation instructions in README.md.
 - Added details for setting up the project, running migrations, and accessing the admin panel.
+
+
+***
+***
+
+## Conclusion
+The project has been successfully pushed to GitHub in the main branch.
+This is the first release of the project.
+
+**`Version tag: v1.0.0`**
+
+The project is now available for use and further improvements.
