@@ -177,6 +177,8 @@ The project has been successfully pushed to GitHub in the `main `branch.
 
  ![Project Pushed to GitHub (main branch)](https://github.com/RadLeoOFC/images/blob/main/task7/Project%20Pushed%20to%20GitHub%20(main%20branch).jpg?raw=true) `
 
+![Project Pushed to GitHub (main branch)](https://github.com/RadLeoOFC/images/blob/main/task7/GitHub%20(main%20branch).jpg?raw=true)
+
 
 
 ## 6. Updating README.md
