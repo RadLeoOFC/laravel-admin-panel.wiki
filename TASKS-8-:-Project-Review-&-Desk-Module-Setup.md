@@ -50,7 +50,7 @@ To create the `desks` table, the following command was executed:
 ```bash
 php artisan make:migration create_desks_table --create=desks
 ```
-## **The generated migration file was updated as follows:**   
+### **The generated migration file was updated as follows:**   
 
 *Сгенерированный файл миграции был обновлен следующим образом:*  
 ```php
