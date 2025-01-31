@@ -145,9 +145,9 @@ public function index(Request $request)
 
 ## Security & Best Practices
 
-- Environment Variables are excluded from Git (.env is in .gitignore).
-- Middleware Protection ensures only authenticated users can access admin pages.
-- Validation Rules prevent invalid data entry.
+- **Environment Variables** are excluded from Git (.env is in .gitignore).
+- **Middleware Protection** ensures only authenticated users can access admin pages.
+- **Validation Rules** prevent invalid data entry.
 
 ***
 
