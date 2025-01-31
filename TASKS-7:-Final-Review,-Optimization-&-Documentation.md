@@ -145,7 +145,9 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
    - Fixed incorrect Route::resource('categories', ProductController::class); (changed to CategoryController)
    - Grouped dashboard, admin panel, products, and categories inside an auth middleware
 
+![Routes before optimization](https://github.com/RadLeoOFC/images/blob/main/task7/Routs%20before%20optimization.jpg?raw=true)
 
+![Routes after optimization](https://github.com/RadLeoOFC/images/blob/main/task7/Routs%20after%20optimization.jpg?raw=true)
 
 ***
 
