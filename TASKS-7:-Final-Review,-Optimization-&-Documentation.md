@@ -31,7 +31,6 @@ To improve maintainability, these functionalities were moved into service classe
 ![CategoriesController before optimization](https://github.com/RadLeoOFC/images/blob/main/task7/CategoriesController%20before%20optimization.jpg?raw=true)
 
 ***
-***
 
 ### 2.2 Creating ProductService.php
 
@@ -67,7 +66,6 @@ class ProductService
 
 
 ***
-***
 
 ### 2.3 Updating `ProductController.php`
 
@@ -78,14 +76,7 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 
 ![Product Controller after optimazation](https://github.com/RadLeoOFC/images/blob/main/task7/ProductController%20after%20rafactoring%20page3.jpg?raw=true)
 
-
-
-
-
 ***
-
-***
-
 
 ### 2.4 Creating CategoryService.php to manage category-related operations.
 
@@ -119,8 +110,6 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 
 ***
 
-***
-
 ## 3.2. Implementing Query Caching
 
 - Implemented caching for frequently accessed product queries in ProductController.php.
@@ -131,7 +120,6 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 ![Store search results in cache for 10 minutes](https://github.com/RadLeoOFC/images/blob/main/task7/Store%20search%20results%20in%20cache%20for%2010%20minutes.jpg?raw=true)
 
 ***
-
 ***
 
 ## 4. Project Cleanup & Documentation
@@ -150,7 +138,6 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 ![Routes after optimization](https://github.com/RadLeoOFC/images/blob/main/task7/Routs%20after%20optimization.jpg?raw=true)
 
 ***
-
 ***
 
 ## 5. Project Pushed to GitHub (main branch)
@@ -183,8 +170,6 @@ The project has been successfully pushed to GitHub in the `main `branch.
 
 ***
 ***
-
-
 
 ## 6. Updating README.md
 
