@@ -179,6 +179,7 @@ The project has been successfully pushed to GitHub in the `main `branch.
 
 ![Project Pushed to GitHub (main branch)](https://github.com/RadLeoOFC/images/blob/main/task7/GitHub%20(main%20branch).jpg?raw=true)
 
+![The first version of the project has been successfully tagged and pushed to GitHub.](https://github.com/RadLeoOFC/images/blob/main/task7/Tags.jpg?raw=true)
 
 ***
 ***
