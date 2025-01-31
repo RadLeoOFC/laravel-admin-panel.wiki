@@ -81,15 +81,6 @@ You can change the default admin credentials in the database.
 │   ├── Http/
 │   │   ├── Controllers/
 │   │   │   ├── Auth/
-│   │   │   │   ├── AuthenticatedSessionController.php
-│   │   │   │   ├── ConfirmablePasswordController.php
-│   │   │   │   ├── EmailVerificationNotificationController.php
-│   │   │   │   ├── EmailVerificationPromptController.php
-│   │   │   │   ├── NewPasswordController.php
-│   │   │   │   ├── PasswordController.php
-│   │   │   │   ├── PasswordResetLinkController.php
-│   │   │   │   ├── RegisteredUserController.php
-│   │   │   │   ├── VerifyEmailController.php
 │   │   │   ├── ProductController.php
 │   │   │   ├── CategoryController.php
 │   │   │   ├── ProfileController.php
