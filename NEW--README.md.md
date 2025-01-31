@@ -44,7 +44,7 @@ DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=intern_db
 DB_USERNAME=root
-DB_PASSWORD=
+DB_PASSWORD=secret
 ```
 
 3.4. Run Database Migrations
@@ -136,20 +136,32 @@ You can change the default admin credentials in the database.
 To optimize query performance, caching is implemented in `ProductController.php`:
 
 ```php
+use App\Services\ProductService;
 use Illuminate\Support\Facades\Cache;
 
-public function index(Request $request)
+class ProductController extends Controller
 {
-    $search = $request->input('search');
+    protected $productService;
 
-    $products = Cache::remember("products_search_{$search}", 600, function () use ($search) {
-        return Product::with('category')
-            ->where('name', 'LIKE', "%$search%")
-            ->paginate(10);
-    });
+    public function __construct(ProductService $productService)
+    {
+        $this->productService = $productService;
+    }
 
-    return view('products.index', compact('products'));
-}
+    public function index(Request $request)
+    {
+        $search = $request->input('search');
+        $page = $request->input('page', 1); // Get the current page (default is 1)
+    
+        // Include the page in the cache key to store separate cache entries for each page
+        $cacheKey = "products_search_{$search}_page_{$page}";
+    
+        $products = Cache::remember($cacheKey, 600, function () use ($search) {
+            return $this->productService->getAllProducts($search);
+        });
+    
+        return view('products.index', compact('products'));
+    }
 ```
 
 ### Clear Cache Manually
