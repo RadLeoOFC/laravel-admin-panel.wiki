@@ -115,6 +115,8 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 ### Screenshot : Results of EXPLAIN command for a sample query.
 
 
+![Explain command in MySql](https://github.com/RadLeoOFC/images/blob/main/task7/Explain%20command%20in%20MySql.jpg?raw=true)
+
 ***
 
 ***
