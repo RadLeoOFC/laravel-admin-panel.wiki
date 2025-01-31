@@ -88,3 +88,8 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 ***
 
 
+### 2.4 Creating CategoryService.php to manage category-related operations.
+
+
+
+### 2.5 Updating `CategoryController.php` using `CategoryService.php`.
