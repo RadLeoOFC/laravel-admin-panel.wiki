@@ -157,22 +157,22 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 
 The project has been successfully pushed to GitHub in the `main `branch.
 
-> Ensure all changes are added
+> Ensure all changes are added:
 `git add .`
 
-> Commit changes with a message
+> Commit changes with a message:
 `git commit -m "Refactored controllers using services."`
 
-> Rename master to main 
+> Rename master to main: 
 `git branch -m master main  `
 
-> Push the local main branch to GitHub
+> Push the local main branch to GitHub:
 `git push -u origin main --force  `
 
-> Create a version tag
+> Create a version tag:
 `git tag v1.0.0  `
  
-> Push the tag to GitHub
+> Push the tag to GitHub:
 `git push origin v1.0.0 ` 
 
  ![Project Pushed to GitHub (main branch)](https://github.com/RadLeoOFC/images/blob/main/task7/Project%20Pushed%20to%20GitHub%20(main%20branch).jpg?raw=true) `
