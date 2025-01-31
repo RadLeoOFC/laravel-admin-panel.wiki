@@ -22,6 +22,8 @@ This report summarizes the process of refactoring, optimizing, and documenting t
 
 Repetitive CRUD operations have been identified in the `CategoryController.php` and `ProductController.php` files.
 
+To improve maintainability, these functionalities were moved into service classes.
+
 - Before Refactoring (ProductController.php):
 
 ![ProductController.php Before Refactoring](https://github.com/RadLeoOFC/images/blob/main/task7/ProductController.php%20Before%20Refactoring.jpg?raw=true)
@@ -64,3 +66,23 @@ class ProductService
 
 ***
 ***
+
+### 2.3 Updating `ProductController.php`
+
+The `ProductController.php` file was modified to use `ProductService.php` instead of directly interacting with models.
+
+ Before & After Refactoring (ProductController.php):
+📌 Insert Screenshots:
+![Before Refactoring](./screenshots/product-controller-before.png)
+![After Refactoring](./screenshots/product-controller-updated.png)
+
+
+
+
+
+
+***
+
+***
+
+
