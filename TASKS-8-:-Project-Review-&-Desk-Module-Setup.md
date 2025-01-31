@@ -40,3 +40,12 @@ Before starting the development, the following technologies and tools were insta
 ```bash
 php artisan --version
 ```
+
+# **3. Database Schema & Migration (Схема базы данных и миграция)**  
+
+## **Creating the Migration (Создание миграции)**  
+To create the `desks` table, the following command was executed:  
+
+Для создания таблицы `desks` была выполнена следующая команда:  
+```bash
+php artisan make:migration create_desks_table --create=desks
