@@ -108,9 +108,8 @@ You can change the default admin credentials in the database.
 │── README.md
 ```
 
-## Available Routes
 
-## 📌 Available Routes
+## Available Routes
 
 | Method  | URL                                        | Description                      | Middleware |
 |---------|--------------------------------------------|----------------------------------|------------|
