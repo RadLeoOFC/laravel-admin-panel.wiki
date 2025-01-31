@@ -151,6 +151,7 @@ public function index(Request $request)
 
 ***
 
-## License
+## About This Project
 
-This project is for educational purposes and is available under the [MIT License](LICENSE).
+This is an educational project created by **Radislav Lebedev** for learning and practice purposes.
+
