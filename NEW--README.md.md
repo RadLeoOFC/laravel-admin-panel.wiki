@@ -101,6 +101,8 @@ You can change the default admin credentials in the database.
 │   │   ├── dashboard.blade.php
 │   │   ├── welcome.blade.php
 │── routes/
+│   │── auth.php
+│   │── console.php
 │   ├── web.php
 │── .env
 │── README.md
