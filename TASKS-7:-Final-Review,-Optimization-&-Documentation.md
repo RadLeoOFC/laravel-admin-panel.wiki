@@ -88,8 +88,6 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 
 ### 2.5 Updating `CategoryController.php` using `CategoryService.php`.
 
-***
-
 ![CategoryController after optimization](https://github.com/RadLeoOFC/images/blob/main/task7/CategoriesController%20after%20optimization.jpg?raw=true)
 
 ***
