@@ -28,6 +28,8 @@ To improve maintainability, these functionalities were moved into service classe
 
 ![ProductController.php Before Refactoring](https://github.com/RadLeoOFC/images/blob/main/task7/ProductController.php%20Before%20Refactoring.jpg?raw=true)
 
+![CategoriesController before optimization](https://github.com/RadLeoOFC/images/blob/main/task7/CategoriesController%20before%20optimization.jpg?raw=true)
+
 ***
 ***
 
