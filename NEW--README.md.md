@@ -92,8 +92,14 @@ You can change the default admin credentials in the database.
 │   │   ├── User.php
 │── resources/
 │   ├── views/
-│   │   ├── products/
+│   │   ├── auth/
 │   │   ├── categories/
+│   │   ├── components/
+│   │   ├── layouts/
+│   │   ├── products/
+│   │   ├── profile/
+│   │   ├── dashboard.blade.php
+│   │   ├── welcome.blade.php
 │── routes/
 │   ├── web.php
 │── .env
