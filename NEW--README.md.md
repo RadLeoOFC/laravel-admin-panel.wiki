@@ -97,8 +97,6 @@ You can change the default admin credentials in the database.
 
 ## HTTP Routes
 
-## 📌 API Endpoints
-
 | Method  | Endpoint              | Description            | Middleware |
 |---------|----------------------|------------------------|------------|
 | **GET**    | `/products`         | List all products      | `auth`     |
