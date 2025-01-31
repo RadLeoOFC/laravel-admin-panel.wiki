@@ -120,3 +120,8 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 ***
 
 ***
+
+3.2. Implementing Query Caching
+
+- Implemented caching for frequently accessed product queries in ProductController.php.
+- Used Cache::remember() to store the search results for 600 seconds (10 minutes).
