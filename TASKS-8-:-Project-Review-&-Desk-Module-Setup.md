@@ -50,3 +50,18 @@ To create the `desks` table, the following command was executed:
 ```bash
 php artisan make:migration create_desks_table --create=desks
 ```
+## **The generated migration file was updated as follows:**   
+
+*Сгенерированный файл миграции был обновлен следующим образом:*  
+```php
+public function up()
+{
+    Schema::create('desks', function (Blueprint $table) {
+        $table->id(); // Primary Key (Первичный ключ)
+        $table->string('name'); // Desk Name (Название стола)
+        $table->string('location')->nullable(); // Location of the desk (Местоположение стола)
+        $table->enum('status', ['available', 'occupied'])->default('available'); // Status (Статус)
+        $table->timestamps(); // created_at & updated_at (Временные метки)
+    });
+}
+```
