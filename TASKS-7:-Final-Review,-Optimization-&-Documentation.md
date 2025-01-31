@@ -152,3 +152,8 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 ***
 
 ***
+
+### 4.2. Updating README.md
+
+- Updated installation instructions in README.md.
+- Added details for setting up the project, running migrations, and accessing the admin panel.
