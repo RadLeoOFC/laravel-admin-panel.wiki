@@ -195,9 +195,9 @@ The project has been successfully pushed to GitHub in the `main `branch.
 ***
 
 ## 7. Conclusion
-The project has been successfully pushed to GitHub in the main branch.
-This is the first release of the project.
 
-**`Version tag: v1.0.0`**
+The first version of the project has been successfully tagged and pushed to GitHub.
+
+`Version: v1.0.0`
 
 The project is now available for use and further improvements.
