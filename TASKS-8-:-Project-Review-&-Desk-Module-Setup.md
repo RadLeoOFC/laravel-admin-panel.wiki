@@ -65,3 +65,12 @@ public function up()
     });
 }
 ```
+
+### **Executing the Migration (Выполнение миграции)**  
+
+After editing, the migration was executed:  
+
+После редактирования миграция была выполнена:  
+```bash
+php artisan migrate
+```
