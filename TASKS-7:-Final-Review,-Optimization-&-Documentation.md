@@ -57,9 +57,7 @@ class ProductService
 }
 ```
 
-### Screenshot:
-
-![ProductService Created](./screenshots/product-service-created.png)
+![ProductService Created:](./screenshots/product-service-created.png)
 
 
 ![Product Service created](https://github.com/RadLeoOFC/images/blob/main/task7/ProductService.jpg?raw=true)
@@ -71,8 +69,7 @@ class ProductService
 
 The `ProductController.php` file was modified to use `ProductService.php` instead of directly interacting with models.
 
- Before & After Refactoring (ProductController.php):
-
+Before & After Refactoring (ProductController.php):
 
 ![Product Controller after optimazation](https://github.com/RadLeoOFC/images/blob/main/task7/ProductController%20after%20rafactoring%20page3.jpg?raw=true)
 
