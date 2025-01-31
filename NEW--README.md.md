@@ -80,12 +80,24 @@ You can change the default admin credentials in the database.
 │── app/
 │   ├── Http/
 │   │   ├── Controllers/
+│   │   │   ├── Auth/
+│   │   │   │   ├──
+│   │   │   │   ├──
+│   │   │   │   ├──
+│   │   │   │   ├──
+│   │   │   │   ├──
+│   │   │   │   ├──
+│   │   │   │   ├──
+│   │   │   │   ├──
+│   │   │   │   ├──
+│   │   │   │   ├──
 │   │   │   ├── ProductController.php
 │   │   │   ├── CategoryController.php
 │   │   │   ├── ProfileController.php
 │   ├── Models/
 │   │   ├── Product.php
 │   │   ├── Category.php
+│   │   ├── User.php
 │── resources/
 │   ├── views/
 │   │   ├── products/
