@@ -90,6 +90,6 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 
 ### 2.4 Creating CategoryService.php to manage category-related operations.
 
-
+![Categories Service](https://github.com/RadLeoOFC/images/blob/main/task7/Categories%20Service.jpg?raw=true)
 
 ### 2.5 Updating `CategoryController.php` using `CategoryService.php`.
