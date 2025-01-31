@@ -74,10 +74,9 @@ class ProductService
 The `ProductController.php` file was modified to use `ProductService.php` instead of directly interacting with models.
 
  Before & After Refactoring (ProductController.php):
-📌 Insert Screenshots:
-![Before Refactoring](./screenshots/product-controller-before.png)
-![After Refactoring](./screenshots/product-controller-updated.png)
 
+
+![Product Controller after optimazation](https://github.com/RadLeoOFC/images/blob/main/task7/ProductController%20after%20rafactoring%20page3.jpg?raw=true)
 
 
 
