@@ -133,3 +133,18 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 ***
 
 ***
+
+## 4. Project Cleanup & Documentation
+### 4.1. Removing Unused Routes, Controllers, and Views
+
+Reviewed routes/web.php and removed unused routes.
+Deleted unnecessary controllers and views.
+
+### Screenshot 8: List of removed routes in routes/web.php.
+
+### Screenshot 9: List of deleted files in app/Http/Controllers/ and resources/views/.
+
+
+***
+
+***
