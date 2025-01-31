@@ -194,7 +194,7 @@ The project has been successfully pushed to GitHub in the `main `branch.
 ***
 ***
 
-## Conclusion
+## 7. Conclusion
 The project has been successfully pushed to GitHub in the main branch.
 This is the first release of the project.
 
