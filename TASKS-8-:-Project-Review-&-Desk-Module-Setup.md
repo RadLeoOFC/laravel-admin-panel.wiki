@@ -1,17 +1,42 @@
-# 📌 Detailed Task Report: Desk Module Implementation  
-**(📌 Подробный отчет по выполнению задачи: Реализация модуля Desk)**  
+# **Project Report: Desk Module Implementation**  
+## **(Отчет о проекте: Реализация модуля Desk)**  
 
 ---
 
-## 🔹 1. Project Setup and Environment Check  
-### _(1. Настройка проекта и проверка окружения)_  
+## **1. Project Overview (Обзор проекта)**  
 
-### ✅ 1.1 Opening the Project in VS Code  
-### _(✅ 1.1 Открытие проекта в VS Code)_  
+### **Objective (Цель проекта)**  
+The primary goal of this project is to integrate a new **Desk** entity into an existing Laravel application. The **Desk** entity will be used for managing desks (workspaces) in an office, a coworking space, or any similar environment.  
 
-I opened the **command prompt (cmd)** and navigated to the project directory:  
-Я открыл **командную строку (cmd)** и перешел в директорию проекта:  
+**Основная цель данного проекта** — внедрение новой сущности **Desk** в существующее Laravel-приложение. **Desk** будет использоваться для управления столами (рабочими местами) в офисе, коворкинге или аналогичной среде.  
 
-```
-cd C:\xampp\htdocs\internship-project
+### **Key Features (Основные функции):**  
+- A **CRUD** (Create, Read, Update, Delete) system for managing desks.  
+- A structured database table to store desk information.  
+- Laravel MVC (Model-View-Controller) implementation.  
+
+- **CRUD**-система (Создание, Чтение, Обновление, Удаление) для управления столами.  
+- Структурированная таблица базы данных для хранения информации о столах.  
+- Реализация MVC (Model-View-Controller) в Laravel.  
+
+---
+
+## **2. Project Setup & Environment (Настройка проекта и среды)**  
+
+### **Environment Setup (Настройка среды)**  
+Before starting the development, the following technologies and tools were installed and configured:  
+
+Перед началом разработки были установлены и настроены следующие технологии и инструменты:  
+
+✅ **Laravel 10+** (PHP-фреймворк)  
+✅ **PHP 8.1+** (Язык программирования)  
+✅ **MySQL 8+** (База данных)  
+✅ **Composer** (Менеджер зависимостей)  
+✅ **VS Code / PHPStorm** (Редактор кода)  
+✅ **Postman** (Инструмент тестирования API)  
+
+🔽 **Screenshot: Laravel version check command**  
+*(скриншот команды проверки версии Laravel)*  
+```bash
+php artisan --version
 ```
