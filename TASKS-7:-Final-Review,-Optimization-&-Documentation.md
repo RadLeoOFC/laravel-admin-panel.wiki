@@ -105,9 +105,9 @@ The `ProductController.php` file was modified to use `ProductService.php` instea
 
 ***
 
-## 2. Database Optimization
+## 3. Database Optimization
 
-### 2.1. Query Performance Analysis (EXPLAIN in MySQL)
+### 3.1. Query Performance Analysis (EXPLAIN in MySQL)
 
 - Used EXPLAIN in MySQL to analyze slow queries and reviewed indexing.
 - Confirmed that appropriate indexes were added for products and categories tables.
