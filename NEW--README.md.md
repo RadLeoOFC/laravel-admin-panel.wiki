@@ -75,6 +75,8 @@ You can change the default admin credentials in the database.
 
 ## Project Structure
 
+> This is a **simplified structure** showing the main directories and files.
+
 ```
 /laravel-admin-panel
 │── app/
