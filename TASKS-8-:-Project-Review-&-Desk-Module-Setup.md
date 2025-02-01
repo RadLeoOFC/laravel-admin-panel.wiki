@@ -105,3 +105,14 @@ class Desk extends Model
 }
 
 ```
+
+# **5. Controller & Routes (Контроллер и маршруты)**  
+
+## **Generating the Controller (Создание контроллера)**  
+
+To manage desk-related logic, a resource controller was created using the following command:  
+
+Для управления логикой, связанной с Desk, был создан ресурсный контроллер с помощью команды:  
+```bash
+php artisan make:controller DeskController --resource
+```
