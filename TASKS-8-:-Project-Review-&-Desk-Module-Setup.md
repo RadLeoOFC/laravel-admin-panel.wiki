@@ -74,3 +74,14 @@ After editing, the migration was executed:
 ```bash
 php artisan migrate
 ```
+
+# **4. Model Implementation (Реализация модели)**  
+
+## **Creating the Model (Создание модели)**  
+
+The **Desk** model was generated using the following command:  
+
+Модель **Desk** была сгенерирована с помощью следующей команды:  
+```bash
+php artisan make:model Desk
+```
