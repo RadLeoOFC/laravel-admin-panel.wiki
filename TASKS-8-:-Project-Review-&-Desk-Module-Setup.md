@@ -448,3 +448,65 @@ For the **Desk module**, three view files were created inside `resources/views/d
 
 resources/views/desks/ ├── index.blade.php # View for listing all desks ├── create.blade.php # View for creating a new desk └── edit.blade.php # View for editing an existing desk
 
+
+---
+
+## **1️⃣ Listing All Desks (`index.blade.php`)**  
+
+This view displays all desks in a table with options to **edit** and **delete** each desk.  
+
+Это представление отображает все столы в виде таблицы с возможностью **редактирования** и **удаления**.  
+
+```php
+@extends('layouts.app')
+
+@section('content')
+    <h1>Desks List</h1>
+    <a href="{{ route('desks.create') }}" class="btn btn-primary">Add New Desk</a>
+
+    @if(session('success'))
+        <div class="alert alert-success">
+            {{ session('success') }}
+        </div>
+    @endif
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Location</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+        @foreach($desks as $desk)
+        <tr>
+            <td>{{ $desk->id }}</td>
+            <td>{{ $desk->name }}</td>
+            <td>{{ $desk->location }}</td>
+            <td>{{ $desk->status }}</td>
+            <td>
+                <a href="{{ route('desks.edit', $desk->id) }}" class="btn btn-warning">Edit</a>
+                
+                <form action="{{ route('desks.destroy', $desk->id) }}" method="POST" style="display:inline;">
+                    @csrf
+                    @method('DELETE')
+                    <button type="submit" class="btn btn-danger" onclick="return confirm('Are you sure?')">Delete</button>
+                </form>
+            </td>
+        </tr>
+        @endforeach
+    </table>
+@endsection
+
+```
+
+### **Explanation (Объяснение кода)**
+
+    The view extends layouts.app, ensuring a consistent layout.
+    A button links to the create page (desks.create).
+    It displays a success message if a desk is added, updated, or deleted.
+    A table loops through $desks and displays each desk with edit and delete options.
+    A confirmation dialog prevents accidental deletions.
+
+🔽 Screenshot: Desk listing page in the UI
+(Скриншот страницы со списком столов в пользовательском интерфейсе)
