@@ -109,6 +109,8 @@ class Desk extends Model
 
 ```
 
+![desk model](https://github.com/RadLeoOFC/images/blob/main/task8/desk_model.jpg?raw=true)
+
 ---
 ---
 
