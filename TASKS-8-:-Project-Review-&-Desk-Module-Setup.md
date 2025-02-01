@@ -33,6 +33,7 @@ Before starting the development, the following technologies and tools were insta
 ```bash
 php artisan --version
 ```
+![Checking the correct environment setup (Laravel, PHP, MySQL).](https://github.com/RadLeoOFC/images/blob/main/task8/Checking%20the%20correct%20environment%20setup%20(Laravel,%20PHP,%20MySQL)..jpg?raw=true)
 
 ---
 ---
