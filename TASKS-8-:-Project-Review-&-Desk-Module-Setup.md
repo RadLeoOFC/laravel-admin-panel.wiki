@@ -689,6 +689,7 @@ The form sends a PUT request using @method('PUT') to update the desk.
 🔽 Screenshot: Edit desk form in the UI
 (Скриншот формы редактирования стола в пользовательском интерфейсе)
 
+![Edit desk form with dropping list](https://github.com/RadLeoOFC/images/blob/main/task8/Edit%20desk%20form%20with%20dropping%20list.jpg?raw=true)
 ---
 
 ## **Summary (Резюме)**
