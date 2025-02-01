@@ -256,5 +256,25 @@ public function index()
     $desks = Desk::all();
     return view('desks.index', compact('desks'));
 }
+```
 
 
+### **Updating Desk Information (Обновление информации о столе)**  
+
+When submitting the edit form, the `update` method is triggered via a `PUT/PATCH` request to `/desks/{desk}`:  
+
+При отправке формы редактирования метод `update` вызывается через `PUT/PATCH`-запрос на `/desks/{desk}`:  
+```php
+public function update(Request $request, Desk $desk)
+{
+    $request->validate([
+        'name' => 'required|string|max:255',
+        'location' => 'nullable|string|max:255',
+        'status' => 'required|in:available,occupied'
+    ]);
+
+    $desk->update($request->all());
+
+    return redirect()->route('desks.index')->with('success', 'Desk updated successfully');
+}
+```
