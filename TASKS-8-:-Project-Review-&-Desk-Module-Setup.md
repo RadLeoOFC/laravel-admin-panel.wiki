@@ -539,6 +539,8 @@ A confirmation dialog prevents accidental deletions.
 🔽 Screenshot: Desk listing page in the UI
 (Скриншот страницы со списком столов в пользовательском интерфейсе)
 
+![Desks index page](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20index%20page.jpg?raw=true)
+
 ---
 
 ## **1️⃣Creating a New Desk (create.blade.php)**
