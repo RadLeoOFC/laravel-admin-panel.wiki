@@ -431,3 +431,18 @@ After deletion, the user is redirected back to the list of desks with a success 
 
 🔽 Screenshot: Delete confirmation dialog in the UI
 (Скриншот окна подтверждения удаления стола в пользовательском интерфейсе)
+
+---
+
+# **7. Views (Представления)**  
+
+## **Overview (Обзор)**  
+
+In Laravel, **views** are responsible for rendering the user interface. They are stored in the `resources/views/` directory and use **Blade** templating engine (`.blade.php`).  
+
+В Laravel **представления (views)** отвечают за отображение пользовательского интерфейса. Они хранятся в каталоге `resources/views/` и используют **шаблонизатор Blade** (`.blade.php`).  
+
+For the **Desk module**, three view files were created inside `resources/views/desks/`:  
+
+Для модуля **Desk** были созданы три представления в `resources/views/desks/`:  
+
