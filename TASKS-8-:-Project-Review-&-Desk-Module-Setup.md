@@ -269,6 +269,26 @@ public function create()
     return view('desks.create');
 }
 ```
+### **Saving a New Desk (Сохранение нового стола)**  
+
+After submitting the create form, the `store` method is triggered via a `POST` request to `/desks`:  
+
+После отправки формы создания вызывается метод `store` через `POST`-запрос на `/desks`:  
+
+```php
+public function store(Request $request)
+{
+    $request->validate([
+        'name' => 'required|string|max:255',
+        'location' => 'nullable|string|max:255',
+        'status' => 'required|in:available,occupied'
+    ]);
+
+    Desk::create($request->all());
+
+    return redirect()->route('desks.index')->with('success', 'Desk added successfully');
+}
+```
 
 ### **Updating Desk Information (Обновление информации о столе)**  
 
