@@ -701,6 +701,8 @@ Screenshot: Edit desk form in the UI
 Screenshot: Full Desk module views in the UI
 (Скриншот всех представлений модуля Desk в пользовательском интерфейсе)
 
+![Full Desk module views in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Full%20Desk%20module%20views%20in%20the%20UI.jpg?raw=true)
+
 ---
 ---
 
@@ -756,7 +758,5 @@ This module can be extended with features like desk booking, user roles, and API
 
 Screenshot: Final working application UI
 (скриншот готового интерфейса приложения)
-
-![Full Desk module views in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Full%20Desk%20module%20views%20in%20the%20UI.jpg?raw=true)
 
 ***
