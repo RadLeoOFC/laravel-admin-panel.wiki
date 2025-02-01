@@ -421,13 +421,13 @@ public function destroy(Desk $desk)
 ### **Explanation (Объяснение кода):**
 Deleting the Desk Record (Удаление записи стола):
 
-    The method finds the specified Desk record and calls the delete() method to remove it from the database.
-    Метод находит указанную запись Desk и вызывает метод delete(), чтобы удалить её из базы данных.
+The method finds the specified Desk record and calls the delete() method to remove it from the database.
+Метод находит указанную запись Desk и вызывает метод delete(), чтобы удалить её из базы данных.
 
 Redirecting the User (Перенаправление пользователя):
 
-    After deletion, the user is redirected back to the list of desks with a success message.
-    После удаления пользователь перенаправляется обратно к списку столов с сообщением об успешном удалении.
+After deletion, the user is redirected back to the list of desks with a success message.
+После удаления пользователь перенаправляется обратно к списку столов с сообщением об успешном удалении.
 
 🔽 Screenshot: Delete confirmation dialog in the UI
 (Скриншот окна подтверждения удаления стола в пользовательском интерфейсе)
