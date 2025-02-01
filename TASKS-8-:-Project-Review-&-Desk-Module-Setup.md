@@ -20,6 +20,7 @@ The primary goal of this project is to integrate a new **Desk** entity into an e
 - Реализация MVC (Model-View-Controller) в Laravel.  
 
 ---
+---
 
 ## **2. Project Setup & Environment (Настройка проекта и среды)**  
 
@@ -40,6 +41,9 @@ Before starting the development, the following technologies and tools were insta
 ```bash
 php artisan --version
 ```
+
+---
+---
 
 # **3. Database Schema & Migration (Схема базы данных и миграция)**  
 
@@ -75,6 +79,10 @@ After editing, the migration was executed:
 php artisan migrate
 ```
 
+---
+---
+
+
 # **4. Model Implementation (Реализация модели)**  
 
 ## **Creating the Model (Создание модели)**  
@@ -105,6 +113,10 @@ class Desk extends Model
 }
 
 ```
+
+---
+---
+
 
 # **5. Controller & Routes (Контроллер и маршруты)**  
 
@@ -433,6 +445,7 @@ After deletion, the user is redirected back to the list of desks with a success 
 (Скриншот окна подтверждения удаления стола в пользовательском интерфейсе)
 
 ---
+---
 
 # **7. Views (Представления)**  
 
@@ -458,45 +471,54 @@ This view displays all desks in a table with options to **edit** and **delete** 
 Это представление отображает все столы в виде таблицы с возможностью **редактирования** и **удаления**.  
 
 ```php
-@extends('layouts.app')
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desk List</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="mb-4">Desks</h1>
+        <a href="{{ route('desks.create') }}" class="btn btn-primary mb-3">Create New Desk</a>
 
-@section('content')
-    <h1>Desks List</h1>
-    <a href="{{ route('desks.create') }}" class="btn btn-primary">Add New Desk</a>
+        @if(session('success'))
+            <div class="alert alert-success">{{ session('success') }}</div>
+        @endif
 
-    @if(session('success'))
-        <div class="alert alert-success">
-            {{ session('success') }}
-        </div>
-    @endif
-
-    <table border="1">
-        <tr>
-            <th>ID</th>
-            <th>Name</th>
-            <th>Location</th>
-            <th>Status</th>
-            <th>Actions</th>
-        </tr>
-        @foreach($desks as $desk)
-        <tr>
-            <td>{{ $desk->id }}</td>
-            <td>{{ $desk->name }}</td>
-            <td>{{ $desk->location }}</td>
-            <td>{{ $desk->status }}</td>
-            <td>
-                <a href="{{ route('desks.edit', $desk->id) }}" class="btn btn-warning">Edit</a>
-                
-                <form action="{{ route('desks.destroy', $desk->id) }}" method="POST" style="display:inline;">
-                    @csrf
-                    @method('DELETE')
-                    <button type="submit" class="btn btn-danger" onclick="return confirm('Are you sure?')">Delete</button>
-                </form>
-            </td>
-        </tr>
-        @endforeach
-    </table>
-@endsection
+        
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach ($desks as $desk)
+                <tr>
+                    <td>{{ $desk->name }}</td>
+                    <td>{{ $desk->location }}</td>
+                    <td>{{ $desk->status }}</td>
+                    <td>
+                        <a href="{{ route('desks.edit', $desk->id) }}" class="btn btn-warning btn-sm">Edit</a>
+                        <form action="{{ route('desks.destroy', $desk->id) }}" method="POST" class="d-inline">
+                            @csrf
+                            @method('DELETE')
+                            <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure?')">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+                @endforeach
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
 
 ```
 
@@ -518,39 +540,57 @@ This view contains a form to add a new desk.
 Это представление содержит форму для добавления нового стола.
 
 ```
-@extends('layouts.app')
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Desk</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1>Create New Desk</h1>
+        <a href="{{ route('desks.index') }}" class="btn btn-secondary mb-3">Back to List</a>
 
-@section('content')
-    <h1>Create Desk</h1>
-    <a href="{{ route('desks.index') }}" class="btn btn-secondary">Back to List</a>
+        
+        @if ($errors->any())
+            <div class="alert alert-danger">
+                <ul>
+                    @foreach ($errors->all() as $error)
+                        <li>{{ $error }}</li>
+                    @endforeach
+                </ul>
+            </div>
+        @endif
 
-    @if ($errors->any())
-        <div class="alert alert-danger">
-            <ul>
-                @foreach ($errors->all() as $error)
-                    <li>{{ $error }}</li>
-                @endforeach
-            </ul>
-        </div>
-    @endif
+        <form action="{{ route('desks.store') }}" method="POST">
+            @csrf
+            <div class="mb-3">
+                <label class="form-label">Desk Name</label>
+                <input type="text" name="name" class="form-control" required>
+            </div>
 
-    <form action="{{ route('desks.store') }}" method="POST">
-        @csrf
-        <label for="name">Name:</label>
-        <input type="text" name="name" required>
+            <div class="mb-3">
+                <label class="form-label">Location</label>
+                <input type="text" name="location" class="form-control" required>
+            </div>
 
-        <label for="location">Location:</label>
-        <input type="text" name="location">
+            <div class="mb-3">
+                <label class="form-label">Status</label>
+                <select name="status" class="form-select">
+                    <option value="available">Available</option>
+                    <option value="occupied">Occupied</option>
+                    <option value="maintenance">Maintenance</option>
+                </select>
+            </div>
 
-        <label for="status">Status:</label>
-        <select name="status">
-            <option value="available">Available</option>
-            <option value="occupied">Occupied</option>
-        </select>
+            <button type="submit" class="btn btn-success">Create Desk</button>
+        </form>
+    </div>
+</body>
+</html>
 
-        <button type="submit" class="btn btn-success">Save Desk</button>
-    </form>
-@endsection
 
 ```
 
@@ -571,41 +611,58 @@ This view loads an existing desk's data into an editable form.
 Это представление загружает существующие данные стола в редактируемую форму.
 
 ```
-@extends('layouts.app')
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Desk</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1>Edit Desk</h1>
+        <a href="{{ route('desks.index') }}" class="btn btn-secondary mb-3">Back to List</a>
 
-@section('content')
-    <h1>Edit Desk</h1>
-    <a href="{{ route('desks.index') }}" class="btn btn-secondary">Back to List</a>
+        @if ($errors->any())
+            <div class="alert alert-danger">
+                <ul>
+                    @foreach ($errors->all() as $error)
+                        <li>{{ $error }}</li>
+                    @endforeach
+                </ul>
+            </div>
+        @endif
 
-    @if ($errors->any())
-        <div class="alert alert-danger">
-            <ul>
-                @foreach ($errors->all() as $error)
-                    <li>{{ $error }}</li>
-                @endforeach
-            </ul>
-        </div>
-    @endif
+        
+        <form action="{{ route('desks.update', $desk->id) }}" method="POST">
+            @csrf
+            @method('PUT')
 
-    <form action="{{ route('desks.update', $desk->id) }}" method="POST">
-        @csrf
-        @method('PUT')
+            <div class="mb-3">
+                <label class="form-label">Desk Name</label>
+                <input type="text" name="name" class="form-control" value="{{ $desk->name }}" required>
+            </div>
 
-        <label for="name">Name:</label>
-        <input type="text" name="name" value="{{ $desk->name }}" required>
+            <div class="mb-3">
+                <label class="form-label">Location</label>
+                <input type="text" name="location" class="form-control" value="{{ $desk->location }}" required>
+            </div>
 
-        <label for="location">Location:</label>
-        <input type="text" name="location" value="{{ $desk->location }}">
+            <div class="mb-3">
+                <label class="form-label">Status</label>
+                <select name="status" class="form-select">
+                    <option value="available" {{ $desk->status == 'available' ? 'selected' : '' }}>Available</option>
+                    <option value="occupied" {{ $desk->status == 'occupied' ? 'selected' : '' }}>Occupied</option>
+                    <option value="maintenance" {{ $desk->status == 'maintenance' ? 'selected' : '' }}>Maintenance</option>
+                </select>
+            </div>
 
-        <label for="status">Status:</label>
-        <select name="status">
-            <option value="available" {{ $desk->status == 'available' ? 'selected' : '' }}>Available</option>
-            <option value="occupied" {{ $desk->status == 'occupied' ? 'selected' : '' }}>Occupied</option>
-        </select>
-
-        <button type="submit" class="btn btn-primary">Update Desk</button>
-    </form>
-@endsection
+            <button type="submit" class="btn btn-primary">Update Desk</button>
+        </form>
+    </div>
+</body>
+</html>
 
 ```
 
