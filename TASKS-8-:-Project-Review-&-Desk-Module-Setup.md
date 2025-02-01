@@ -754,9 +754,6 @@ In this project, we successfully implemented a CRUD system for managing desks us
 ✔ Creating views for user interaction.
 ✔ Managing database records efficiently.
 
-This module can be extended with features like desk booking, user roles, and API integration in future iterations. 🚀
-
-Screenshot: Final working application UI
-(скриншот готового интерфейса приложения)
+This module can be extended with features like desk booking, user roles, and API integration in future iterations. 
 
 ***
