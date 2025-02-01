@@ -415,6 +415,8 @@ After updating the record, the user is redirected back to the list of desks with
 🔽 Screenshot: Desk update form in the UI
 (Скриншот формы обновления стола в пользовательском интерфейсе)
 
+![Desk updated successfully](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20updated%20successfully.jpg?raw=true)
+
 ---
 
 ### **Deleting a Desk (Удаление стола)**  
@@ -443,6 +445,10 @@ After deletion, the user is redirected back to the list of desks with a success 
 
 🔽 Screenshot: Delete confirmation dialog in the UI
 (Скриншот окна подтверждения удаления стола в пользовательском интерфейсе)
+
+![Warning before deletion оf desk](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20before%20deliting.jpg?raw=true)
+
+![Desk after deliting](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20after%20deliting.jpg?raw=true)
 
 ---
 ---
