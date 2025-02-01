@@ -749,10 +749,10 @@ git push origin develop
 # **Conclusion (Заключение)**
 
 In this project, we successfully implemented a CRUD system for managing desks using Laravel. The key takeaways include:
-✔ Understanding Laravel migrations and models.
-✔ Implementing a RESTful controller with CRUD methods.
-✔ Creating views for user interaction.
-✔ Managing database records efficiently.
+- Understanding Laravel migrations and models.
+- Implementing a RESTful controller with CRUD methods.
+- Creating views for user interaction.
+- Managing database records efficiently.
 
 This module can be extended with features like desk booking, user roles, and API integration in future iterations. 
 
