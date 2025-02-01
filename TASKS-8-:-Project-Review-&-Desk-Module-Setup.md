@@ -446,3 +446,4 @@ For the **Desk module**, three view files were created inside `resources/views/d
 
 Для модуля **Desk** были созданы три представления в `resources/views/desks/`:  
 
+resources/views/desks/ ├── index.blade.php # View for listing all desks ├── create.blade.php # View for creating a new desk └── edit.blade.php # View for editing an existing desk
