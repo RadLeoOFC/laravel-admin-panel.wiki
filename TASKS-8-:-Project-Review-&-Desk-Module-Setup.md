@@ -628,3 +628,18 @@ The form sends a PUT request using @method('PUT') to update the desk.
 
 🔽 Screenshot: Full Desk module views in the UI
 (Скриншот всех представлений модуля Desk в пользовательском интерфейсе)
+
+---
+---
+
+# **8. Git Version Control (Управление версиями Git)**  
+
+## **1️⃣ Initializing Git (Инициализация Git)**  
+
+To start tracking changes, initialize Git in the project directory:  
+
+Чтобы начать отслеживать изменения, инициализируйте Git в папке проекта:  
+
+```bash
+git init
+```
