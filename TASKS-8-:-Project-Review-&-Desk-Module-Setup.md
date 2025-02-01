@@ -502,11 +502,11 @@ This view displays all desks in a table with options to **edit** and **delete** 
 
 ### **Explanation (Объяснение кода)**
 
-    The view extends layouts.app, ensuring a consistent layout.
-    A button links to the create page (desks.create).
-    It displays a success message if a desk is added, updated, or deleted.
-    A table loops through $desks and displays each desk with edit and delete options.
-    A confirmation dialog prevents accidental deletions.
+The view extends layouts.app, ensuring a consistent layout.
+A button links to the create page (desks.create).
+It displays a success message if a desk is added, updated, or deleted.
+A table loops through $desks and displays each desk with edit and delete options.
+A confirmation dialog prevents accidental deletions.
 
 🔽 Screenshot: Desk listing page in the UI
 (Скриншот страницы со списком столов в пользовательском интерфейсе)
