@@ -28,7 +28,7 @@ Before starting the development, the following technologies and tools were insta
 -  **VS Code / PHPStorm** (Редактор кода)  
 -  **Postman** (Инструмент тестирования API)  
 
-🔽 **Screenshot: Laravel version check command**  
+**Screenshot: Laravel version check command**  
 *(скриншот команды проверки версии Laravel)*  
 ```bash
 php artisan --version
@@ -249,7 +249,7 @@ Each of these routes corresponds to a function inside the `DeskController`, auto
 
 Каждый из этих маршрутов соответствует функции внутри `DeskController`, автоматически обрабатывая необходимые HTTP-запросы.  
 
-🔽 **Screenshot: web.php route definition**  
+**Screenshot: web.php route definition**  
 *(Скриншот файла web.php с маршрутом DeskController)*  
 
 ![routes of desks](https://github.com/RadLeoOFC/images/blob/main/task8/routes_desk.jpg?raw=true)
@@ -305,7 +305,7 @@ Returning the Edit View (Возвращение представления ре�
 The method passes the Desk record to the edit view for editing.
 Метод передает запись Desk в представление edit для редактирования.
 
-🔽 Screenshot: Desk edit form in the UI
+Screenshot: Desk edit form in the UI
 (Скриншот формы редактирования стола в пользовательском интерфейсе)
 
 ![Desk edit form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20edit%20page.jpg?raw=true)
@@ -358,7 +358,7 @@ public function store(Request $request)
 
 ---
 
-🔽 **Screenshot: Desk creation form in the UI**  
+**Screenshot: Desk creation form in the UI**  
 *(Скриншот формы создания стола в пользовательском интерфейсе)*  
 
 ![Desk creation form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20create%20page.jpg?raw=true)
@@ -416,7 +416,7 @@ After updating the record, the user is redirected back to the list of desks with
 
 После обновления записи пользователь перенаправляется обратно к списку столов с сообщением об успешном обновлении.  
 
-🔽 Screenshot: Desk update form in the UI
+Screenshot: Desk update form in the UI
 (Скриншот формы обновления стола в пользовательском интерфейсе)
 
 ![Desk updated successfully](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20updated%20successfully.jpg?raw=true)
@@ -447,7 +447,7 @@ Redirecting the User (Перенаправление пользователя):
 After deletion, the user is redirected back to the list of desks with a success message.
 После удаления пользователь перенаправляется обратно к списку столов с сообщением об успешном удалении.
 
-🔽 Screenshot: Delete confirmation dialog in the UI
+Screenshot: Delete confirmation dialog in the UI
 (Скриншот окна подтверждения удаления стола в пользовательском интерфейсе)
 
 ![Warning before deletion оf desk](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20before%20deliting.jpg?raw=true)
@@ -474,7 +474,7 @@ resources/views/desks/ ├── index.blade.php # View for listing all desks �
 
 ---
 
-## **1️⃣ Listing All Desks (`index.blade.php`)**  
+## **Listing All Desks (`index.blade.php`)**  
 
 This view displays all desks in a table with options to **edit** and **delete** each desk.  
 
@@ -540,14 +540,14 @@ It displays a success message if a desk is added, updated, or deleted.
 A table loops through $desks and displays each desk with edit and delete options.
 A confirmation dialog prevents accidental deletions.
 
-🔽 Screenshot: Desk listing page in the UI
+Screenshot: Desk listing page in the UI
 (Скриншот страницы со списком столов в пользовательском интерфейсе)
 
 ![Desks index page](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20index%20page.jpg?raw=true)
 
 ---
 
-## **1️⃣Creating a New Desk (create.blade.php)**
+## **Creating a New Desk (create.blade.php)**
 This view contains a form to add a new desk.
 Это представление содержит форму для добавления нового стола.
 
@@ -613,14 +613,14 @@ If there are validation errors, they are displayed in an alert.
 The form uses POST and includes CSRF protection (@csrf).
 The status field uses a dropdown (<select>) to ensure valid inputs.
 
-🔽 Screenshot: Create desk form in the UI
+Screenshot: Create desk form in the UI
 (Скриншот формы создания стола в пользовательском интерфейсе)
 
 ![Create desk form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20create%20form%20in%20the%20UI.jpg?raw=true)
 
 ---
 
-## **3️⃣Editing an Existing Desk (edit.blade.php)**
+## **Editing an Existing Desk (edit.blade.php)**
 This view loads an existing desk's data into an editable form.
 Это представление загружает существующие данные стола в редактируемую форму.
 
@@ -686,7 +686,7 @@ The form is pre-filled with the desk's current data using value="{{ $desk->field
 The selected status is dynamically set with selected.
 The form sends a PUT request using @method('PUT') to update the desk.
 
-🔽 Screenshot: Edit desk form in the UI
+Screenshot: Edit desk form in the UI
 (Скриншот формы редактирования стола в пользовательском интерфейсе)
 
 ![Edit desk form with dropping list](https://github.com/RadLeoOFC/images/blob/main/task8/Edit%20desk%20form%20with%20dropping%20list.jpg?raw=true)
@@ -694,11 +694,11 @@ The form sends a PUT request using @method('PUT') to update the desk.
 
 ## **Summary (Резюме)**
 
-✅ index.blade.php — отображает список столов с кнопками редактирования и удаления.
-✅ create.blade.php — предоставляет форму для добавления нового стола.
-✅ edit.blade.php — загружает существующие данные стола для редактирования.
+- index.blade.php — отображает список столов с кнопками редактирования и удаления.
+- create.blade.php — предоставляет форму для добавления нового стола.
+- edit.blade.php — загружает существующие данные стола для редактирования.
 
-🔽 Screenshot: Full Desk module views in the UI
+Screenshot: Full Desk module views in the UI
 (Скриншот всех представлений модуля Desk в пользовательском интерфейсе)
 
 ---
@@ -706,7 +706,7 @@ The form sends a PUT request using @method('PUT') to update the desk.
 
 # **8. Git Version Control (Управление версиями Git)**  
 
-## **1️⃣ Initializing Git (Инициализация Git)**  
+## **Initializing Git (Инициализация Git)**  
 
 To start tracking changes, initialize Git in the project directory:  
 
@@ -754,7 +754,7 @@ In this project, we successfully implemented a CRUD system for managing desks us
 
 This module can be extended with features like desk booking, user roles, and API integration in future iterations. 🚀
 
-🔽 Screenshot: Final working application UI
+Screenshot: Final working application UI
 (скриншот готового интерфейса приложения)
 
 ![Full Desk module views in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Full%20Desk%20module%20views%20in%20the%20UI.jpg?raw=true)
