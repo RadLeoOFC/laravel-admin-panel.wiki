@@ -230,3 +230,6 @@ In **routes/web.php**, a resourceful route was added:
 use App\Http\Controllers\DeskController;
 
 Route::resource('desks', DeskController::class);
+```
+
+
