@@ -90,3 +90,18 @@ php artisan make:model Desk
 In app/Models/Desk.php, the $fillable attributes were defined to allow mass assignment:
 
 В app/Models/Desk.php были определены $fillable, чтобы разрешить массовое заполнение:
+```php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Desk extends Model
+{
+    use HasFactory;
+
+    protected $fillable = ['name', 'location', 'status'];
+}
+
+```
