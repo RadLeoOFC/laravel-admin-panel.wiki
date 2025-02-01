@@ -616,6 +616,8 @@ The status field uses a dropdown (<select>) to ensure valid inputs.
 🔽 Screenshot: Create desk form in the UI
 (Скриншот формы создания стола в пользовательском интерфейсе)
 
+![Create desk form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20create%20form%20in%20the%20UI.jpg?raw=true)
+
 ---
 
 ## **3️⃣Editing an Existing Desk (edit.blade.php)**
