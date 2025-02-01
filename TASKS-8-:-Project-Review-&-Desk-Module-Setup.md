@@ -308,6 +308,8 @@ The method passes the Desk record to the edit view for editing.
 🔽 Screenshot: Desk edit form in the UI
 (Скриншот формы редактирования стола в пользовательском интерфейсе)
 
+![Desk edit form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20edit%20page.jpg?raw=true)
+
 ---
 
 ### **Saving a New Desk (Сохранение нового стола)**  
@@ -358,6 +360,8 @@ public function store(Request $request)
 
 🔽 **Screenshot: Desk creation form in the UI**  
 *(Скриншот формы создания стола в пользовательском интерфейсе)*  
+
+![Desk creation form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20create%20page.jpg?raw=true)
 
 
 ### **Updating Desk Information (Обновление информации о столе)**  
