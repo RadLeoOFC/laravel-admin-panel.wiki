@@ -563,3 +563,68 @@ The status field uses a dropdown (<select>) to ensure valid inputs.
 
 🔽 Screenshot: Create desk form in the UI
 (Скриншот формы создания стола в пользовательском интерфейсе)
+
+---
+
+## **3️⃣Editing an Existing Desk (edit.blade.php)**
+This view loads an existing desk's data into an editable form.
+Это представление загружает существующие данные стола в редактируемую форму.
+
+```
+@extends('layouts.app')
+
+@section('content')
+    <h1>Edit Desk</h1>
+    <a href="{{ route('desks.index') }}" class="btn btn-secondary">Back to List</a>
+
+    @if ($errors->any())
+        <div class="alert alert-danger">
+            <ul>
+                @foreach ($errors->all() as $error)
+                    <li>{{ $error }}</li>
+                @endforeach
+            </ul>
+        </div>
+    @endif
+
+    <form action="{{ route('desks.update', $desk->id) }}" method="POST">
+        @csrf
+        @method('PUT')
+
+        <label for="name">Name:</label>
+        <input type="text" name="name" value="{{ $desk->name }}" required>
+
+        <label for="location">Location:</label>
+        <input type="text" name="location" value="{{ $desk->location }}">
+
+        <label for="status">Status:</label>
+        <select name="status">
+            <option value="available" {{ $desk->status == 'available' ? 'selected' : '' }}>Available</option>
+            <option value="occupied" {{ $desk->status == 'occupied' ? 'selected' : '' }}>Occupied</option>
+        </select>
+
+        <button type="submit" class="btn btn-primary">Update Desk</button>
+    </form>
+@endsection
+
+```
+
+### **Explanation (Объяснение кода)**
+
+The form is pre-filled with the desk's current data using value="{{ $desk->field }}".
+The selected status is dynamically set with selected.
+The form sends a PUT request using @method('PUT') to update the desk.
+
+🔽 Screenshot: Edit desk form in the UI
+(Скриншот формы редактирования стола в пользовательском интерфейсе)
+
+---
+
+## **Summary (Резюме)**
+
+✅ index.blade.php — отображает список столов с кнопками редактирования и удаления.
+✅ create.blade.php — предоставляет форму для добавления нового стола.
+✅ edit.blade.php — загружает существующие данные стола для редактирования.
+
+🔽 Screenshot: Full Desk module views in the UI
+(Скриншот всех представлений модуля Desk в пользовательском интерфейсе)
