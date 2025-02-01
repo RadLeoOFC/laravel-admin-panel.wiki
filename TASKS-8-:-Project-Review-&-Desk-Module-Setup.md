@@ -235,7 +235,26 @@ Route::resource('desks', DeskController::class);
 <!--StartFragment--><p>This route automatically maps the following endpoints to respective controller actions:</p><p>Этот маршрут автоматически связывает следующие конечные точки с соответствующими методами контроллера:</p>
 
 
-<p>Each of these routes corresponds to a function inside the <code>DeskController</code>, automatically handling the necessary HTTP requests.</p><p>Каждый из этих маршрутов соответствует функции внутри <code>DeskController</code>, автоматически обрабатывая необходимые HTTP-запросы.</p><p>🔽 <strong>Screenshot: web.php route definition</strong><br><em>(Скриншот файла web.php с маршрутом DeskController)</em></p><!--EndFragment-->
-</body>
-</html>
+Each of these routes corresponds to a function inside the `DeskController`, automatically handling the necessary HTTP requests.  
+
+Каждый из этих маршрутов соответствует функции внутри `DeskController`, автоматически обрабатывая необходимые HTTP-запросы.  
+
+🔽 **Screenshot: web.php route definition**  
+*(Скриншот файла web.php с маршрутом DeskController)*  
+
+---
+
+## **Understanding Route Functionality (Понимание функционала маршрутов)**  
+
+### **Displaying All Desks (Вывод списка столов)**  
+When visiting `/desks`, the `index` method retrieves all desk records and passes them to the corresponding view:  
+
+При посещении `/desks` метод `index` получает все записи столов и передает их в соответствующее представление:  
+```php
+public function index()
+{
+    $desks = Desk::all();
+    return view('desks.index', compact('desks'));
+}
+
 
