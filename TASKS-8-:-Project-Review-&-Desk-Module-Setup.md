@@ -217,3 +217,16 @@ class DeskController extends Controller
 ```
 Screenshot: Generated DeskController.php file in VS Code
 (Скриншот сгенерированного файла DeskController.php в VS Code)
+
+
+---
+
+## **Defining Routes (Определение маршрутов)**  
+
+In **routes/web.php**, a resourceful route was added:  
+
+В **routes/web.php** был добавлен ресурсный маршрут:  
+```php
+use App\Http\Controllers\DeskController;
+
+Route::resource('desks', DeskController::class);
