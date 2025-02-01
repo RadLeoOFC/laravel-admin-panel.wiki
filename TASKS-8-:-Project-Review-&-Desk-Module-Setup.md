@@ -643,3 +643,42 @@ To start tracking changes, initialize Git in the project directory:
 ```bash
 git init
 ```
+### **Adding and Committing Changes (Добавление и фиксация изменений)**
+
+Check the status of modified files:
+
+Проверка статуса файлов:
+
+```bash
+git status
+```
+
+Add all changes and commit them:
+Добавление и фиксация изменений:
+
+```bash
+git add .
+git commit -m "Added Desk module with CRUD"
+```
+
+Pushing to GitHub (Отправка в удаленный репозиторий)
+
+```bash
+git push origin develop
+```
+
+---
+---
+
+# **Conclusion (Заключение)**
+
+In this project, we successfully implemented a CRUD system for managing desks using Laravel. The key takeaways include:
+✔ Understanding Laravel migrations and models.
+✔ Implementing a RESTful controller with CRUD methods.
+✔ Creating views for user interaction.
+✔ Managing database records efficiently.
+
+This module can be extended with features like desk booking, user roles, and API integration in future iterations. 🚀
+
+🔽 Screenshot: Final working application UI
+(скриншот готового интерфейса приложения)
