@@ -1,7 +1,4 @@
 # **Project Report: Desk Module Implementation**  
-## **(Отчет о проекте: Реализация модуля Desk)**  
-
----
 
 ## **1. Project Overview (Обзор проекта)**  
 
@@ -11,30 +8,25 @@ The primary goal of this project is to integrate a new **Desk** entity into an e
 **Основная цель данного проекта** — внедрение новой сущности **Desk** в существующее Laravel-приложение. **Desk** будет использоваться для управления столами (рабочими местами) в офисе, коворкинге или аналогичной среде.  
 
 ### **Key Features (Основные функции):**  
-- A **CRUD** (Create, Read, Update, Delete) system for managing desks.  
+- A **CRUD** (Create, Read, Update, Delete) system for managing desks.
 - A structured database table to store desk information.  
 - Laravel MVC (Model-View-Controller) implementation.  
 
-- **CRUD**-система (Создание, Чтение, Обновление, Удаление) для управления столами.  
-- Структурированная таблица базы данных для хранения информации о столах.  
-- Реализация MVC (Model-View-Controller) в Laravel.  
+***
+***
 
----
----
 
 ## **2. Project Setup & Environment (Настройка проекта и среды)**  
 
 ### **Environment Setup (Настройка среды)**  
 Before starting the development, the following technologies and tools were installed and configured:  
 
-Перед началом разработки были установлены и настроены следующие технологии и инструменты:  
-
-✅ **Laravel 10+** (PHP-фреймворк)  
-✅ **PHP 8.1+** (Язык программирования)  
-✅ **MySQL 8+** (База данных)  
-✅ **Composer** (Менеджер зависимостей)  
-✅ **VS Code / PHPStorm** (Редактор кода)  
-✅ **Postman** (Инструмент тестирования API)  
+-  **Laravel 10+** (PHP-фреймворк)  
+-  **PHP 8.1+** (Язык программирования)  
+-  **MySQL 8+** (База данных)  
+-  **Composer** (Менеджер зависимостей)  
+-  **VS Code / PHPStorm** (Редактор кода)  
+-  **Postman** (Инструмент тестирования API)  
 
 🔽 **Screenshot: Laravel version check command**  
 *(скриншот команды проверки версии Laravel)*  
@@ -739,3 +731,4 @@ This module can be extended with features like desk booking, user roles, and API
 
 🔽 Screenshot: Final working application UI
 (скриншот готового интерфейса приложения)
+***
