@@ -257,7 +257,11 @@ public function index()
     return view('desks.index', compact('desks'));
 }
 ```
+### **Creating a Desk (Создание стола)**
 
+When navigating to /desks/create, the create method returns a form to create a new desk:
+
+При переходе на /desks/create метод create возвращает форму для создания нового стола:
 
 ### **Updating Desk Information (Обновление информации о столе)**  
 
