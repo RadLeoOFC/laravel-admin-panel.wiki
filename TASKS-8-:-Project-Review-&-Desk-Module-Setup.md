@@ -127,62 +127,88 @@ The generated controller file **app/Http/Controllers/DeskController.php** contai
 ```php
 namespace App\Http\Controllers;
 
+<?php
+
+namespace App\Http\Controllers;
+
 use App\Models\Desk;
 use Illuminate\Http\Request;
 
 class DeskController extends Controller
 {
-    // Display a listing of the resource
+    /**
+     * Display a listing of the resource
+     */
     public function index()
     {
         $desks = Desk::all();
         return view('desks.index', compact('desks'));
     }
 
-    // Show the form for creating a new resource
+    /**
+     * Show the form for creating a new resource.
+     */
     public function create()
     {
         return view('desks.create');
     }
 
-    // Store a newly created resource in storage
+    /**
+     * Store a newly created resource in storage.
+     */
     public function store(Request $request)
     {
         $request->validate([
-            'name' => 'required|string|max:255',
-            'location' => 'nullable|string|max:255',
-            'status' => 'required|in:available,occupied'
+            'name' => 'required',
+            'location' => 'required',
+            'status' => 'required',
         ]);
 
         Desk::create($request->all());
 
-        return redirect()->route('desks.index')->with('success', 'Desk added successfully');
+        return redirect()->route('desks.index')->with('success', 'Desk created successfully.');
     }
 
-    // Show the form for editing the specified resource
+    /**
+     * Display the specified resource.
+     */
+    public function show(Desk $desk)
+    {
+        //
+    }
+
+    /**
+     * Show the form for editing the specified resource.
+     */
     public function edit(Desk $desk)
     {
         return view('desks.edit', compact('desk'));
     }
 
-    // Update the specified resource in storage
+    /**
+     * Update the specified resource in storage.
+     */
     public function update(Request $request, Desk $desk)
     {
         $request->validate([
-            'name' => 'required|string|max:255',
-            'location' => 'nullable|string|max:255',
-            'status' => 'required|in:available,occupied'
+            'name' => 'required',
+            'location' => 'required',
+            'status' => 'required',
         ]);
 
         $desk->update($request->all());
 
-        return redirect()->route('desks.index')->with('success', 'Desk updated successfully');
+        return redirect()->route('desks.index')->with('success', 'Desk updated successfully.');
     }
 
-    // Remove the specified resource from storage
+    /**
+     * Remove the specified resource from storage.
+     */
     public function destroy(Desk $desk)
     {
         $desk->delete();
-        return redirect()->route('desks.index')->with('success', 'Desk deleted successfully');
+        return redirect()->route('desks.index')->with('success', 'Desk deleted successfully.');
     }
+}
+
 }
