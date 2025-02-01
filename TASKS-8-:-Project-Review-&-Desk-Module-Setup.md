@@ -269,6 +269,22 @@ public function create()
     return view('desks.create');
 }
 ```
+---
+
+### **Editing an Existing Desk (Редактирование существующего стола)**  
+
+When accessing `/desks/{desk}/edit`, the `edit` method fetches the desk's data and returns the edit form:  
+
+При переходе на `/desks/{desk}/edit` метод `edit` получает данные стола и возвращает форму редактирования:  
+
+```php
+public function edit(Desk $desk)
+{
+    return view('desks.edit', compact('desk'));
+}
+```
+---
+
 ### **Saving a New Desk (Сохранение нового стола)**  
 
 After submitting the create form, the `store` method is triggered via a `POST` request to `/desks`:  
@@ -300,20 +316,6 @@ public function store(Request $request)
 - **Поле `name`** является обязательным и должно быть строкой длиной не более 255 символов.  
 - **Поле `location`** является необязательным, но, если указано, должно быть строкой длиной не более 255 символов.  
 - **Поле `status`** должно содержать только значения `available` или `occupied`.  
----
-
-### **Editing an Existing Desk (Редактирование существующего стола)**  
-
-When accessing `/desks/{desk}/edit`, the `edit` method fetches the desk's data and returns the edit form:  
-
-При переходе на `/desks/{desk}/edit` метод `edit` получает данные стола и возвращает форму редактирования:  
-
-```php
-public function edit(Desk $desk)
-{
-    return view('desks.edit', compact('desk'));
-}
-```
 
 ---
 
