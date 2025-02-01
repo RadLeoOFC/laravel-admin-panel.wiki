@@ -233,15 +233,7 @@ Route::resource('desks', DeskController::class);
 ```
 <html><body>
 <!--StartFragment--><p>This route automatically maps the following endpoints to respective controller actions:</p><p>Этот маршрут автоматически связывает следующие конечные точки с соответствующими методами контроллера:</p>
-HTTP Method | Route | Controller Method | Description (Описание)
--- | -- | -- | --
-GET | /desks | index | Display all desks (Показать все столы)
-GET | /desks/create | create | Show form to create a desk (Форма создания стола)
-POST | /desks | store | Store new desk (Сохранение нового стола)
-GET | /desks/{desk} | show | Show details of a desk (Показать детали стола)
-GET | /desks/{desk}/edit | edit | Show form to edit desk (Форма редактирования стола)
-PUT/PATCH | /desks/{desk} | update | Update existing desk (Обновление данных стола)
-DELETE | /desks/{desk} | destroy | Delete a desk (Удаление стола)
+
 
 <p>Each of these routes corresponds to a function inside the <code>DeskController</code>, automatically handling the necessary HTTP requests.</p><p>Каждый из этих маршрутов соответствует функции внутри <code>DeskController</code>, автоматически обрабатывая необходимые HTTP-запросы.</p><p>🔽 <strong>Screenshot: web.php route definition</strong><br><em>(Скриншот файла web.php с маршрутом DeskController)</em></p><!--EndFragment-->
 </body>
