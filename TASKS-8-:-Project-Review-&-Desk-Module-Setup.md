@@ -283,6 +283,19 @@ public function edit(Desk $desk)
     return view('desks.edit', compact('desk'));
 }
 ```
+### **Explanation (Объяснение кода):**
+Fetching the Desk Data (Получение данных стола):
+
+The method retrieves the existing Desk record using route model binding.
+Метод получает существующую запись Desk, используя привязку модели маршрута.
+Returning the Edit View (Возвращение представления редактирования):
+
+The method passes the Desk record to the edit view for editing.
+Метод передает запись Desk в представление edit для редактирования.
+
+🔽 Screenshot: Desk edit form in the UI
+(Скриншот формы редактирования стола в пользовательском интерфейсе)
+
 ---
 
 ### **Saving a New Desk (Сохранение нового стола)**  
