@@ -723,6 +723,8 @@ Pushing to GitHub (Отправка в удаленный репозиторий
 git push origin develop
 ```
 
+![The project was successfuly pushed on GitHub](https://github.com/RadLeoOFC/images/blob/main/task8/github_commit.jpg?raw=true)
+
 ---
 ---
 
