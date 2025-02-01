@@ -116,3 +116,73 @@ To manage desk-related logic, a resource controller was created using the follow
 ```bash
 php artisan make:controller DeskController --resource
 ```
+This command automatically generates a controller with predefined methods for handling CRUD operations.  
+
+Эта команда автоматически создает контроллер с предопределенными методами для обработки операций CRUD.  
+
+The generated controller file **app/Http/Controllers/DeskController.php** contains the following methods:  
+
+Сгенерированный файл контроллера **app/Http/Controllers/DeskController.php** содержит следующие методы:  
+
+```php
+namespace App\Http\Controllers;
+
+use App\Models\Desk;
+use Illuminate\Http\Request;
+
+class DeskController extends Controller
+{
+    // Display a listing of the resource
+    public function index()
+    {
+        $desks = Desk::all();
+        return view('desks.index', compact('desks'));
+    }
+
+    // Show the form for creating a new resource
+    public function create()
+    {
+        return view('desks.create');
+    }
+
+    // Store a newly created resource in storage
+    public function store(Request $request)
+    {
+        $request->validate([
+            'name' => 'required|string|max:255',
+            'location' => 'nullable|string|max:255',
+            'status' => 'required|in:available,occupied'
+        ]);
+
+        Desk::create($request->all());
+
+        return redirect()->route('desks.index')->with('success', 'Desk added successfully');
+    }
+
+    // Show the form for editing the specified resource
+    public function edit(Desk $desk)
+    {
+        return view('desks.edit', compact('desk'));
+    }
+
+    // Update the specified resource in storage
+    public function update(Request $request, Desk $desk)
+    {
+        $request->validate([
+            'name' => 'required|string|max:255',
+            'location' => 'nullable|string|max:255',
+            'status' => 'required|in:available,occupied'
+        ]);
+
+        $desk->update($request->all());
+
+        return redirect()->route('desks.index')->with('success', 'Desk updated successfully');
+    }
+
+    // Remove the specified resource from storage
+    public function destroy(Desk $desk)
+    {
+        $desk->delete();
+        return redirect()->route('desks.index')->with('success', 'Desk deleted successfully');
+    }
+}
