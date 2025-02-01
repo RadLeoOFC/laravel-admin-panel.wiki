@@ -85,3 +85,8 @@ The **Desk** model was generated using the following command:
 ```bash
 php artisan make:model Desk
 ```
+## **Defining Fillable Attributes (Определение заполняемых атрибутов)**
+
+In app/Models/Desk.php, the $fillable attributes were defined to allow mass assignment:
+
+В app/Models/Desk.php были определены $fillable, чтобы разрешить массовое заполнение:
