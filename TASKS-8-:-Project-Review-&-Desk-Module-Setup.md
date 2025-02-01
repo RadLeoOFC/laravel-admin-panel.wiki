@@ -72,6 +72,8 @@ After editing, the migration was executed:
 php artisan migrate
 ```
 
+![desks_table](https://github.com/RadLeoOFC/images/blob/main/task8/desks_table.jpg?raw=true)
+
 ---
 ---
 
