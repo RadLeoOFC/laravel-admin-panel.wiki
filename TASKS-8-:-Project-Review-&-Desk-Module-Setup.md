@@ -263,6 +263,13 @@ When navigating to /desks/create, the create method returns a form to create a n
 
 При переходе на /desks/create метод create возвращает форму для создания нового стола:
 
+```php
+public function create()
+{
+    return view('desks.create');
+}
+```
+
 ### **Updating Desk Information (Обновление информации о столе)**  
 
 When submitting the edit form, the `update` method is triggered via a `PUT/PATCH` request to `/desks/{desk}`:  
