@@ -227,6 +227,7 @@ class DeskController extends Controller
 Screenshot: Generated DeskController.php file in VS Code
 (Скриншот сгенерированного файла DeskController.php в VS Code)
 
+![Desk Controller](https://github.com/RadLeoOFC/images/blob/main/task8/desk_controller.jpg?raw=true)
 
 ---
 
