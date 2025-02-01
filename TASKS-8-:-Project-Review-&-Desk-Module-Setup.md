@@ -402,3 +402,32 @@ After updating the record, the user is redirected back to the list of desks with
 
 🔽 Screenshot: Desk update form in the UI
 (Скриншот формы обновления стола в пользовательском интерфейсе)
+
+---
+
+### **Deleting a Desk (Удаление стола)**  
+
+When sending a `DELETE` request to `/desks/{desk}`, the `destroy` method is triggered to remove the desk:  
+
+При отправке `DELETE`-запроса на `/desks/{desk}` вызывается метод `destroy`, который удаляет стол:  
+
+```php
+public function destroy(Desk $desk)
+{
+    $desk->delete();
+    return redirect()->route('desks.index')->with('success', 'Desk deleted successfully');
+}
+```
+### **Explanation (Объяснение кода):**
+Deleting the Desk Record (Удаление записи стола):
+
+    The method finds the specified Desk record and calls the delete() method to remove it from the database.
+    Метод находит указанную запись Desk и вызывает метод delete(), чтобы удалить её из базы данных.
+
+Redirecting the User (Перенаправление пользователя):
+
+    After deletion, the user is redirected back to the list of desks with a success message.
+    После удаления пользователь перенаправляется обратно к списку столов с сообщением об успешном удалении.
+
+🔽 Screenshot: Delete confirmation dialog in the UI
+(Скриншот окна подтверждения удаления стола в пользовательском интерфейсе)
