@@ -510,3 +510,56 @@ A confirmation dialog prevents accidental deletions.
 
 🔽 Screenshot: Desk listing page in the UI
 (Скриншот страницы со списком столов в пользовательском интерфейсе)
+
+---
+
+## **1️⃣Creating a New Desk (create.blade.php)**
+This view contains a form to add a new desk.
+Это представление содержит форму для добавления нового стола.
+
+```
+@extends('layouts.app')
+
+@section('content')
+    <h1>Create Desk</h1>
+    <a href="{{ route('desks.index') }}" class="btn btn-secondary">Back to List</a>
+
+    @if ($errors->any())
+        <div class="alert alert-danger">
+            <ul>
+                @foreach ($errors->all() as $error)
+                    <li>{{ $error }}</li>
+                @endforeach
+            </ul>
+        </div>
+    @endif
+
+    <form action="{{ route('desks.store') }}" method="POST">
+        @csrf
+        <label for="name">Name:</label>
+        <input type="text" name="name" required>
+
+        <label for="location">Location:</label>
+        <input type="text" name="location">
+
+        <label for="status">Status:</label>
+        <select name="status">
+            <option value="available">Available</option>
+            <option value="occupied">Occupied</option>
+        </select>
+
+        <button type="submit" class="btn btn-success">Save Desk</button>
+    </form>
+@endsection
+
+```
+
+### **Explanation (Объяснение кода) ##
+
+A back button allows navigation back to the list (desks.index).
+If there are validation errors, they are displayed in an alert.
+The form uses POST and includes CSRF protection (@csrf).
+The status field uses a dropdown (<select>) to ensure valid inputs.
+
+🔽 Screenshot: Create desk form in the UI
+(Скриншот формы создания стола в пользовательском интерфейсе)
