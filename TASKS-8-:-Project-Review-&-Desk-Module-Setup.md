@@ -251,6 +251,8 @@ Each of these routes corresponds to a function inside the `DeskController`, auto
 🔽 **Screenshot: web.php route definition**  
 *(Скриншот файла web.php с маршрутом DeskController)*  
 
+![routes of desks](https://github.com/RadLeoOFC/images/blob/main/task8/routes_desk.jpg?raw=true)
+
 ---
 
 ## **Understanding Route Functionality (Понимание функционала маршрутов)**  
