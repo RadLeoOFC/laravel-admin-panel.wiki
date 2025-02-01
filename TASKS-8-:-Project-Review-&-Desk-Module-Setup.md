@@ -290,6 +290,35 @@ public function store(Request $request)
 }
 ```
 
+### **Explanation (Объяснение кода)**  
+
+#### **Validation (Валидация)**  
+- **The `name` field** is required and must be a string with a maximum length of 255 characters.  
+- **The `location` field** is optional but must be a string with a maximum length of 255 characters if provided.  
+- **The `status` field** must be either `available` or `occupied`.  
+
+- **Поле `name`** является обязательным и должно быть строкой длиной не более 255 символов.  
+- **Поле `location`** является необязательным, но, если указано, должно быть строкой длиной не более 255 символов.  
+- **Поле `status`** должно содержать только значения `available` или `occupied`.  
+
+---
+
+#### **Storing the Desk Record (Сохранение записи стола)**  
+- The method creates a new `Desk` record using mass assignment.  
+- Метод создает новую запись `Desk`, используя массовое присвоение.  
+
+---
+
+#### **Redirecting the User (Перенаправление пользователя)**  
+- After storing the record, the user is redirected back to the list of desks with a success message.  
+- После сохранения записи пользователь перенаправляется обратно к списку столов с сообщением об успешном добавлении.  
+
+---
+
+🔽 **Screenshot: Desk creation form in the UI**  
+*(Скриншот формы создания стола в пользовательском интерфейсе)*  
+
+
 ### **Updating Desk Information (Обновление информации о столе)**  
 
 When submitting the edit form, the `update` method is triggered via a `PUT/PATCH` request to `/desks/{desk}`:  
