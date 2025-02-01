@@ -278,3 +278,28 @@ public function update(Request $request, Desk $desk)
     return redirect()->route('desks.index')->with('success', 'Desk updated successfully');
 }
 ```
+### **Explanation (Объяснение кода)**
+
+    Validation (Валидация):
+    The method first validates the incoming request to ensure:
+        The name field is required and must be a string with a maximum length of 255 characters.
+        The location field is optional but must be a string with a maximum length of 255 characters if provided.
+        The status field must be either available or occupied.
+
+    Метод сначала выполняет валидацию входящего запроса, проверяя:
+        Поле name является обязательным и должно быть строкой длиной не более 255 символов.
+        Поле location является необязательным, но, если указано, должно быть строкой длиной не более 255 символов.
+        Поле status должно содержать только значения available или occupied.
+
+    Updating the Desk Record (Обновление записи стола):
+    After successful validation, the update method updates the existing Desk record using mass assignment.
+
+    После успешной валидации метод update обновляет существующую запись Desk, используя массовое присвоение.
+
+    Redirecting the User (Перенаправление пользователя):
+    After updating the record, the user is redirected back to the list of desks with a success message.
+
+    После обновления записи пользователь перенаправляется обратно к списку столов с сообщением об успешном обновлении.
+
+🔽 Screenshot: Desk update form in the UI
+(Скриншот формы обновления стола в пользовательском интерфейсе)
