@@ -554,7 +554,7 @@ This view contains a form to add a new desk.
 
 ```
 
-### **Explanation (Объяснение кода) ##
+### **Explanation (Объяснение кода)**
 
 A back button allows navigation back to the list (desks.index).
 If there are validation errors, they are displayed in an alert.
