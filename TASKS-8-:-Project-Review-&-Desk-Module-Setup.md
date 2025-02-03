@@ -631,9 +631,9 @@ Screenshot: Edit desk form in the UI
 
 ## **Summary**
 
-- index.blade.php — отображает список столов с кнопками редактирования и удаления.
-- create.blade.php — предоставляет форму для добавления нового стола.
-- edit.blade.php — загружает существующие данные стола для редактирования.
+- index.blade.php — displays a list of desks with edit and delete buttons.
+- create.blade.php — provides a form for adding a new desk.
+- edit.blade.php — Loads existing desk data for editing.
 
 Screenshot: Full Desk module views in the UI
 
