@@ -717,7 +717,8 @@ _Screenshot: Full Desk module views in the UI_
 
 ## **Conclusion**
 
-In this project, we successfully implemented a CRUD system for managing desks using Laravel. The key takeaways include:
+In this project, a CRUD system for managing desks was successfully implemented using Laravel. The key takeaways include:
+
 - Understanding Laravel migrations and models.
 - Implementing a RESTful controller with CRUD methods.
 - Creating views for user interaction.
