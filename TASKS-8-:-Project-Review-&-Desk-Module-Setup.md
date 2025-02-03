@@ -422,10 +422,12 @@ In Laravel, **views** are responsible for rendering the user interface. They are
 
 For the **Desk module**, three view files were created inside `resources/views/desks/`:  
 
-resources/views/desks/ 
-├── index.blade.php # View for listing all desks 
-├── create.blade.php # View for creating a new desk 
-└── edit.blade.php # View for editing an existing desk
+```
+resources/views/desks/  
+├── **index.blade.php**  – View for listing all desks  
+├── **create.blade.php**  – View for creating a new desk  
+└── **edit.blade.php**  – View for editing an existing desk  
+```
 
 
 
