@@ -1,13 +1,11 @@
 # **Project Report: Desk Module Implementation**  
 
-## **1. Project Overview (Обзор проекта)**  
+## **1. Project Overview**  
 
-### **Objective (Цель проекта)**  
+### **Objective**  
 The primary goal of this project is to integrate a new **Desk** entity into an existing Laravel application. The **Desk** entity will be used for managing desks (workspaces) in an office, a coworking space, or any similar environment.  
 
-**Основная цель данного проекта** — внедрение новой сущности **Desk** в существующее Laravel-приложение. **Desk** будет использоваться для управления столами (рабочими местами) в офисе, коворкинге или аналогичной среде.  
-
-### **Key Features (Основные функции):**  
+### **Key Features**  
 - A **CRUD** (Create, Read, Update, Delete) system for managing desks.
 - A structured database table to store desk information.  
 - Laravel MVC (Model-View-Controller) implementation.  
@@ -16,20 +14,20 @@ The primary goal of this project is to integrate a new **Desk** entity into an e
 ***
 
 
-## **2. Project Setup & Environment (Настройка проекта и среды)**  
+## **2. Project Setup & Environment**  
 
-### **Environment Setup (Настройка среды)**  
+### **Environment Setup**  
 Before starting the development, the following technologies and tools were installed and configured:  
 
--  **Laravel 10+** (PHP-фреймворк)  
--  **PHP 8.1+** (Язык программирования)  
--  **MySQL 8+** (База данных)  
--  **Composer** (Менеджер зависимостей)  
--  **VS Code / PHPStorm** (Редактор кода)  
--  **Postman** (Инструмент тестирования API)  
+-  **Laravel 10+** (PHP framework)  
+-  **PHP 8.1+** (Programming language)  
+-  **MySQL 8+** (Database)  
+-  **Composer** (Dependency manager)  
+-  **VS Code / PHPStorm** (Code editor)  
+-  **Postman** (API Testing Tool)  
 
 **Screenshot: Laravel version check command**  
-*(скриншот команды проверки версии Laravel)*  
+ 
 ```bash
 php artisan --version
 ```
@@ -38,36 +36,33 @@ php artisan --version
 ---
 ---
 
-# **3. Database Schema & Migration (Схема базы данных и миграция)**  
+# **3. Database Schema & Migration**  
 
-## **Creating the Migration (Создание миграции)**  
+## **Creating the Migration**  
 To create the `desks` table, the following command was executed:  
-
-Для создания таблицы `desks` была выполнена следующая команда:  
+ 
 ```bash
 php artisan make:migration create_desks_table --create=desks
 ```
 ### **The generated migration file was updated as follows:**   
-
-*Сгенерированный файл миграции был обновлен следующим образом:*  
+  
 ```php
 public function up()
 {
     Schema::create('desks', function (Blueprint $table) {
-        $table->id(); // Primary Key (Первичный ключ)
-        $table->string('name'); // Desk Name (Название стола)
-        $table->string('location')->nullable(); // Location of the desk (Местоположение стола)
-        $table->enum('status', ['available', 'occupied'])->default('available'); // Status (Статус)
-        $table->timestamps(); // created_at & updated_at (Временные метки)
+        $table->id(); // Primary Key 
+        $table->string('name'); // Desk Name 
+        $table->string('location')->nullable(); // Location of the desk 
+        $table->enum('status', ['available', 'occupied'])->default('available'); // Status 
+        $table->timestamps(); // created_at & updated_at 
     });
 }
 ```
 
-### **Executing the Migration (Выполнение миграции)**  
+### **Executing the Migration**  
 
 After editing, the migration was executed:  
 
-После редактирования миграция была выполнена:  
 ```bash
 php artisan migrate
 ```
@@ -78,21 +73,19 @@ php artisan migrate
 ---
 
 
-# **4. Model Implementation (Реализация модели)**  
+# **4. Model Implementation**  
 
-## **Creating the Model (Создание модели)**  
+## **Creating the Model**  
 
 The **Desk** model was generated using the following command:  
 
-Модель **Desk** была сгенерирована с помощью следующей команды:  
 ```bash
 php artisan make:model Desk
 ```
-## **Defining Fillable Attributes (Определение заполняемых атрибутов)**
+## **Defining Fillable Attributes**
 
 In app/Models/Desk.php, the $fillable attributes were defined to allow mass assignment:
 
-В app/Models/Desk.php были определены $fillable, чтобы разрешить массовое заполнение:
 ```php
 
 namespace App\Models;
@@ -117,21 +110,16 @@ class Desk extends Model
 
 # **5. Controller & Routes (Контроллер и маршруты)**  
 
-## **Generating the Controller (Создание контроллера)**  
+## **Generating the Controller**  
 
 To manage desk-related logic, a resource controller was created using the following command:  
 
-Для управления логикой, связанной с Desk, был создан ресурсный контроллер с помощью команды:  
 ```bash
 php artisan make:controller DeskController --resource
 ```
-This command automatically generates a controller with predefined methods for handling CRUD operations.  
+This command automatically generates a controller with predefined methods for handling CRUD operations.   
 
-Эта команда автоматически создает контроллер с предопределенными методами для обработки операций CRUD.  
-
-The generated controller file **app/Http/Controllers/DeskController.php** contains the following methods:  
-
-Сгенерированный файл контроллера **app/Http/Controllers/DeskController.php** содержит следующие методы:  
+The generated controller file **app/Http/Controllers/DeskController.php** contains the following methods:   
 
 ```php
 namespace App\Http\Controllers;
@@ -225,43 +213,36 @@ class DeskController extends Controller
 }
 ```
 Screenshot: Generated DeskController.php file in VS Code
-(Скриншот сгенерированного файла DeskController.php в VS Code)
 
 ![Desk Controller](https://github.com/RadLeoOFC/images/blob/main/task8/desk_controller.jpg?raw=true)
 
 ---
 
-## **Defining Routes (Определение маршрутов)**  
+## **Defining Routes**  
 
 In **routes/web.php**, a resourceful route was added:  
-
-В **routes/web.php** был добавлен ресурсный маршрут:  
+ 
 ```php
 use App\Http\Controllers\DeskController;
 
 Route::resource('desks', DeskController::class);
 ```
 <html><body>
-<!--StartFragment--><p>This route automatically maps the following endpoints to respective controller actions:</p><p>Этот маршрут автоматически связывает следующие конечные точки с соответствующими методами контроллера:</p>
+<!--StartFragment--><p>This route automatically maps the following endpoints to respective controller actions:</p>
 
-
-Each of these routes corresponds to a function inside the `DeskController`, automatically handling the necessary HTTP requests.  
-
-Каждый из этих маршрутов соответствует функции внутри `DeskController`, автоматически обрабатывая необходимые HTTP-запросы.  
+Each of these routes corresponds to a function inside the `DeskController`, automatically handling the necessary HTTP requests.   
 
 **Screenshot: web.php route definition**  
-*(Скриншот файла web.php с маршрутом DeskController)*  
 
 ![routes of desks](https://github.com/RadLeoOFC/images/blob/main/task8/routes_desk.jpg?raw=true)
 
 ---
 
-## **Understanding Route Functionality (Понимание функционала маршрутов)**  
+## **Understanding Route Functionality**  
 
-### **Displaying All Desks (Вывод списка столов)**  
+### **Displaying All Desks**  
 When visiting `/desks`, the `index` method retrieves all desk records and passes them to the corresponding view:  
 
-При посещении `/desks` метод `index` получает все записи столов и передает их в соответствующее представление:  
 ```php
 public function index()
 {
@@ -269,11 +250,9 @@ public function index()
     return view('desks.index', compact('desks'));
 }
 ```
-### **Creating a Desk (Создание стола)**
+### **Creating a Desk**
 
 When navigating to /desks/create, the create method returns a form to create a new desk:
-
-При переходе на /desks/create метод create возвращает форму для создания нового стола:
 
 ```php
 public function create()
@@ -283,11 +262,9 @@ public function create()
 ```
 ---
 
-### **Editing an Existing Desk (Редактирование существующего стола)**  
+### **Editing an Existing Desk**  
 
 When accessing `/desks/{desk}/edit`, the `edit` method fetches the desk's data and returns the edit form:  
-
-При переходе на `/desks/{desk}/edit` метод `edit` получает данные стола и возвращает форму редактирования:  
 
 ```php
 public function edit(Desk $desk)
@@ -295,28 +272,23 @@ public function edit(Desk $desk)
     return view('desks.edit', compact('desk'));
 }
 ```
-### **Explanation (Объяснение кода):**
-Fetching the Desk Data (Получение данных стола):
+### **Explanation:**
+Fetching the Desk Data:
 
 The method retrieves the existing Desk record using route model binding.
-Метод получает существующую запись Desk, используя привязку модели маршрута.
-Returning the Edit View (Возвращение представления редактирования):
+Returning the Edit View:
 
 The method passes the Desk record to the edit view for editing.
-Метод передает запись Desk в представление edit для редактирования.
 
 Screenshot: Desk edit form in the UI
-(Скриншот формы редактирования стола в пользовательском интерфейсе)
 
 ![Desk edit form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20edit%20page.jpg?raw=true)
 
 ---
 
-### **Saving a New Desk (Сохранение нового стола)**  
+### **Saving a New Desk**  
 
 After submitting the create form, the `store` method is triggered via a `POST` request to `/desks`:  
-
-После отправки формы создания вызывается метод `store` через `POST`-запрос на `/desks`:  
 
 ```php
 public function store(Request $request)
@@ -333,33 +305,26 @@ public function store(Request $request)
 }
 ```
 
-### **Explanation (Объяснение кода)**  
+### **Explanation**  
 
-#### **Validation (Валидация)**  
+#### **Validation**  
 - **The `name` field** is required and must be a string with a maximum length of 255 characters.  
 - **The `location` field** is optional but must be a string with a maximum length of 255 characters if provided.  
-- **The `status` field** must be either `available` or `occupied`.  
-
-- **Поле `name`** является обязательным и должно быть строкой длиной не более 255 символов.  
-- **Поле `location`** является необязательным, но, если указано, должно быть строкой длиной не более 255 символов.  
-- **Поле `status`** должно содержать только значения `available` или `occupied`.  
+- **The `status` field** must be either `available` or `occupied` or `maintenance`.  
 
 ---
 
-#### **Storing the Desk Record (Сохранение записи стола)**  
+#### **Storing the Desk Record**  
 - The method creates a new `Desk` record using mass assignment.  
-- Метод создает новую запись `Desk`, используя массовое присвоение.  
 
 ---
 
-#### **Redirecting the User (Перенаправление пользователя)**  
+#### **Redirecting the User**  
 - After storing the record, the user is redirected back to the list of desks with a success message.  
-- После сохранения записи пользователь перенаправляется обратно к списку столов с сообщением об успешном добавлении.  
 
 ---
 
 **Screenshot: Desk creation form in the UI**  
-*(Скриншот формы создания стола в пользовательском интерфейсе)*  
 
 ![Desk creation form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20create%20page.jpg?raw=true)
 
@@ -368,7 +333,6 @@ public function store(Request $request)
 
 When submitting the edit form, the `update` method is triggered via a `PUT/PATCH` request to `/desks/{desk}`:  
 
-При отправке формы редактирования метод `update` вызывается через `PUT/PATCH`-запрос на `/desks/{desk}`:  
 ```php
 public function update(Request $request, Desk $desk)
 {
@@ -383,51 +347,39 @@ public function update(Request $request, Desk $desk)
     return redirect()->route('desks.index')->with('success', 'Desk updated successfully');
 }
 ```
-### **Explanation (Объяснение кода)**
+### **Explanation**
 
-### **Validation (Валидация)**  
+### **Validation**  
 
 The method first validates the incoming request to ensure:  
 
-Метод сначала выполняет валидацию входящего запроса, проверяя:  
-
 - **The `name` field** is required and must be a string with a maximum length of 255 characters.  
-- **Поле `name`** является обязательным и должно быть строкой длиной не более 255 символов.  
 
 - **The `location` field** is optional but must be a string with a maximum length of 255 characters if provided.  
-- **Поле `location`** является необязательным, но, если указано, должно быть строкой длиной не более 255 символов.  
 
-- **The `status` field** must be either `available` or `occupied`.  
-- **Поле `status`** должно содержать только значения `available` или `occupied`.  
+- **The `status` field** must be either `available` or `occupied` or `maintenance`.  
 
 ---
 
-### **Updating the Desk Record (Обновление записи стола)**  
+### **Updating the Desk Record**  
 
 After successful validation, the `update` method updates the existing `Desk` record using mass assignment.  
 
-После успешной валидации метод `update` обновляет существующую запись `Desk`, используя массовое присвоение.  
-
 ---
 
-### **Redirecting the User (Перенаправление пользователя)**  
+### **Redirecting the User**  
 
 After updating the record, the user is redirected back to the list of desks with a success message.  
 
-После обновления записи пользователь перенаправляется обратно к списку столов с сообщением об успешном обновлении.  
-
 Screenshot: Desk update form in the UI
-(Скриншот формы обновления стола в пользовательском интерфейсе)
 
 ![Desk updated successfully](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20updated%20successfully.jpg?raw=true)
 
 ---
 
-### **Deleting a Desk (Удаление стола)**  
+### **Deleting a Desk**  
 
 When sending a `DELETE` request to `/desks/{desk}`, the `destroy` method is triggered to remove the desk:  
-
-При отправке `DELETE`-запроса на `/desks/{desk}` вызывается метод `destroy`, который удаляет стол:  
 
 ```php
 public function destroy(Desk $desk)
@@ -436,19 +388,16 @@ public function destroy(Desk $desk)
     return redirect()->route('desks.index')->with('success', 'Desk deleted successfully');
 }
 ```
-### **Explanation (Объяснение кода):**
-Deleting the Desk Record (Удаление записи стола):
+### **Explanation:**
+Deleting the Desk Record:
 
 The method finds the specified Desk record and calls the delete() method to remove it from the database.
-Метод находит указанную запись Desk и вызывает метод delete(), чтобы удалить её из базы данных.
 
-Redirecting the User (Перенаправление пользователя):
+Redirecting the User:
 
 After deletion, the user is redirected back to the list of desks with a success message.
-После удаления пользователь перенаправляется обратно к списку столов с сообщением об успешном удалении.
 
 Screenshot: Delete confirmation dialog in the UI
-(Скриншот окна подтверждения удаления стола в пользовательском интерфейсе)
 
 ![Warning before deletion оf desk](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20before%20deliting.jpg?raw=true)
 
@@ -457,28 +406,21 @@ Screenshot: Delete confirmation dialog in the UI
 ---
 ---
 
-# **7. Views (Представления)**  
+# **7. Views**  
 
-## **Overview (Обзор)**  
+## **Overview**  
 
 In Laravel, **views** are responsible for rendering the user interface. They are stored in the `resources/views/` directory and use **Blade** templating engine (`.blade.php`).  
 
-В Laravel **представления (views)** отвечают за отображение пользовательского интерфейса. Они хранятся в каталоге `resources/views/` и используют **шаблонизатор Blade** (`.blade.php`).  
-
 For the **Desk module**, three view files were created inside `resources/views/desks/`:  
 
-Для модуля **Desk** были созданы три представления в `resources/views/desks/`:  
-
 resources/views/desks/ ├── index.blade.php # View for listing all desks ├── create.blade.php # View for creating a new desk └── edit.blade.php # View for editing an existing desk
-
 
 ---
 
 ## **Listing All Desks (`index.blade.php`)**  
 
 This view displays all desks in a table with options to **edit** and **delete** each desk.  
-
-Это представление отображает все столы в виде таблицы с возможностью **редактирования** и **удаления**.  
 
 ```php
 <!DOCTYPE html>
@@ -532,7 +474,7 @@ This view displays all desks in a table with options to **edit** and **delete** 
 
 ```
 
-### **Explanation (Объяснение кода)**
+### **Explanation**
 
 The view extends layouts.app, ensuring a consistent layout.
 A button links to the create page (desks.create).
@@ -541,7 +483,6 @@ A table loops through $desks and displays each desk with edit and delete options
 A confirmation dialog prevents accidental deletions.
 
 Screenshot: Desk listing page in the UI
-(Скриншот страницы со списком столов в пользовательском интерфейсе)
 
 ![Desks index page](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20index%20page.jpg?raw=true)
 
@@ -549,7 +490,6 @@ Screenshot: Desk listing page in the UI
 
 ## **Creating a New Desk (create.blade.php)**
 This view contains a form to add a new desk.
-Это представление содержит форму для добавления нового стола.
 
 ```
 <!DOCTYPE html>
@@ -606,7 +546,7 @@ This view contains a form to add a new desk.
 
 ```
 
-### **Explanation (Объяснение кода)**
+### **Explanation**
 
 A back button allows navigation back to the list (desks.index).
 If there are validation errors, they are displayed in an alert.
@@ -614,7 +554,6 @@ The form uses POST and includes CSRF protection (@csrf).
 The status field uses a dropdown (<select>) to ensure valid inputs.
 
 Screenshot: Create desk form in the UI
-(Скриншот формы создания стола в пользовательском интерфейсе)
 
 ![Create desk form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20create%20form%20in%20the%20UI.jpg?raw=true)
 
@@ -622,7 +561,6 @@ Screenshot: Create desk form in the UI
 
 ## **Editing an Existing Desk (edit.blade.php)**
 This view loads an existing desk's data into an editable form.
-Это представление загружает существующие данные стола в редактируемую форму.
 
 ```
 <!DOCTYPE html>
@@ -680,62 +618,55 @@ This view loads an existing desk's data into an editable form.
 
 ```
 
-### **Explanation (Объяснение кода)**
+### **Explanation**
 
 The form is pre-filled with the desk's current data using value="{{ $desk->field }}".
 The selected status is dynamically set with selected.
 The form sends a PUT request using @method('PUT') to update the desk.
 
 Screenshot: Edit desk form in the UI
-(Скриншот формы редактирования стола в пользовательском интерфейсе)
 
 ![Edit desk form with dropping list](https://github.com/RadLeoOFC/images/blob/main/task8/Edit%20desk%20form%20with%20dropping%20list.jpg?raw=true)
 ---
 
-## **Summary (Резюме)**
+## **Summary**
 
 - index.blade.php — отображает список столов с кнопками редактирования и удаления.
 - create.blade.php — предоставляет форму для добавления нового стола.
 - edit.blade.php — загружает существующие данные стола для редактирования.
 
 Screenshot: Full Desk module views in the UI
-(Скриншот всех представлений модуля Desk в пользовательском интерфейсе)
 
 ![Full Desk module views in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Full%20Desk%20module%20views%20in%20the%20UI.jpg?raw=true)
 
 ---
 ---
 
-# **8. Git Version Control (Управление версиями Git)**  
+# **8. Git Version Control**  
 
-## **Initializing Git (Инициализация Git)**  
+## **Initializing Git**  
 
 To start tracking changes, initialize Git in the project directory:  
-
-Чтобы начать отслеживать изменения, инициализируйте Git в папке проекта:  
 
 ```bash
 git init
 ```
-### **Adding and Committing Changes (Добавление и фиксация изменений)**
+### **Adding and Committing Changes**
 
 Check the status of modified files:
-
-Проверка статуса файлов:
 
 ```bash
 git status
 ```
 
 Add all changes and commit them:
-Добавление и фиксация изменений:
 
 ```bash
 git add .
 git commit -m "Added Desk module with CRUD"
 ```
 
-Pushing to GitHub (Отправка в удаленный репозиторий)
+Pushing to GitHub
 
 ```bash
 git push origin develop
@@ -746,7 +677,7 @@ git push origin develop
 ---
 ---
 
-# **Conclusion (Заключение)**
+# **Conclusion**
 
 In this project, we successfully implemented a CRUD system for managing desks using Laravel. The key takeaways include:
 - Understanding Laravel migrations and models.
