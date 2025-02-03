@@ -17,6 +17,7 @@ The primary goal of this project is to integrate a new **Desk** entity into an e
 ## **2. Project Setup & Environment**  
 
 ### **Environment Setup**  
+
 Before starting the development, the following technologies and tools were installed and configured:  
 
 -  **Laravel 10+** (PHP framework)  
@@ -26,11 +27,10 @@ Before starting the development, the following technologies and tools were insta
 -  **VS Code / PHPStorm** (Code editor)  
 -  **Postman** (API Testing Tool)  
 
-**Screenshot: Laravel version check command**  
+_Screenshot: Laravel version check command_
  
-```bash
-php artisan --version
-```
+_`php artisan --version`_
+
 ![Checking the correct environment setup (Laravel, PHP, MySQL).](https://github.com/RadLeoOFC/images/blob/main/task8/Checking%20the%20correct%20environment%20setup%20(Laravel,%20PHP,%20MySQL)..jpg?raw=true)
 
 
@@ -42,9 +42,9 @@ php artisan --version
 ### **Creating the Migration**  
 To create the `desks` table, the following command was executed:  
  
-```bash
-php artisan make:migration create_desks_table --create=desks
-```
+`php artisan make:migration create_desks_table --create=desks`
+
+
 ### **The generated migration file was updated as follows:**   
   
 ```php
@@ -64,9 +64,7 @@ public function up()
 
 After editing, the migration was executed:  
 
-```bash
-php artisan migrate
-```
+`php artisan migrate`
 
 ![desks_table](https://github.com/RadLeoOFC/images/blob/main/task8/desks_table.jpg?raw=true)
 
@@ -80,9 +78,9 @@ php artisan migrate
 
 The **Desk** model was generated using the following command:  
 
-```bash
-php artisan make:model Desk
-```
+`php artisan make:model Desk`
+
+
 ### **Defining Fillable Attributes**
 
 In app/Models/Desk.php, the $fillable attributes were defined to allow mass assignment:
@@ -100,13 +98,12 @@ class Desk extends Model
 
     protected $fillable = ['name', 'location', 'status'];
 }
-
 ```
 
 ![desk model](https://github.com/RadLeoOFC/images/blob/main/task8/desk_model.jpg?raw=true)
 
----
----
+
+***
 
 
 ## **5. Controller & Routes**  
@@ -115,9 +112,8 @@ class Desk extends Model
 
 To manage desk-related logic, a resource controller was created using the following command:  
 
-```bash
-php artisan make:controller DeskController --resource
-```
+`php artisan make:controller DeskController --resource`
+
 This command automatically generates a controller with predefined methods for handling CRUD operations.   
 
 The generated controller file **app/Http/Controllers/DeskController.php** contains the following methods:   
@@ -213,11 +209,13 @@ class DeskController extends Controller
 
 }
 ```
-Screenshot: Generated DeskController.php file in VS Code
+_Screenshot: Generated DeskController.php file in VS Code_
 
 ![Desk Controller](https://github.com/RadLeoOFC/images/blob/main/task8/desk_controller.jpg?raw=true)
 
----
+
+***
+
 
 ### **Defining Routes**  
 
@@ -233,11 +231,13 @@ Route::resource('desks', DeskController::class);
 
 Each of these routes corresponds to a function inside the `DeskController`, automatically handling the necessary HTTP requests.   
 
-**Screenshot: web.php route definition**  
+_Screenshot: web.php route definition_
 
 ![routes of desks](https://github.com/RadLeoOFC/images/blob/main/task8/routes_desk.jpg?raw=true)
 
----
+
+***
+
 
 ## **Understanding Route Functionality**  
 
@@ -261,7 +261,9 @@ public function create()
     return view('desks.create');
 }
 ```
----
+
+***
+
 
 ### **Editing an Existing Desk**  
 
@@ -273,6 +275,9 @@ public function edit(Desk $desk)
     return view('desks.edit', compact('desk'));
 }
 ```
+
+***
+
 ### **Explanation:**
 Fetching the Desk Data:
 
@@ -281,11 +286,13 @@ Returning the Edit View:
 
 The method passes the Desk record to the edit view for editing.
 
-Screenshot: Desk edit form in the UI
+_Screenshot: Desk edit form in the UI_
 
 ![Desk edit form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20edit%20page.jpg?raw=true)
 
----
+
+***
+
 
 ### **Saving a New Desk**  
 
@@ -313,22 +320,30 @@ public function store(Request $request)
 - **The `location` field** is optional but must be a string with a maximum length of 255 characters if provided.  
 - **The `status` field** must be either `available` or `occupied` or `maintenance`.  
 
----
+
+***
+
 
 #### **Storing the Desk Record**  
 - The method creates a new `Desk` record using mass assignment.  
 
----
+
+***
+
 
 #### **Redirecting the User**  
+
 - After storing the record, the user is redirected back to the list of desks with a success message.  
 
----
 
-**Screenshot: Desk creation form in the UI**  
+***
+
+
+_Screenshot: Desk creation form in the UI_
 
 ![Desk creation form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20create%20page.jpg?raw=true)
 
+***
 
 ### **Updating Desk Information (Обновление информации о столе)**  
 
@@ -348,6 +363,9 @@ public function update(Request $request, Desk $desk)
     return redirect()->route('desks.index')->with('success', 'Desk updated successfully');
 }
 ```
+
+***
+
 ### **Explanation**
 
 ### **Validation**  
@@ -360,23 +378,29 @@ The method first validates the incoming request to ensure:
 
 - **The `status` field** must be either `available` or `occupied` or `maintenance`.  
 
----
+
+***
+
 
 ### **Updating the Desk Record**  
 
 After successful validation, the `update` method updates the existing `Desk` record using mass assignment.  
 
----
+
+***
+
 
 ### **Redirecting the User**  
 
 After updating the record, the user is redirected back to the list of desks with a success message.  
 
-Screenshot: Desk update form in the UI
+_Screenshot: Desk update form in the UI_
 
 ![Desk updated successfully](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20updated%20successfully.jpg?raw=true)
 
----
+
+***
+
 
 ### **Deleting a Desk**  
 
@@ -389,23 +413,26 @@ public function destroy(Desk $desk)
     return redirect()->route('desks.index')->with('success', 'Desk deleted successfully');
 }
 ```
+
 ### **Explanation:**
-Deleting the Desk Record:
 
-The method finds the specified Desk record and calls the delete() method to remove it from the database.
+**Deleting the Desk Record:**
 
-Redirecting the User:
+The method finds the specified Desk record and calls the `delete()` method to remove it from the database.
 
-After deletion, the user is redirected back to the list of desks with a success message.
+**Redirecting the User:**
 
-Screenshot: Delete confirmation dialog in the UI
+After deletion, the `user` is redirected back to the list of desks with a success message.
+
+_Screenshots: Delete confirmation dialog in the UI_
 
 ![Warning before deletion оf desk](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20before%20deliting.jpg?raw=true)
 
 ![Desk after deliting](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20after%20deliting.jpg?raw=true)
 
----
----
+
+***
+
 
 ## **7. Views**  
 
@@ -415,9 +442,15 @@ In Laravel, **views** are responsible for rendering the user interface. They are
 
 For the **Desk module**, three view files were created inside `resources/views/desks/`:  
 
-resources/views/desks/ ├── index.blade.php # View for listing all desks ├── create.blade.php # View for creating a new desk └── edit.blade.php # View for editing an existing desk
+resources/views/desks/ 
+├── index.blade.php # View for listing all desks 
+├── create.blade.php # View for creating a new desk 
+└── edit.blade.php # View for editing an existing desk
 
----
+
+***
+
+
 
 ### **Listing All Desks (`index.blade.php`)**  
 
@@ -483,16 +516,18 @@ It displays a success message if a desk is added, updated, or deleted.
 A table loops through $desks and displays each desk with edit and delete options.
 A confirmation dialog prevents accidental deletions.
 
-Screenshot: Desk listing page in the UI
+_Screenshot: Desk listing page in the UI_
 
 ![Desks index page](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20index%20page.jpg?raw=true)
 
----
+
+***
+
 
 ### **Creating a New Desk (create.blade.php)**
 This view contains a form to add a new desk.
 
-```
+```php
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -543,8 +578,6 @@ This view contains a form to add a new desk.
     </div>
 </body>
 </html>
-
-
 ```
 
 ### **Explanation**
@@ -554,16 +587,18 @@ If there are validation errors, they are displayed in an alert.
 The form uses POST and includes CSRF protection (@csrf).
 The status field uses a dropdown (<select>) to ensure valid inputs.
 
-Screenshot: Create desk form in the UI
+_Screenshot: Create desk form in the UI_
 
 ![Create desk form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20create%20form%20in%20the%20UI.jpg?raw=true)
 
----
+
+***
+
 
 ### **Editing an Existing Desk (edit.blade.php)**
 This view loads an existing desk's data into an editable form.
 
-```
+```php
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -616,19 +651,24 @@ This view loads an existing desk's data into an editable form.
     </div>
 </body>
 </html>
-
 ```
+
+
+***
+
 
 ### **Explanation**
 
-The form is pre-filled with the desk's current data using value="{{ $desk->field }}".
+The form is pre-filled with the desk's current data using `value="{{ $desk->field }}"`.
 The selected status is dynamically set with selected.
-The form sends a PUT request using @method('PUT') to update the desk.
+The form sends a PUT request using `@method('PUT')` to update the desk.
 
-Screenshot: Edit desk form in the UI
+_Screenshot: Edit desk form in the UI_
 
 ![Edit desk form with dropping list](https://github.com/RadLeoOFC/images/blob/main/task8/Edit%20desk%20form%20with%20dropping%20list.jpg?raw=true)
----
+
+
+***
 
 ## **Summary**
 
@@ -636,42 +676,38 @@ Screenshot: Edit desk form in the UI
 - create.blade.php — provides a form for adding a new desk.
 - edit.blade.php — Loads existing desk data for editing.
 
-Screenshot: Full Desk module views in the UI
+_Screenshot: Full Desk module views in the UI_
 
 ![Full Desk module views in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Full%20Desk%20module%20views%20in%20the%20UI.jpg?raw=true)
 
----
----
+
+***
+
 
 ## **8. Git Version Control**  
 
 ### **Initializing Git**  
 
-To start tracking changes, initialize Git in the project directory:  
+#### To start tracking changes, initialize Git in the project directory:  
 
-```bash
-git init
-```
+`git init`
+
 ### **Adding and Committing Changes**
 
-Check the status of modified files:
+#### Check the status of modified files:
 
-```bash
-git status
-```
+`git status`
 
-Add all changes and commit them:
+#### Add all changes and commit them:
 
-```bash
-git add .
-git commit -m "Added Desk module with CRUD"
-```
+`git add .`
 
-Pushing to GitHub
+`git commit -m "Added Desk module with CRUD"`
 
-```bash
-git push origin develop
-```
+
+#### Pushing to GitHub
+
+`git push origin develop`
 
 ![The project was successfuly pushed on GitHub](https://github.com/RadLeoOFC/images/blob/main/task8/github_commit.jpg?raw=true)
 
@@ -687,6 +723,6 @@ In this project, we successfully implemented a CRUD system for managing desks us
 - Creating views for user interaction.
 - Managing database records efficiently.
 
-This module can be extended with features like desk booking, user roles, and API integration in future iterations. 
+This module can be extended with features like desk booking, user roles, and integration in future iterations. 
 
 ***
