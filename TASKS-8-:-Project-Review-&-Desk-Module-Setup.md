@@ -214,7 +214,6 @@ _Screenshot: Generated DeskController.php file in VS Code_
 ![Desk Controller](https://github.com/RadLeoOFC/images/blob/main/task8/desk_controller.jpg?raw=true)
 
 
-***
 
 
 ### **Defining Routes**  
@@ -262,7 +261,6 @@ public function create()
 }
 ```
 
-***
 
 
 ### **Editing an Existing Desk**  
@@ -276,7 +274,6 @@ public function edit(Desk $desk)
 }
 ```
 
-***
 
 ### **Explanation:**
 Fetching the Desk Data:
@@ -290,8 +287,6 @@ _Screenshot: Desk edit form in the UI_
 
 ![Desk edit form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20edit%20page.jpg?raw=true)
 
-
-***
 
 
 ### **Saving a New Desk**  
@@ -321,14 +316,10 @@ public function store(Request $request)
 - **The `status` field** must be either `available` or `occupied` or `maintenance`.  
 
 
-***
-
 
 #### **Storing the Desk Record**  
 - The method creates a new `Desk` record using mass assignment.  
 
-
-***
 
 
 #### **Redirecting the User**  
@@ -336,16 +327,14 @@ public function store(Request $request)
 - After storing the record, the user is redirected back to the list of desks with a success message.  
 
 
-***
-
-
 _Screenshot: Desk creation form in the UI_
 
 ![Desk creation form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20create%20page.jpg?raw=true)
 
-***
 
-### **Updating Desk Information (Обновление информации о столе)**  
+
+
+### **Updating Desk Information**  
 
 When submitting the edit form, the `update` method is triggered via a `PUT/PATCH` request to `/desks/{desk}`:  
 
@@ -366,7 +355,7 @@ public function update(Request $request, Desk $desk)
 
 ***
 
-### **Explanation**
+## **Explanation**
 
 ### **Validation**  
 
@@ -379,15 +368,9 @@ The method first validates the incoming request to ensure:
 - **The `status` field** must be either `available` or `occupied` or `maintenance`.  
 
 
-***
-
-
 ### **Updating the Desk Record**  
 
 After successful validation, the `update` method updates the existing `Desk` record using mass assignment.  
-
-
-***
 
 
 ### **Redirecting the User**  
@@ -397,9 +380,6 @@ After updating the record, the user is redirected back to the list of desks with
 _Screenshot: Desk update form in the UI_
 
 ![Desk updated successfully](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20updated%20successfully.jpg?raw=true)
-
-
-***
 
 
 ### **Deleting a Desk**  
@@ -446,9 +426,6 @@ resources/views/desks/
 ├── index.blade.php # View for listing all desks 
 ├── create.blade.php # View for creating a new desk 
 └── edit.blade.php # View for editing an existing desk
-
-
-***
 
 
 
@@ -521,8 +498,6 @@ _Screenshot: Desk listing page in the UI_
 ![Desks index page](https://github.com/RadLeoOFC/images/blob/main/task8/Desks%20index%20page.jpg?raw=true)
 
 
-***
-
 
 ### **Creating a New Desk (create.blade.php)**
 This view contains a form to add a new desk.
@@ -592,10 +567,8 @@ _Screenshot: Create desk form in the UI_
 ![Create desk form in the UI](https://github.com/RadLeoOFC/images/blob/main/task8/Desk%20create%20form%20in%20the%20UI.jpg?raw=true)
 
 
-***
 
-
-### **Editing an Existing Desk (edit.blade.php)**
+### Editing an Existing Desk (edit.blade.php)
 This view loads an existing desk's data into an editable form.
 
 ```php
@@ -652,9 +625,6 @@ This view loads an existing desk's data into an editable form.
 </body>
 </html>
 ```
-
-
-***
 
 
 ### **Explanation**
