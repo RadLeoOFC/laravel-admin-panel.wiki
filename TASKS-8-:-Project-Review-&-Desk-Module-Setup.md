@@ -10,7 +10,7 @@ The primary goal of this project is to integrate a new **Desk** entity into an e
 - A structured database table to store desk information.  
 - Laravel MVC (Model-View-Controller) implementation.  
 
-***
+
 ***
 
 
@@ -33,12 +33,13 @@ php artisan --version
 ```
 ![Checking the correct environment setup (Laravel, PHP, MySQL).](https://github.com/RadLeoOFC/images/blob/main/task8/Checking%20the%20correct%20environment%20setup%20(Laravel,%20PHP,%20MySQL)..jpg?raw=true)
 
----
----
 
-# **3. Database Schema & Migration**  
+***
 
-## **Creating the Migration**  
+
+## **3. Database Schema & Migration**  
+
+### **Creating the Migration**  
 To create the `desks` table, the following command was executed:  
  
 ```bash
@@ -69,20 +70,20 @@ php artisan migrate
 
 ![desks_table](https://github.com/RadLeoOFC/images/blob/main/task8/desks_table.jpg?raw=true)
 
----
----
+
+***
 
 
-# **4. Model Implementation**  
+## **4. Model Implementation**  
 
-## **Creating the Model**  
+### **Creating the Model**  
 
 The **Desk** model was generated using the following command:  
 
 ```bash
 php artisan make:model Desk
 ```
-## **Defining Fillable Attributes**
+### **Defining Fillable Attributes**
 
 In app/Models/Desk.php, the $fillable attributes were defined to allow mass assignment:
 
@@ -108,9 +109,9 @@ class Desk extends Model
 ---
 
 
-# **5. Controller & Routes (Контроллер и маршруты)**  
+## **5. Controller & Routes**  
 
-## **Generating the Controller**  
+### **Generating the Controller**  
 
 To manage desk-related logic, a resource controller was created using the following command:  
 
@@ -218,7 +219,7 @@ Screenshot: Generated DeskController.php file in VS Code
 
 ---
 
-## **Defining Routes**  
+### **Defining Routes**  
 
 In **routes/web.php**, a resourceful route was added:  
  
@@ -406,9 +407,9 @@ Screenshot: Delete confirmation dialog in the UI
 ---
 ---
 
-# **7. Views**  
+## **7. Views**  
 
-## **Overview**  
+### **Overview**  
 
 In Laravel, **views** are responsible for rendering the user interface. They are stored in the `resources/views/` directory and use **Blade** templating engine (`.blade.php`).  
 
@@ -418,7 +419,7 @@ resources/views/desks/ ├── index.blade.php # View for listing all desks �
 
 ---
 
-## **Listing All Desks (`index.blade.php`)**  
+### **Listing All Desks (`index.blade.php`)**  
 
 This view displays all desks in a table with options to **edit** and **delete** each desk.  
 
@@ -488,7 +489,7 @@ Screenshot: Desk listing page in the UI
 
 ---
 
-## **Creating a New Desk (create.blade.php)**
+### **Creating a New Desk (create.blade.php)**
 This view contains a form to add a new desk.
 
 ```
@@ -559,7 +560,7 @@ Screenshot: Create desk form in the UI
 
 ---
 
-## **Editing an Existing Desk (edit.blade.php)**
+### **Editing an Existing Desk (edit.blade.php)**
 This view loads an existing desk's data into an editable form.
 
 ```
@@ -642,9 +643,9 @@ Screenshot: Full Desk module views in the UI
 ---
 ---
 
-# **8. Git Version Control**  
+## **8. Git Version Control**  
 
-## **Initializing Git**  
+### **Initializing Git**  
 
 To start tracking changes, initialize Git in the project directory:  
 
@@ -674,10 +675,11 @@ git push origin develop
 
 ![The project was successfuly pushed on GitHub](https://github.com/RadLeoOFC/images/blob/main/task8/github_commit.jpg?raw=true)
 
----
----
 
-# **Conclusion**
+***
+
+
+## **Conclusion**
 
 In this project, we successfully implemented a CRUD system for managing desks using Laravel. The key takeaways include:
 - Understanding Laravel migrations and models.
