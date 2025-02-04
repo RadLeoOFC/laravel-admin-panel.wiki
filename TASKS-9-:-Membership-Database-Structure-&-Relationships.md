@@ -138,3 +138,65 @@ $membership = Membership::create([
 _Screenshot 9: Terminal showing a successful record creation in Tinker._
 
 (Скриншот 9: Созданная запись в Tinker.)
+
+
+### 6.2 Verifying Relationships
+
+The following commands were executed to check if relationships are properly working:
+
+```php
+$user->memberships;
+$desk->memberships;
+```
+
+_Screenshot 10: Tinker output displaying related memberships._
+
+(Скриншот 10: Результат работы запросов в Tinker.)
+
+
+
+
+***
+
+
+## 7. Committing and Pushing Changes to GitHub
+
+### 7.1 Adding Changes to Git
+
+The changes were added to Git and committed with the following commands:
+
+`git add .`
+
+`git commit -m "Added memberships table and Eloquent relationships"`
+
+`git push origin main`
+
+_Screenshot 11: Terminal showing successful Git push._
+
+(Скриншот 11: Успешная отправка изменений в GitHub.)
+
+
+
+
+***
+
+
+
+## 7.2 Verifying Commit on GitHub
+
+The repository was checked to confirm the commit was successfully uploaded.
+
+_Screenshot 12: GitHub repository showing the commit._
+
+(Скриншот 12: Коммит в GitHub.)
+
+
+
+***
+
+
+## 8. Conclusion
+
+The memberships table was successfully created, relationships were established, and data insertion was verified through Tinker. All changes were committed to GitHub.
+
+This report documents the entire process with supporting screenshots for verification.
