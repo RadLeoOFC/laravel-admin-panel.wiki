@@ -10,7 +10,8 @@
 ### **1.1 Opening the Project**
 The terminal was used to navigate to the project directory and start the Laravel development server.
 
-_Screenshot 1: Terminal showing navigation to the project folder and server startup.  _
+_Screenshot 1: Terminal showing navigation to the project folder and server startup._
+
 *(Скриншот 1: Терминал с переходом в папку проекта и запуском сервера.)*
 
 
@@ -18,6 +19,7 @@ _Screenshot 1: Terminal showing navigation to the project folder and server star
 The `.env` file was checked to ensure the database credentials were correctly set.
 
 _Screenshot 2: `.env` file displaying the database settings.  _
+
 *(Скриншот 2: Открытый `.env` файл с настройками базы данных.)*
 
 
@@ -36,6 +38,7 @@ The following command was executed in the terminal:
 The migration file located in database/migrations/ was updated to define the schema.
 
 _Screenshot 3: Opened migration file with added schema and foreign key constraints._
+
 (Скриншот 3: Открытый файл миграции с кодом.)
 
 
@@ -58,6 +61,7 @@ The following command was executed:
 The Membership.php file was updated with belongsTo relationships for User and Desk.
 
 _Screenshot 4: Opened Membership.php file with Eloquent relationships._
+
 (Скриншот 4: Открытый Membership.php файл с кодом.)
 
 
@@ -74,4 +78,63 @@ _Screenshot 4: Opened Membership.php file with Eloquent relationships._
 The hasMany relationship was added to the User model.
 
 _Screenshot 5: User.php file with hasMany relationship added._
+
 (Скриншот 5: Открытый файл User.php с кодом.)
+
+### 4.2 Adding Relationship to Desk.php
+
+The hasMany relationship was also added to the Desk model.
+
+_Screenshot 6: Desk.php file with hasMany relationship added._
+
+(Скриншот 6: Открытый файл Desk.php с кодом.)
+
+
+
+
+***
+
+
+## 5. Running the Migration
+
+The migration was executed using the following command:
+
+`php artisan migrate`
+
+_Screenshot 7: Terminal showing successful migration execution._
+
+(Скриншот 7: Результат выполнения миграции в терминале.)
+
+### 5.1 Verifying the Table in phpMyAdmin
+The memberships table was verified in the database via phpMyAdmin.
+
+_Screenshot 8: phpMyAdmin displaying the memberships table._
+
+(Скриншот 8: Таблица memberships в phpMyAdmin.)
+
+
+***
+
+
+## 6. Testing in Tinker
+
+### 6.1 Creating a Membership Record
+
+The following commands were executed in Tinker to create a new membership record:
+
+```php
+$user = User::find(1);
+$desk = Desk::find(1);
+$membership = Membership::create([
+    'user_id' => $user->id,
+    'desk_id' => $desk->id,
+    'start_date' => now(),
+    'end_date' => now()->addMonth(),
+    'membership_type' => 'monthly',
+    'price' => 100.00
+]);
+```
+
+_Screenshot 9: Terminal showing a successful record creation in Tinker._
+
+(Скриншот 9: Созданная запись в Tinker.)
