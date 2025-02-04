@@ -130,8 +130,6 @@ _Screenshot 9: Terminal showing a successful record creation in Tinker._
 
 ![Created entry in Tinker](https://github.com/MariaGena/Images/blob/main/task9/Created%20entry%20in%20Tinker.jpg?raw=true)
 
-![Created entry in Tinker result](https://github.com/MariaGena/Images/blob/main/task9/Created%20entry%20in%20Tinker%20result.jpg?raw=true)
-
 ### 6.2 Verifying Relationships
 
 The following commands were executed to check if relationships are properly working:
@@ -143,7 +141,7 @@ $desk->memberships;
 
 _Screenshot 10: Tinker output displaying related memberships._
 
-![The result of running queries in Tinker.jpg](https://github.com/MariaGena/Images/blob/main/task9/The%20result%20of%20running%20queries%20in%20Tinker.jpg?raw=true)
+![The result of running queries in Tinker](https://github.com/MariaGena/Images/blob/main/task9/The%20result%20of%20running%20queries%20in%20Tinker.jpg?raw=true)
 
 
 ***
