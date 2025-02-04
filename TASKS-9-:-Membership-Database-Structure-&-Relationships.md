@@ -66,7 +66,7 @@ _Screenshot 4: Opened Membership.php file with Eloquent relationships._
 
 (Скриншот 4: Открытый Membership.php файл с кодом.)
 
-
+![Membership.php file with relationship definitions](https://github.com/MariaGena/Images/blob/main/task9/Edited%20Membership.php%20file%20with%20relationship%20definitions.jpg?raw=true)
 
 
 ***
@@ -83,6 +83,8 @@ _Screenshot 5: User.php file with hasMany relationship added._
 
 (Скриншот 5: Открытый файл User.php с кодом.)
 
+![Edited User.php file with relationship definition](https://github.com/MariaGena/Images/blob/main/task9/Edited%20User.php%20file%20with%20relationship%20definition.jpg?raw=true)
+
 ### 4.2 Adding Relationship to Desk.php
 
 The hasMany relationship was also added to the Desk model.
@@ -91,7 +93,7 @@ _Screenshot 6: Desk.php file with hasMany relationship added._
 
 (Скриншот 6: Открытый файл Desk.php с кодом.)
 
-
+![Edited Desk.php file with relationship definition](https://github.com/MariaGena/Images/blob/main/task9/Edited%20Desk.php%20file%20with%20relationship%20definition..jpg?raw=true)
 
 
 ***
@@ -107,6 +109,8 @@ _Screenshot 7: Terminal showing successful migration execution._
 
 (Скриншот 7: Результат выполнения миграции в терминале.)
 
+![Terminal with successful migration execution](https://github.com/MariaGena/Images/blob/main/task9/Terminal%20with%20successful%20migration%20execution.jpg?raw=true)
+
 ### 5.1 Verifying the Table in phpMyAdmin
 The memberships table was verified in the database via phpMyAdmin.
 
@@ -114,6 +118,7 @@ _Screenshot 8: phpMyAdmin displaying the memberships table._
 
 (Скриншот 8: Таблица memberships в phpMyAdmin.)
 
+![Memberships table in phpMyAdmin](https://github.com/MariaGena/Images/blob/main/task9/Memberships%20table%20in%20phpMyAdmin.jpg?raw=true)
 
 ***
 
@@ -141,6 +146,9 @@ _Screenshot 9: Terminal showing a successful record creation in Tinker._
 
 (Скриншот 9: Созданная запись в Tinker.)
 
+![Created entry in Tinker](https://github.com/MariaGena/Images/blob/main/task9/Created%20entry%20in%20Tinker.jpg?raw=true)
+
+![Created entry in Tinker result](https://github.com/MariaGena/Images/blob/main/task9/Created%20entry%20in%20Tinker%20result.jpg?raw=true)
 
 ### 6.2 Verifying Relationships
 
@@ -155,7 +163,7 @@ _Screenshot 10: Tinker output displaying related memberships._
 
 (Скриншот 10: Результат работы запросов в Tinker.)
 
-
+![The result of running queries in Tinker.jpg](https://github.com/MariaGena/Images/blob/main/task9/The%20result%20of%20running%20queries%20in%20Tinker.jpg?raw=true)
 
 
 ***
@@ -177,7 +185,7 @@ _Screenshot 11: Terminal showing successful Git push._
 
 (Скриншот 11: Успешная отправка изменений в GitHub.)
 
-
+![Terminal showing successful Git push](https://github.com/MariaGena/Images/blob/main/task9/Terminal%20showing%20successful%20Git%20push.jpg?raw=true)
 
 
 ***
@@ -192,7 +200,7 @@ _Screenshot 12: GitHub repository showing the commit._
 
 (Скриншот 12: Коммит в GitHub.)
 
-
+![GitHub repository showing the commit](https://github.com/MariaGena/Images/blob/main/task9/GitHub%20repository%20showing%20the%20commit.jpg?raw=true)
 
 ***
 
