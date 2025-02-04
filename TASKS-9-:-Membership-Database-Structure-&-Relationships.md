@@ -10,14 +10,14 @@
 ### **1.1 Opening the Project**
 The terminal was used to navigate to the project directory and start the Laravel development server.
 
-**Screenshot 1:** Terminal showing navigation to the project folder and server startup.  
+_Screenshot 1: Terminal showing navigation to the project folder and server startup.  _
 *(Скриншот 1: Терминал с переходом в папку проекта и запуском сервера.)*
 
 
 ### **1.2 Checking Database Configuration**
 The `.env` file was checked to ensure the database credentials were correctly set.
 
-**📸 Screenshot 2:** `.env` file displaying the database settings.  
+_Screenshot 2: `.env` file displaying the database settings.  _
 *(Скриншот 2: Открытый `.env` файл с настройками базы данных.)*
 
 
@@ -30,3 +30,48 @@ A migration file for the `memberships` table was created and modified to include
 The following command was executed in the terminal:
 
 `php artisan make:migration create_memberships_table --create=memberships`
+
+### 2.2 Modifying the Migration File
+
+The migration file located in database/migrations/ was updated to define the schema.
+
+_Screenshot 3: Opened migration file with added schema and foreign key constraints._
+(Скриншот 3: Открытый файл миграции с кодом.)
+
+
+
+***
+
+
+## 3. Creating the Membership Model
+
+A model for the memberships table was created and configured with relationships.
+
+### 3.1 Creating the Model
+
+The following command was executed:
+
+`php artisan make:model Membership`
+
+### 3.2 Defining Relationships
+
+The Membership.php file was updated with belongsTo relationships for User and Desk.
+
+_Screenshot 4: Opened Membership.php file with Eloquent relationships._
+(Скриншот 4: Открытый Membership.php файл с кодом.)
+
+
+
+
+***
+
+
+
+## 4. Updating User and Desk Models
+
+### 4.1 Adding Relationship to `User.php`
+
+The hasMany relationship was added to the User model.
+
+_Screenshot 5: User.php file with hasMany relationship added._
+(Скриншот 5: Открытый файл User.php с кодом.)
