@@ -14,6 +14,7 @@ _Screenshot 1: Terminal showing navigation to the project folder and server star
 
 *(Скриншот 1: Терминал с переходом в папку проекта и запуском сервера.)*
 
+![The terminal is launched with transition to the project manager](https://github.com/MariaGena/Images/blob/main/task9/The%20terminal%20is%20launched%20with%20transition%20to%20the%20project%20manager.jpg?raw=true)
 
 ### **1.2 Checking Database Configuration**
 The `.env` file was checked to ensure the database credentials were correctly set.
@@ -22,6 +23,7 @@ _Screenshot 2: `.env` file displaying the database settings.  _
 
 *(Скриншот 2: Открытый `.env` файл с настройками базы данных.)*
 
+![Open .env file with database settings](https://github.com/MariaGena/Images/blob/main/task9/Open%20.env%20file%20with%20database%20settings.jpg?raw=true)
 
 ***
 
