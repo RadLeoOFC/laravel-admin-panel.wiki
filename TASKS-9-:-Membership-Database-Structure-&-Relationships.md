@@ -43,7 +43,7 @@ _Screenshot 3: Opened migration file with added schema and foreign key constrain
 
 (Скриншот 3: Открытый файл миграции с кодом.)
 
-
+![ Open migration file with code](https://github.com/MariaGena/Images/blob/main/task9/Edited%20migration%20file%20with%20table%20structure.jpg?raw=true)
 
 ***
 
