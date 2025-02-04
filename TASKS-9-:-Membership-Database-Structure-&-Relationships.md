@@ -17,7 +17,7 @@ _Screenshot 1: Terminal showing navigation to the project folder and server star
 ### **1.2 Checking Database Configuration**
 The `.env` file was checked to ensure the database credentials were correctly set.
 
-_Screenshot 2: `.env` file displaying the database settings.  _
+_Screenshot 2: `.env` file displaying the database settings._
 
 ![Open .env file with database settings](https://github.com/MariaGena/Images/blob/main/task9/Open%20.env%20file%20with%20database%20settings.jpg?raw=true)
 
