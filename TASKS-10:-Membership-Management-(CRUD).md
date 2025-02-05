@@ -120,41 +120,17 @@ $request->validate([
 
 ## Database Migration and Issue Fixing
 
-### 1. Adding price Column to memberships Table
-
-- Since the price field was missing, a migration was created:
-
-`php artisan make:migration update_price_column_in_memberships_table --table=memberships`
-
-- Code added in the migration file:
-
-```php
-public function up()
-{
-    Schema::table('memberships', function (Blueprint $table) {
-        $table->decimal('price', 8, 2)->nullable()->default(0)->change();
-    });
-}
-```
-
-- Migration executed:
-
-`php artisan migrate`
-
-✅ _Screenshot: Terminal output showing successful migration execution._
-
-
 ### 2. Debugging price Field Issue
 
 - Initial error when trying to create a membership:
 
 `SQLSTATE[HY000]: General error: 1364 Field 'price' doesn't have a default value`
 
-- Fixed by modifying the migration and setting a default value (`default(0)`).
+- Fixed by adding 'price' => 'nullable|numeric|min:0' to create and update methods in MembershipController file.
 
 ✅ _Screenshot: Error message displayed when trying to create a membership._
 
-
+![Error when i tried to add membership to table](https://github.com/MariaGena/Images/blob/main/task10/error%20while%20trying%20to%20add%20membership%20to%20table.png?raw=true)
 
 ***
 
