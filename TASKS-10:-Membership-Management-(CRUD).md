@@ -138,6 +138,7 @@ $request->validate([
 ### 2. Testing Membership Update
 
 - Successfully updated an existing membership through http://127.0.0.1:8000/memberships/{id}/edit.
+
  _Screenshot: Successful membership update confirmation._
 
 ![Membership updated successfully](https://github.com/MariaGena/Images/blob/main/task10/Membership%20updated%20successfully.jpg?raw=true)
