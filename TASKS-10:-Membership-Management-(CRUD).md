@@ -25,18 +25,9 @@ The goal of this task was to implement a full CRUD (Create, Read, Update, Delete
 
 `php artisan serve`
 
-✅ _Screenshot: Laravel running in the browser (http://127.0.0.1:8000)._
+ _Screenshot: Laravel running in the browser (http://127.0.0.1:8000)._
 
 ![Working Laravel server in browser](https://github.com/MariaGena/Images/blob/main/task10/Working%20Laravel%20server%20in%20browser.jpg?raw=true)
-
-### 2. Database Verification
-
-- Checked database structure in **phpMyAdmin**.
-- Ensured that the `memberships` table existed in `intern_db`.
-
-✅ _Screenshot: Database structure showing the `memberships `table._
-
-
 
 
 ***
@@ -49,7 +40,7 @@ The goal of this task was to implement a full CRUD (Create, Read, Update, Delete
 
 `php artisan make:controller MembershipController --resource`
 
-✅ _Screenshot: Terminal showing the successful creation of MembershipController._
+ _Screenshot: Terminal showing the successful creation of MembershipController._
 
 ![Successful creation of MembershipController](https://github.com/MariaGena/Images/blob/main/task10/make%20controller%20command%20in%20terminal.jpg?raw=true)
 
@@ -61,7 +52,7 @@ The following route was added to routes/web.php:
 Route::resource('memberships', MembershipController::class)->middleware('auth');
 ```
 
-✅ _Screenshot: Code snippet from routes/web.php including the resource route._
+ _Screenshot: Code snippet from routes/web.php including the resource route._
  _Route::resource('memberships', MembershipController::class)->middleware('auth');._
 
 ![Edited route code](https://github.com/MariaGena/Images/blob/main/task10/Edited%20route%20code%20with%20membership.jpg?raw=true)
@@ -82,7 +73,7 @@ $request->validate([
 ]);
 ```
 
-✅ _Screenshot: Code snippet of the `store()` method in `MembershipController`._
+ _Screenshot: Code snippet of the `store()` method in `MembershipController`._
 
 ![Method store() in MembershipController](https://github.com/MariaGena/Images/blob/main/task10/Method%20store()%20in%20MembershipController.jpg?raw=true)
 
@@ -94,7 +85,7 @@ $request->validate([
 
 - Styled with Bootstrap, including fields for user, desk, membership type, start date, end date, and price.
 
-✅ _Screenshot: Rendered form for creating a membership._
+ _Screenshot: Rendered form for creating a membership._
 
 ![Create Membership form in web](https://github.com/MariaGena/Images/blob/main/task10/Create%20Membership%20window%20in%20web.jpg?raw=true)
 
@@ -103,7 +94,7 @@ $request->validate([
 - Implemented using Bootstrap styling.
 - Fields pre-filled with existing membership data.
 
-✅ _Screenshot: Rendered form for editing an existing membership._
+ _Screenshot: Rendered form for editing an existing membership._
 
 ![Edit Membership window in web](https://github.com/MariaGena/Images/blob/main/task10/Edit%20Membership%20window%20in%20web.jpg?raw=true)
 
@@ -111,7 +102,7 @@ $request->validate([
 
 - Displays all memberships with options to edit and delete.
 
-✅ _Screenshot: Rendered membership list page._
+ _Screenshot: Rendered membership list page._
 
 ![Membership list](https://github.com/MariaGena/Images/blob/main/task10/Membership%20list.jpg?raw=true)
 
@@ -128,7 +119,7 @@ $request->validate([
 
 - Fixed by adding 'price' => 'nullable|numeric|min:0' to create and update methods in MembershipController file.
 
-✅ _Screenshot: Error message displayed when trying to create a membership._
+ _Screenshot: Error message displayed when trying to create a membership._
 
 ![Error when i tried to add membership to table](https://github.com/MariaGena/Images/blob/main/task10/error%20while%20trying%20to%20add%20membership%20to%20table.png?raw=true)
 
@@ -140,14 +131,14 @@ $request->validate([
 
 - Successfully created a membership through http://127.0.0.1:8000/memberships/create.
 
-✅ _Screenshot: Successful membership creation confirmation._
+ _Screenshot: Successful membership creation confirmation._
 
 
 
 ### 2. Testing Membership Update
 
 - Successfully updated an existing membership through http://127.0.0.1:8000/memberships/{id}/edit.
-✅_Screenshot: Successful membership update confirmation._
+ _Screenshot: Successful membership update confirmation._
 
 ![Membership updated successfully](https://github.com/MariaGena/Images/blob/main/task10/Membership%20updated%20successfully.jpg?raw=true)
 
@@ -155,7 +146,7 @@ $request->validate([
 
 - Successfully deleted a membership from the list.
 
-✅ _Screenshot: Successful deletion confirmation._
+ _Screenshot: Successful deletion confirmation._
 
 ![Membership deleted successfully](https://github.com/MariaGena/Images/blob/main/task10/Membership%20deleted%20successfully.jpg?raw=true)
 
@@ -172,7 +163,7 @@ $request->validate([
 
 `git push origin develop`
 
-✅ _Screenshot: Terminal showing successful commit and push._
+ _Screenshot: Terminal showing successful commit and push._
 
 ![Successful git push](https://github.com/MariaGena/Images/blob/main/task10/Successful%20git%20push.jpg?raw=true)
 
