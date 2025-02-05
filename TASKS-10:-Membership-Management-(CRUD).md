@@ -25,7 +25,7 @@ The goal of this task was to implement a full CRUD (Create, Read, Update, Delete
 
 `php artisan serve`
 
-✅_Screenshot: Laravel running in the browser (http://127.0.0.1:8000)._
+✅ _Screenshot: Laravel running in the browser (http://127.0.0.1:8000)._
 
 
 
@@ -34,7 +34,7 @@ The goal of this task was to implement a full CRUD (Create, Read, Update, Delete
 - Checked database structure in **phpMyAdmin**.
 - Ensured that the `memberships` table existed in `intern_db`.
 
-✅_Screenshot: Database structure showing the `memberships `table._
+✅ _Screenshot: Database structure showing the `memberships `table._
 
 
 
