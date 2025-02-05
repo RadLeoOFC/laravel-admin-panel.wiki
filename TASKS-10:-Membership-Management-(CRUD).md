@@ -157,4 +157,59 @@ public function up()
 
 ***
 
+## Testing and Final Verification
 
+### 1. Testing Membership Creation
+
+- Successfully created a membership through http://127.0.0.1:8000/memberships/create.
+
+✅ _Screenshot: Successful membership creation confirmation._
+
+
+
+### 2. Testing Membership Update
+
+- Successfully updated an existing membership through http://127.0.0.1:8000/memberships/{id}/edit.
+✅_Screenshot: Successful membership update confirmation._
+
+
+
+### 3. Testing Membership Deletion
+
+- Successfully deleted a membership from the list.
+
+✅ _Screenshot: Successful deletion confirmation._
+
+
+
+
+***
+
+## GitHub Commit and Push
+
+- The final code was committed and pushed to GitHub:
+
+`git add .`
+
+`git commit -m "Implemented membership CRUD functionality with price field"`
+
+`git push origin develop`
+
+✅ _Screenshot: Terminal showing successful commit and push._
+
+
+
+
+***
+
+
+## Conclusion
+
+This project successfully implemented a complete CRUD functionality for managing memberships in Laravel, incorporating Bootstrap styling and fixing database issues related to the `price` field. The system now allows users to:
+
+- Create memberships with all necessary fields.
+- Edit existing memberships with pre-filled data.
+- View a list of all memberships.
+- Delete memberships when needed.
+
+All functionalities were tested, verified, and successfully pushed to the GitHub repository. 
