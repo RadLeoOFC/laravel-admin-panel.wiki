@@ -85,7 +85,7 @@ $request->validate([
 
 - Styled with Bootstrap, including fields for user, desk, membership type, start date, end date, and price.
 
- _Screenshot: Rendered form for creating a membership._
+ _Screenshot: The form for creating a membership._
 
 ![Create Membership form in web](https://github.com/MariaGena/Images/blob/main/task10/Create%20Membership%20window%20in%20web.jpg?raw=true)
 
@@ -94,7 +94,7 @@ $request->validate([
 - Implemented using Bootstrap styling.
 - Fields pre-filled with existing membership data.
 
- _Screenshot: Rendered form for editing an existing membership._
+ _Screenshot: The form for editing an existing membership._
 
 ![Edit Membership window in web](https://github.com/MariaGena/Images/blob/main/task10/Edit%20Membership%20window%20in%20web.jpg?raw=true)
 
@@ -102,7 +102,7 @@ $request->validate([
 
 - Displays all memberships with options to edit and delete.
 
- _Screenshot: Rendered membership list page._
+ _Screenshot: The membership list page._
 
 ![Membership list](https://github.com/MariaGena/Images/blob/main/task10/Membership%20list.jpg?raw=true)
 
