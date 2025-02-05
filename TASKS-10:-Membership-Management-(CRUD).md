@@ -88,4 +88,35 @@ $request->validate([
 
 ***
 
+## Frontend Implementation (Blade Views)
+
+### 1. Creating Membership Form (`create.blade.ph`p)
+
+- Styled with Bootstrap, including fields for user, desk, membership type, start date, end date, and price.
+
+✅ _Screenshot: Rendered form for creating a membership._
+
+
+### 2. Editing Membership Form (`edit.blade.php`)
+
+- Implemented using Bootstrap styling.
+- Fields pre-filled with existing membership data.
+
+✅ _Screenshot: Rendered form for editing an existing membership._
+
+
+
+### 3. Membership List (`index.blade.php`)
+
+- Displays all memberships with options to edit and delete.
+
+✅ _Screenshot: Rendered membership list page._
+
+
+
+
+***
+
+
+
 
