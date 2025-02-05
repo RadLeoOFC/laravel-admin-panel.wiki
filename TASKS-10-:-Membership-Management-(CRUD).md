@@ -15,13 +15,13 @@ The goal of this task was to implement a full CRUD (Create, Read, Update, Delete
 
 ## Project Setup and Preparation
 
-**Environment Setup**
+### 1. Environment Setup
 
 - Laravel project location: C:\xampp\htdocs\internship-project
 - Database: intern_db
 - GitHub repository: laravel-admin-panel
 
-1. Executed command to run the Laravel server:
+- Executed command to run the Laravel server:
 
 `php artisan serve`
 
@@ -29,7 +29,7 @@ The goal of this task was to implement a full CRUD (Create, Read, Update, Delete
 
 
 
-2. Database Verification
+### 2. Database Verification
 
 - Checked database structure in **phpMyAdmin**.
 - Ensured that the `memberships` table existed in `intern_db`.
