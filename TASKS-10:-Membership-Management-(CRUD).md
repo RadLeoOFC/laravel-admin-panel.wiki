@@ -27,7 +27,7 @@ The goal of this task was to implement a full CRUD (Create, Read, Update, Delete
 
 ✅ _Screenshot: Laravel running in the browser (http://127.0.0.1:8000)._
 
-
+![Working Laravel server in browser](https://github.com/MariaGena/Images/blob/main/task10/Working%20Laravel%20server%20in%20browser.jpg?raw=true)
 
 ### 2. Database Verification
 
@@ -51,7 +51,7 @@ The goal of this task was to implement a full CRUD (Create, Read, Update, Delete
 
 ✅ _Screenshot: Terminal showing the successful creation of MembershipController._
 
-
+![Successful creation of MembershipController](https://github.com/MariaGena/Images/blob/main/task10/make%20controller%20command%20in%20terminal.jpg?raw=true)
 
 ### 2. Defining Routes
 
@@ -64,7 +64,7 @@ Route::resource('memberships', MembershipController::class)->middleware('auth');
 ✅ _Screenshot: Code snippet from routes/web.php including the resource route._
  _Route::resource('memberships', MembershipController::class)->middleware('auth');._
 
-
+![Edited route code](https://github.com/MariaGena/Images/blob/main/task10/Edited%20route%20code%20with%20membership.jpg?raw=true)
 
 ### 3. Implementing Controller Methods
 
@@ -84,7 +84,7 @@ $request->validate([
 
 ✅ _Screenshot: Code snippet of the `store()` method in `MembershipController`._
 
-
+![Method store() in MembershipController](https://github.com/MariaGena/Images/blob/main/task10/Method%20store()%20in%20MembershipController.jpg?raw=true)
 
 ***
 
@@ -96,6 +96,7 @@ $request->validate([
 
 ✅ _Screenshot: Rendered form for creating a membership._
 
+![Create Membership form in web](https://github.com/MariaGena/Images/blob/main/task10/Create%20Membership%20window%20in%20web.jpg?raw=true)
 
 ### 2. Editing Membership Form (`edit.blade.php`)
 
@@ -104,7 +105,7 @@ $request->validate([
 
 ✅ _Screenshot: Rendered form for editing an existing membership._
 
-
+![Edit Membership window in web](https://github.com/MariaGena/Images/blob/main/task10/Edit%20Membership%20window%20in%20web.jpg?raw=true)
 
 ### 3. Membership List (`index.blade.php`)
 
@@ -172,7 +173,7 @@ public function up()
 - Successfully updated an existing membership through http://127.0.0.1:8000/memberships/{id}/edit.
 ✅_Screenshot: Successful membership update confirmation._
 
-
+![Membership updated successfully](https://github.com/MariaGena/Images/blob/main/task10/Membership%20updated%20successfully.jpg?raw=true)
 
 ### 3. Testing Membership Deletion
 
@@ -180,7 +181,7 @@ public function up()
 
 ✅ _Screenshot: Successful deletion confirmation._
 
-
+![Membership deleted successfully](https://github.com/MariaGena/Images/blob/main/task10/Membership%20deleted%20successfully.jpg?raw=true)
 
 
 ***
@@ -197,7 +198,7 @@ public function up()
 
 ✅ _Screenshot: Terminal showing successful commit and push._
 
-
+![Successful git push](https://github.com/MariaGena/Images/blob/main/task10/Successful%20git%20push.jpg?raw=true)
 
 
 ***
