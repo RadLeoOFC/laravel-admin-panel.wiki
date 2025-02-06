@@ -49,23 +49,11 @@ _Screenshot: "UI error when selecting an occupied desk"_
 
 ![UI error when selecting an occupied desk](https://github.com/MariaGena/Images/blob/main/task11/UI%20error%20when%20selecting%20an%20occupied%20desk.jpg?raw=true)
 
-***
-
-### **4. Testing the Logic in Tinker**
-To verify the correctness of the desk availability check, test data was inserted into the database, and queries were run using Laravel Tinker.
-
-- A test booking was created.
-- A conflicting booking attempt was checked using the same query logic as in the controller.
-
-_Screenshot: "Testing desk availability logic via Tinker"_   
-
-
-
 
 
 ***
 
-### **5. GitHub Commit and Push**
+### **4. GitHub Commit and Push**
 After confirming that the feature worked as expected, all changes were committed and pushed to GitHub.
 
 Screenshot: "Successful commit of changes"  
