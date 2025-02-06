@@ -63,21 +63,6 @@ _Screenshot: EXPLAIN SELECT * FROM memberships WHERE start_date = '2025-02-01' A
 ![Comand result   EXPLAIN SELECT FROM memberships WHERE start_date = '2025-02-01' AND end_date = '2025-02-21' ](https://github.com/MariaGena/Images/blob/main/task11/EXPLAIN%20SELECT%20%20FROM%20memberships%20WHERE%20start_date%20=%20'2025-02-01'%20AND%20end_date%20=%20'2025-02-21';.jpg?raw=true)
 
 
-#### Alternative Query Optimization
-
-Instead of using `get()` to fetch all records, the `exists()` method was used:
-
-```php
-$isBooked = Membership::where('desk_id', $request->desk_id)
-    ->whereDate('start_date', '<=', $request->end_date)
-    ->whereDate('end_date', '>=', $request->start_date)
-    ->exists();
-```
-
-This prevents unnecessary data retrieval and improves performance when handling large datasets.
-
-
-
 
 ***
 
