@@ -18,11 +18,48 @@ A new migration file was created to add payment-related columns (`amount_paid`, 
 
 `php artisan migrate`
 
-_Screenshot: Successful migration execution_
+_Screenshot: Successful migration execution._
+
+
+
+***
+
+### 2. Model Update
+
+- The Membership model was updated to include the new fields in the $fillable array to allow mass assignment.
+
+_Screenshot: Updated Membership model._
+
 
 
 
 ***
 
 
+### 3. Adding the Membership Extension Button
+
+- A button was added in the `index.blade.php` file to allow users to extend their membership.
+
+```php
+<form action="{{ route('memberships.extend', $membership->id) }}" method="POST">
+    @csrf
+    <button type="submit" class="btn btn-primary">Продлить членство</button>
+</form>
+```
+
+_Screenshot: Membership extension button on the page._
+
+
+
+
+***
+
+
+### 4. Routing Update
+
+- A new route was added in routes/web.php to handle the membership extension request.
+
+```php
+Route::post('/memberships/{id}/extend', [MembershipController::class, 'extend'])->name('memberships.extend');
+```
 
