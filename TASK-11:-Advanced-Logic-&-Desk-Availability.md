@@ -18,6 +18,7 @@ To optimize search queries for desk availability, an index was added to the `mem
 - The migration was executed to apply the changes.
 
 _Screenshot: "Migration execution result"_  
+
 ✅ **(Русский) "Результат выполнения миграции"**  
  
 
@@ -30,6 +31,7 @@ The `store` method in `MembershipController` was updated to check if a desk is a
 - If a booking conflict is detected, an error message is returned.
 
 _Screenshot: "Desk availability check logic in the controller"_
+
 ✅ **(Русский) "Логика проверки занятости рабочего места в контроллере"**  
 
 
@@ -42,6 +44,7 @@ A validation error message was added to the `create.blade.php` template to infor
 - The error message dynamically appears when a user selects an unavailable desk.
 
 _Screenshot: "UI error when selecting an occupied desk"_
+
 ✅ **(Русский) "Ошибка на UI при выборе занятого рабочего места"**  
  
 
@@ -54,6 +57,7 @@ To verify the correctness of the desk availability check, test data was inserted
 - A conflicting booking attempt was checked using the same query logic as in the controller.
 
 _Screenshot: "Testing desk availability logic via Tinker" _
+
 ✅ **(Русский) "Тестирование логики проверки занятости через Tinker"**  
  
 
@@ -63,6 +67,7 @@ _Screenshot: "Testing desk availability logic via Tinker" _
 After confirming that the feature worked as expected, all changes were committed and pushed to GitHub.
 
 Screenshot: "Successful commit of changes"
+
 ✅ **(Русский) "Успешный коммит изменений"**  
 
 
