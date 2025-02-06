@@ -131,23 +131,26 @@ Route::post('/memberships/{id}/update-payment', [MembershipController::class, 'u
 A new form was added to allow users to update payment details.
 
 ```php
-<form action="{{ route('memberships.updatePayment', $membership->id) }}" method="POST">
-    @csrf
-    <input type="number" name="amount_paid" placeholder="Amount" required>
-    <select name="payment_status">
-        <option value="pending">Ожидание</option>
-        <option value="paid">Оплачено</option>
-        <option value="failed">Неудачно</option>
-    </select>
-    <input type="text" name="payment_method" placeholder="Payment Method">
-    <input type="text" name="transaction_reference" placeholder="Transaction Reference">
-    <button type="submit">Обновить платеж</button>
+<!-- Payment Update Form -->
+<form action="{{ route('memberships.updatePayment', $membership->id) }}" method="POST" class="mt-2">
+     @csrf
+     <div class="input-group input-group-sm">
+          <input type="number" name="amount_paid" placeholder="Amount" class="form-control" required>
+          <select name="payment_status" class="form-select">
+              <option value="pending" {{ $membership->payment_status == 'pending' ? 'selected' : '' }}>Pending</option>
+              <option value="paid" {{ $membership->payment_status == 'paid' ? 'selected' : '' }}>Paid</option>
+              <option value="failed" {{ $membership->payment_status == 'failed' ? 'selected' : '' }}>Failed</option>
+          </select>
+          <input type="text" name="payment_method" placeholder="Payment Method" class="form-control">
+          <input type="text" name="transaction_reference" placeholder="Transaction Ref" class="form-control">
+          <button type="submit" class="btn btn-success">Update</button>
+      </div>
 </form>
 ```
 
-📷 _Screenshot: Payment update form_
+_Screenshot: Payment update form_
 
-
+![Payment update form](https://github.com/MariaGena/Images/blob/main/task12/Payment%20update%20form.jpg?raw=true)
 
 ***
 
