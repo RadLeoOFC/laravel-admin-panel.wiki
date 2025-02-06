@@ -64,14 +64,14 @@ _Screenshot: EXPLAIN SELECT * FROM memberships WHERE start_date = '2025-02-01' A
 
 
 #### Alternative Query Optimization
+
 Instead of using `get()` to fetch all records, the `exists()` method was used:
 
 ```php
-    // Check if the selected desk is already booked in the requested period
-    $existing = Membership::where('desk_id', $request->desk_id)
-    -   >whereDate('start_date', '<=', $request->end_date)
-       ->whereDate('end_date', '>=', $request->start_date)
-       ->get(); // Retrieve all conflicting bookings
+$isBooked = Membership::where('desk_id', $request->desk_id)
+    ->whereDate('start_date', '<=', $request->end_date)
+    ->whereDate('end_date', '>=', $request->start_date)
+    ->exists();
 ```
 
 This prevents unnecessary data retrieval and improves performance when handling large datasets.
