@@ -163,7 +163,9 @@ All changes were committed and pushed to the repository.
 `git push origin develop`
 
 
-📷 _Screenshot: Successful commit of changes_
+_Screenshot: Successful commit of changes_
+
+![Successful commit log in terminal](https://github.com/MariaGena/Images/blob/main/task12/Successful%20commit%20log%20in%20terminal.jpg?raw=true)
 
 ***
 
