@@ -35,9 +35,46 @@ _Screenshot: "Desk availability check logic in the controller"_
 
 ![Desk availability check logic in the controller](https://github.com/MariaGena/Images/blob/main/task11/Desk%20availability%20check%20logic%20in%20the%20controller.jpg?raw=true)
 
----
+***
 
-### **3. UI Feedback for Booking Conflicts**
+
+### 3. Advanced Queries: Optimizing Desk Availability Checks
+
+**Indexing Strategy**
+
+To speed up the query checking for desk availability, an index was created on the `desk_id`, `start_date`, and `end_date` columns. This significantly improves the performance of `WHERE` conditions filtering by date ranges.
+
+#### Why Indexing Helps?
+- **Speeds up search queries**: The database can locate records faster instead of scanning the entire table.
+- **Optimizes `WHERE` conditions**: Queries involving date ranges benefit from indexed searches rather than full-table scans.
+
+To verify that the index is being used correctly, the `EXPLAIN` statement was executed in MySQL for a simple query filtering by `start_date`.
+
+_Screenshot: EXPLAIN SELECT * FROM memberships WHERE start_date execution result_  
+
+📌 "Результат выполнения EXPLAIN SELECT * FROM memberships WHERE start_date"  
+
+Additionally, a more complex query filtering by both `start_date` and `end_date` was executed to observe index performance when checking overlapping dates.
+
+_Screenshot: EXPLAIN SELECT * FROM memberships WHERE start_date = '2025-02-01' AND end_date = '2025-02-21' execution result._  
+
+📌 - **Русский**: "Результат выполнения EXPLAIN SELECT * FROM memberships WHERE start_date = '2025-02-01' AND end_date = '2025-02-21'"  
+
+
+
+***
+
+### Alternative Query Optimization
+Instead of using `get()` to fetch all records, the `exists()` method was used:
+
+```php
+$isBooked = Membership::where('desk_id', $request->desk_id)
+    ->whereDate('start_date', '<=', $request->end_date)
+    ->whereDate('end_date', '>=', $request->start_date)
+    ->exists();
+```
+
+### **4. UI Feedback for Booking Conflicts**
 
 A validation error message was added to the `create.blade.php` template to inform users if they attempt to book an occupied desk.
 
@@ -53,7 +90,7 @@ _Screenshot: "UI error when selecting an occupied desk"_
 
 ***
 
-### **4. GitHub Commit and Push**
+### **5. GitHub Commit and Push**
 After confirming that the feature worked as expected, all changes were committed and pushed to GitHub.
 
 Screenshot: "Successful commit of changes"  
