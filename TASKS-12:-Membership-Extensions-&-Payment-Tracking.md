@@ -159,6 +159,8 @@ All changes were committed and pushed to the repository.
 `git push origin develop`
 
 
+📷 _Screenshot: Successful commit of changes_
+
 ***
 
 ## 3. Conclusion
