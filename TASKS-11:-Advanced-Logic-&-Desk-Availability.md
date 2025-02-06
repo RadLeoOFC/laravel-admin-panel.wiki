@@ -18,9 +18,10 @@ To optimize search queries for desk availability, an index was added to the `mem
 - The migration was executed to apply the changes.
 
 _Screenshot: "Migration execution result"_  
-
-✅ **(Русский) "Результат выполнения миграции"**  
  
+![Migration file code](https://github.com/MariaGena/Images/blob/main/task11/Migration%20file%20code.jpg?raw=true)
+
+![Migration execution result](https://github.com/MariaGena/Images/blob/main/task11/Migration%20execution%20result.jpg?raw=true)
 
 ***
 
@@ -30,10 +31,9 @@ The `store` method in `MembershipController` was updated to check if a desk is a
 - The `exists()` method was used for an optimized query.
 - If a booking conflict is detected, an error message is returned.
 
-_Screenshot: "Desk availability check logic in the controller"_
+_Screenshot: "Desk availability check logic in the controller"_ 
 
-✅ **(Русский) "Логика проверки занятости рабочего места в контроллере"**  
-
+![Desk availability check logic in the controller](https://github.com/MariaGena/Images/blob/main/task11/Desk%20availability%20check%20logic%20in%20the%20controller.jpg?raw=true)
 
 ---
 
@@ -44,32 +44,19 @@ A validation error message was added to the `create.blade.php` template to infor
 - The error message dynamically appears when a user selects an unavailable desk.
 
 _Screenshot: "UI error when selecting an occupied desk"_
-
-✅ **(Русский) "Ошибка на UI при выборе занятого рабочего места"**  
  
+![Create form before UI error when selecting an occupied desk](https://github.com/MariaGena/Images/blob/main/task11/Create%20form%20before%20UI%20error%20when%20selecting%20an%20occupied%20desk.jpg?raw=true)
 
-***
-
-### **Step 4: Testing the Logic in Tinker**
-To verify the correctness of the desk availability check, test data was inserted into the database, and queries were run using Laravel Tinker.
-
-- A test booking was created.
-- A conflicting booking attempt was checked using the same query logic as in the controller.
-
-_Screenshot: "Testing desk availability logic via Tinker" _
-
-✅ **(Русский) "Тестирование логики проверки занятости через Tinker"**  
- 
+![UI error when selecting an occupied desk](https://github.com/MariaGena/Images/blob/main/task11/UI%20error%20when%20selecting%20an%20occupied%20desk.jpg?raw=true)
 
 ***
 
 ### **Step 5: GitHub Commit and Push**
 After confirming that the feature worked as expected, all changes were committed and pushed to GitHub.
 
-Screenshot: "Successful commit of changes"
+Screenshot: "Successful commit of changes"  
 
-✅ **(Русский) "Успешный коммит изменений"**  
-
+![Successful commit of changes](https://github.com/MariaGena/Images/blob/main/task11/Successful%20commit%20of%20changes.jpg?raw=true)
 
 ***
 
