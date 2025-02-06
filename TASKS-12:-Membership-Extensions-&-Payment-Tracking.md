@@ -126,7 +126,7 @@ Route::post('/memberships/{id}/update-payment', [MembershipController::class, 'u
 
 A new form was added to allow users to update payment details.
 
-``php
+```php
 <form action="{{ route('memberships.updatePayment', $membership->id) }}" method="POST">
     @csrf
     <input type="number" name="amount_paid" placeholder="Amount" required>
