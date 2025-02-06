@@ -5,7 +5,7 @@ The objective of this task was to allow users to extend their membership (renew)
 
 ---
 
-## **Stepsd**
+## **Steps**
 
 ### **1. Database Migration Update**
 A new migration file was created to add payment-related columns (`amount_paid`, `payment_status`, `payment_method`, and `transaction_reference`) to the `memberships` table.
@@ -125,3 +125,44 @@ Route::post('/memberships/{id}/update-payment', [MembershipController::class, 'u
 ### 7. Payment Update Form
 
 A new form was added to allow users to update payment details.
+
+``php
+<form action="{{ route('memberships.updatePayment', $membership->id) }}" method="POST">
+    @csrf
+    <input type="number" name="amount_paid" placeholder="Amount" required>
+    <select name="payment_status">
+        <option value="pending">Ожидание</option>
+        <option value="paid">Оплачено</option>
+        <option value="failed">Неудачно</option>
+    </select>
+    <input type="text" name="payment_method" placeholder="Payment Method">
+    <input type="text" name="transaction_reference" placeholder="Transaction Reference">
+    <button type="submit">Обновить платеж</button>
+</form>
+```
+
+📷 _Screenshot: Payment update form_
+
+
+
+***
+
+
+### 8. GitHub Commit
+
+All changes were committed and pushed to the repository.
+
+`git add .`
+
+`git commit -m "Added membership extension and payment tracking"`
+
+`git push origin develop`
+
+
+***
+
+## 3. Conclusion
+
+The membership extension and payment tracking functionality has been successfully implemented. Users can now extend their membership with a simple button click. Payment details, including amount, status, method, and transaction reference, are stored directly in the memberships table. The implemented solution ensures seamless tracking of membership renewals and payments.
+
+This implementation improves user experience and administrative tracking by keeping all relevant payment data associated with the user's membership record.
