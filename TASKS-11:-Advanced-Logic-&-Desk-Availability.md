@@ -40,7 +40,7 @@ _Screenshot: "Desk availability check logic in the controller"_
 
 ### 3. Advanced Queries: Optimizing Desk Availability Checks
 
-**Indexing Strategy**
+#### Indexing Strategy
 
 To speed up the query checking for desk availability, an index was created on the `desk_id`, `start_date`, and `end_date` columns. This significantly improves the performance of `WHERE` conditions filtering by date ranges.
 
@@ -62,9 +62,8 @@ _Screenshot: EXPLAIN SELECT * FROM memberships WHERE start_date = '2025-02-01' A
 
 ![Comand result   EXPLAIN SELECT FROM memberships WHERE start_date = '2025-02-01' AND end_date = '2025-02-21' ](https://github.com/MariaGena/Images/blob/main/task11/EXPLAIN%20SELECT%20%20FROM%20memberships%20WHERE%20start_date%20=%20'2025-02-01'%20AND%20end_date%20=%20'2025-02-21';.jpg?raw=true)
 
-***
 
-### Alternative Query Optimization
+#### Alternative Query Optimization
 Instead of using `get()` to fetch all records, the `exists()` method was used:
 
 ```php
@@ -73,6 +72,14 @@ $isBooked = Membership::where('desk_id', $request->desk_id)
     ->whereDate('end_date', '>=', $request->start_date)
     ->exists();
 ```
+
+This prevents unnecessary data retrieval and improves performance when handling large datasets.
+
+
+
+
+***
+
 
 ### **4. UI Feedback for Booking Conflicts**
 
