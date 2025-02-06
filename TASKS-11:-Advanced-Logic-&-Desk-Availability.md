@@ -1,4 +1,4 @@
-# **Project Report: Desk Availability and Booking Prevention**
+# **Project Report: Advanced Logic & Desk Availability**
 
 ## **Objective**
 
