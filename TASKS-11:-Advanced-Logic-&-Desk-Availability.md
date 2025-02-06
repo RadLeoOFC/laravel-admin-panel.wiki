@@ -90,7 +90,7 @@ _Screenshot: "UI error when selecting an occupied desk"_
 ### **5. GitHub Commit and Push**
 After confirming that the feature worked as expected, all changes were committed and pushed to GitHub.
 
-Screenshot: "Successful commit of changes"  
+_Screenshot: "Successful commit of changes" _ 
 
 ![Successful commit of changes](https://github.com/MariaGena/Images/blob/main/task11/Successful%20commit%20of%20changes.jpg?raw=true)
 
