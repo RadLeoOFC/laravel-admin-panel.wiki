@@ -18,7 +18,7 @@ A new migration file was created to add payment-related columns (`amount_paid`, 
 
 `php artisan migrate`
 
-_Screenshot: Successful migration execution._
+📷 _Screenshot: Successful migration execution._
 
 
 
@@ -28,7 +28,7 @@ _Screenshot: Successful migration execution._
 
 - The Membership model was updated to include the new fields in the $fillable array to allow mass assignment.
 
-_Screenshot: Updated Membership model._
+📷 _Screenshot: Updated Membership model._
 
 
 
@@ -47,7 +47,7 @@ _Screenshot: Updated Membership model._
 </form>
 ```
 
-_Screenshot: Membership extension button on the page._
+📷 _Screenshot: Membership extension button on the page._
 
 
 
@@ -62,4 +62,66 @@ _Screenshot: Membership extension button on the page._
 ```php
 Route::post('/memberships/{id}/extend', [MembershipController::class, 'extend'])->name('memberships.extend');
 ```
+📷 _Screenshot: Updated routes file_
 
+
+***
+
+### 5. Membership Extension Logic
+
+A method extend was added to the `MembershipController` to update the membership expiration date when the user clicks the "Extend Membership" button.
+
+```php
+public function extend(Request $request, $id)
+{
+    $membership = Membership::findOrFail($id);
+
+    // Extend membership for another period (e.g., 1 year)
+    $membership->end_date = now()->addYear();
+    $membership->payment_status = 'pending'; // Mark payment as pending until paid
+    $membership->save();
+
+    return redirect()->back()->with('success', 'Membership extended successfully!');
+}
+```
+
+📷 _Screenshot: Membership extension method code_
+
+
+***
+
+
+### 6. Payment Tracking Implementation
+
+A method u`pdatePaymentStatus` was added to `MembershipController` to update payment-related details.
+
+```php
+public function updatePaymentStatus(Request $request, $id)
+{
+    $membership = Membership::findOrFail($id);
+
+    $membership->amount_paid = $request->amount_paid;
+    $membership->payment_status = $request->payment_status;
+    $membership->payment_method = $request->payment_method;
+    $membership->transaction_reference = $request->transaction_reference;
+    $membership->save();
+
+    return redirect()->back()->with('success', 'Payment details updated successfully!');
+}
+```
+
+📷 _Screenshot: Payment status update method code_
+
+A corresponding route was added:
+
+```php
+Route::post('/memberships/{id}/update-payment', [MembershipController::class, 'updatePaymentStatus'])->name('memberships.updatePayment');
+```
+
+
+
+***
+
+### 7. Payment Update Form
+
+A new form was added to allow users to update payment details.
