@@ -18,7 +18,7 @@ A new migration file was created to add payment-related columns (`amount_paid`, 
 
 `php artisan migrate`
 
-📷 _Screenshot: Successful migration execution._
+_Screenshot: Successful migration execution._
 
 ![Successful migration execution](https://github.com/MariaGena/Images/blob/main/task12/Successful%20migration%20execution.jpg?raw=true)
 
@@ -28,7 +28,7 @@ A new migration file was created to add payment-related columns (`amount_paid`, 
 
 - The Membership model was updated to include the new fields in the $fillable array to allow mass assignment.
 
-📷 _Screenshot: Updated Membership model._
+_Screenshot: Updated Membership model._
 
 ![Updated Membership model](https://github.com/MariaGena/Images/blob/main/task12/Updated%20Membership%20model.jpg?raw=true)
 
@@ -47,9 +47,9 @@ A new migration file was created to add payment-related columns (`amount_paid`, 
 </form>
 ```
 
-📷 _Screenshot: Membership extension button on the page._
+_Screenshot: Membership extension button on the page._
 
-
+![Membership extension button on the page](https://github.com/MariaGena/Images/blob/main/task12/Membership%20extension%20button%20on%20the%20page.jpg?raw=true)
 
 
 ***
