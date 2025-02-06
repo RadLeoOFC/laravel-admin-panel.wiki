@@ -48,6 +48,8 @@ To speed up the query checking for desk availability, an index was created on th
 - **Speeds up search queries**: The database can locate records faster instead of scanning the entire table.
 - **Optimizes `WHERE` conditions**: Queries involving date ranges benefit from indexed searches rather than full-table scans.
 
+_Screenshot: SHOW INDEX FROM memberships;_
+
 ![Result of command SHOW INDEX FROM memberships](https://github.com/MariaGena/Images/blob/main/task11/SHOW%20INDEX%20FROM%20memberships;.jpg?raw=true)
 
 To verify that the index is being used correctly, the `EXPLAIN` statement was executed in MySQL for a simple query filtering by `start_date`.
