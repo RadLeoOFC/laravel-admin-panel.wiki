@@ -20,7 +20,7 @@ A new migration file was created to add payment-related columns (`amount_paid`, 
 
 📷 _Screenshot: Successful migration execution._
 
-
+![Successful migration execution](https://github.com/MariaGena/Images/blob/main/task12/Successful%20migration%20execution.jpg?raw=true)
 
 ***
 
@@ -30,7 +30,7 @@ A new migration file was created to add payment-related columns (`amount_paid`, 
 
 📷 _Screenshot: Updated Membership model._
 
-
+![Updated Membership model](https://github.com/MariaGena/Images/blob/main/task12/Updated%20Membership%20model.jpg?raw=true)
 
 
 ***
@@ -62,8 +62,9 @@ A new migration file was created to add payment-related columns (`amount_paid`, 
 ```php
 Route::post('/memberships/{id}/extend', [MembershipController::class, 'extend'])->name('memberships.extend');
 ```
-📷 _Screenshot: Updated routes file_
+_Screenshot: Updated routes file_
 
+![Updated routes file](https://github.com/MariaGena/Images/blob/main/task12/Updated%20routes%20file.jpg?raw=true)
 
 ***
 
@@ -72,12 +73,12 @@ Route::post('/memberships/{id}/extend', [MembershipController::class, 'extend'])
 A method extend was added to the `MembershipController` to update the membership expiration date when the user clicks the "Extend Membership" button.
 
 ```php
-public function extend(Request $request, $id)
-{
+ public function extend(Request $request, $id)
+ {
     $membership = Membership::findOrFail($id);
 
-    // Extend membership for another period (e.g., 1 year)
-    $membership->end_date = now()->addYear();
+    // Extend membership for another period (e.g., 1 month)
+    $membership->end_date = \Carbon\Carbon::parse($membership->end_date)->addMonth();
     $membership->payment_status = 'pending'; // Mark payment as pending until paid
     $membership->save();
 
@@ -85,8 +86,9 @@ public function extend(Request $request, $id)
 }
 ```
 
-📷 _Screenshot: Membership extension method code_
+_Screenshot: Membership extension method code_
 
+![Membership extension method code](https://github.com/MariaGena/Images/blob/main/task12/Membership%20extension%20method%20code.jpg?raw=true)
 
 ***
 
@@ -110,7 +112,9 @@ public function updatePaymentStatus(Request $request, $id)
 }
 ```
 
-📷 _Screenshot: Payment status update method code_
+_Screenshot: Payment status update method code_
+
+![Payment status update method code](https://github.com/MariaGena/Images/blob/main/task12/Payment%20status%20update%20method%20code.jpg?raw=true)
 
 A corresponding route was added:
 
