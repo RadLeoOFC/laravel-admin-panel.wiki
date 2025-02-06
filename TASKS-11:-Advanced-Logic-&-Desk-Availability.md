@@ -94,7 +94,7 @@ Screenshot: "Successful commit of changes"
 
 
 ## **Conclusion**
-This implementation successfully prevents desk double-booking, optimizing database queries with indexing and enhancing user feedback. The solution was tested, verified, and committed to the repository, ensuring a robust and efficient desk booking system.
+The implementation ensures that desks cannot be double-booked by validating new memberships against existing ones. Query performance was improved using indexing, and UI feedback was added for better user experience. After successful testing, the changes were committed and pushed to the repository. The system is now more robust and prevents booking conflicts effectively.
 
 
 
