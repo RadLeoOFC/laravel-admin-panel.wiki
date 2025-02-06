@@ -52,7 +52,6 @@ To verify that the index is being used correctly, the `EXPLAIN` statement was ex
 
 _Screenshot: EXPLAIN SELECT * FROM memberships WHERE start_date execution result_  
 
-📌 "Результат выполнения EXPLAIN SELECT * FROM memberships WHERE start_date"
 
 ![EXPLAIN SELECT FROM memberships WHERE start_date command result](https://github.com/MariaGena/Images/blob/main/task11/EXPLAIN%20SELECT%20%20FROM%20memberships%20WHERE%20start_date.jpg?raw=true)  
 
@@ -60,7 +59,6 @@ Additionally, a more complex query filtering by both `start_date` and `end_date`
 
 _Screenshot: EXPLAIN SELECT * FROM memberships WHERE start_date = '2025-02-01' AND end_date = '2025-02-21' execution result._  
 
-📌 - **Русский**: "Результат выполнения EXPLAIN SELECT * FROM memberships WHERE start_date = '2025-02-01' AND end_date = '2025-02-21'"  
 
 ![Comand result   EXPLAIN SELECT FROM memberships WHERE start_date = '2025-02-01' AND end_date = '2025-02-21' ](https://github.com/MariaGena/Images/blob/main/task11/EXPLAIN%20SELECT%20%20FROM%20memberships%20WHERE%20start_date%20=%20'2025-02-01'%20AND%20end_date%20=%20'2025-02-21';.jpg?raw=true)
 
