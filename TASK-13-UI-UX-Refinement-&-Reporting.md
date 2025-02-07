@@ -9,8 +9,8 @@ The goal of this task was to improve the UI/UX of the admin panel by enhancing t
 ### **1. Bootstrap Integration**
 To improve the styling and layout, Bootstrap was integrated into the project. This was done using CDN in the main layout file.
  
-`bootstrap_connection.png`  
-_Screenshot of the browser's developer tools showing that Bootstrap is correctly loaded. _ 
+
+✅ _Screenshot of the browser's developer tools showing that Bootstrap is correctly loaded. _ 
 
 Скриншот инструментов разработчика браузера, подтверждающий подключение Bootstrap.  
 
@@ -22,20 +22,19 @@ _Screenshot of the browser's developer tools showing that Bootstrap is correctly
 ### **2. Blade Layout Enhancements**
 A new layout file (`admin.blade.php`) was created to structure the admin panel, making use of Bootstrap grid for better organization.
 
-**Screenshot:**  
-- **Filename:** `base_template.png`  
-- **Description (EN):** Screenshot of the admin panel's base template with a structured layout.  
-- **Описание (RU):** Скриншот базового шаблона админ-панели с структурированным макетом.  
+ 
+✅ _Screenshot of the admin panel's base template with a structured layout. _ 
+Скриншот базового шаблона админ-панели с структурированным макетом.
 
-Additionally, partials were implemented for modularity:
+
+**Additionally, partials were implemented for modularity:**
 - `header.blade.php` - Contains the navbar.
 - `sidebar.blade.php` - Displays the admin menu.
 - `footer.blade.php` - Includes the page footer.
 
-**Screenshot:**  
-- **Filename:** `sidebar_with_menu.png`  
-- **Description (EN):** Screenshot showing the sidebar navigation menu with links.  
-- **Описание (RU):** Скриншот боковой панели с навигационным меню и ссылками.  
+
+✅ _Screenshot showing the sidebar navigation menu with links. _ 
+Скриншот боковой панели с навигационным меню и ссылками.  
 
 
 ***
@@ -53,10 +52,8 @@ A new reporting page was added to display active memberships and desk assignment
 - A new Blade template (`index.blade.php`) was created for the report view.
 - A date filter was added to select specific months.
 
-**Screenshot:**  
-- **Filename:** `report_memberships.png`  
-- **Description (EN):** Screenshot of the report page displaying filtered memberships.  
-- **Описание (RU):** Скриншот страницы отчётов, отображающей отфильтрованные членства.  
+✅ _Screenshot of the report page displaying filtered memberships._
+Скриншот страницы отчётов, отображающей отфильтрованные членства.  
 
 
 ***
@@ -67,10 +64,8 @@ A new reporting page was added to display active memberships and desk assignment
 - Checked the responsive design of the admin panel.
 - Ensured smooth navigation between sections.
 
-**Screenshot:**  
-- **Filename:** `final_result.png`  
-- **Description (EN):** Screenshot of the final implementation showing the working reporting system.  
-- **Описание (RU):** Скриншот итоговой реализации с работающей системой отчетов.  
+✅ _Screenshot of the final implementation showing the working reporting system._  
+ Скриншот итоговой реализации с работающей системой отчетов.  
 
 
 
@@ -80,7 +75,26 @@ A new reporting page was added to display active memberships and desk assignment
 ### **5. GitHub Commit**
 After successful testing, changes were committed to GitHub with the message:
 
-```bash
 git commit -m "Improved UI for memberships and added basic reporting"
-git push origin main
+git push origin develop
 
+_✅ _Screenshot of the GitHub commit log confirming the changes were pushed.
+Скриншот лога коммитов в GitHub, подтверждающий отправку изменений.
+
+
+
+***
+
+## **Conclusion**
+
+### **UI/UX Improvements**
+- The admin panel is now more structured and user-friendly.  
+- Bootstrap was used for a modern and responsive design.  
+- Blade components (`header`, `sidebar`, `footer`) help maintain clean and manageable code.  
+
+### **Reporting System**
+- A new report page was added to track active memberships and desk usage.  
+- A date filter allows administrators to view data for specific months.  
+- The report is clear and easy to read.  
+
+The project successfully improved the admin panel and reporting system, making management more efficient and user-friendly.  
