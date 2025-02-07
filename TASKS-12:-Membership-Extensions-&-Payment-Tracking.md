@@ -64,7 +64,7 @@ Route::post('/memberships/{id}/extend', [MembershipController::class, 'extend'])
 ```
 _Screenshot: Updated routes file_
 
-![Updated routes file](https://github.com/MariaGena/Images/blob/main/task12/Updated%20routes%20file.jpg?raw=true)
+![Updated routes file](https://github.com/MariaGena/Images/blob/main/task12/Updated%20%20routes%20file.jpg?raw=true)
 
 ***
 
@@ -122,6 +122,7 @@ A corresponding route was added:
 Route::post('/memberships/{id}/update-payment', [MembershipController::class, 'updatePaymentStatus'])->name('memberships.updatePayment');
 ```
 
+![Updated routes file](https://github.com/MariaGena/Images/blob/main/task12/Updated%20routes%20file.jpg?raw=true)
 
 
 ***
