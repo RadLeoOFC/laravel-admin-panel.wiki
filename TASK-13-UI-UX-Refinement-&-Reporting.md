@@ -35,7 +35,7 @@ A new layout file (`admin.blade.php`) was created to structure the admin panel, 
 ✅ _Screenshot showing the sidebar navigation menu with links. _ 
 Скриншот боковой панели с навигационным меню и ссылками.  
 
-![sidebar-menu](![sidebar-menu](https://github.com/MariaGena/Images/blob/main/task13/sidebar-menu.jpg?raw=true))
+![sidebar-menu]((https://github.com/MariaGena/Images/blob/main/task13/sidebar-menu.jpg?raw=true))
 
 ***
 
