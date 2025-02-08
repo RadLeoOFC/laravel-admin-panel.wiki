@@ -10,10 +10,9 @@ The goal of this task was to improve the UI/UX of the admin panel by enhancing t
 To improve the styling and layout, Bootstrap was integrated into the project. This was done using CDN in the main layout file.
  
 
-✅ _Screenshot of the browser's developer tools showing that Bootstrap is correctly loaded. _ 
+_Screenshot of the browser's developer tools showing that Bootstrap is correctly loaded. _ 
 
-Скриншот инструментов разработчика браузера, подтверждающий подключение Bootstrap.  
-
+![browser's developer tools showing that Bootstrap is correctly loaded](https://github.com/MariaGena/Images/blob/main/task13/bootstrap-integrated.jpg?raw=true)
 
 ***
 
@@ -31,9 +30,10 @@ A new layout file (`admin.blade.php`) was created to structure the admin panel, 
 - `sidebar.blade.php` - Displays the admin menu.
 - `footer.blade.php` - Includes the page footer.
 
+![The admin panel's base template with a structured layout](https://github.com/MariaGena/Images/blob/main/task13/the%20admin%20panel's%20base%20template%20with%20a%20structured%20layout.jpg?raw=true)
 
-✅ _Screenshot showing the sidebar navigation menu with links. _ 
-Скриншот боковой панели с навигационным меню и ссылками.  
+
+_Screenshot showing the sidebar navigation menu with links. _ 
 
 ![sidebar-menu](https://github.com/MariaGena/Images/blob/main/task13/sidebar-menu.jpg?raw=true)
 
@@ -52,8 +52,21 @@ A new reporting page was added to display active memberships and desk assignment
 - A new Blade template (`index.blade.php`) was created for the report view.
 - A date filter was added to select specific months.
 
-✅ _Screenshot of the report page displaying filtered memberships._
+_Screenshot of the report page displaying filtered memberships._
 Скриншот страницы отчётов, отображающей отфильтрованные членства.  
+
+![Reports without filtration](https://github.com/MariaGena/Images/blob/main/task13/Reports%20without%20filtration.jpg?raw=true)
+
+***
+
+
+### **4. Final Testing**
+- Verified that the filtering works correctly.
+- Checked the responsive design of the admin panel.
+- Ensured smooth navigation between sections.
+
+_Screenshot of the final implementation showing the working reporting system._  
+ Скриншот итоговой реализации с работающей системой отчетов.  
 
 ![February 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/February%202025%20filtration.jpg?raw=true)
 
@@ -68,26 +81,13 @@ A new reporting page was added to display active memberships and desk assignment
 ***
 
 
-### **4. Final Testing**
-- Verified that the filtering works correctly.
-- Checked the responsive design of the admin panel.
-- Ensured smooth navigation between sections.
-
-✅ _Screenshot of the final implementation showing the working reporting system._  
- Скриншот итоговой реализации с работающей системой отчетов.  
-
-
-
-***
-
-
 ### **5. GitHub Commit**
 After successful testing, changes were committed to GitHub with the message:
 
 git commit -m "Improved UI for memberships and added basic reporting"
 git push origin develop
 
-_✅ _Screenshot of the GitHub commit log confirming the changes were pushed.
+_Screenshot of the GitHub commit log confirming the changes were pushed.
 Скриншот лога коммитов в GitHub, подтверждающий отправку изменений.
 
 ![github-commit](https://github.com/MariaGena/Images/blob/main/task13/github-commit.jpg?raw=true)
