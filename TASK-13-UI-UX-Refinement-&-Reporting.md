@@ -26,7 +26,6 @@ A new layout file (`admin.blade.php`) was created to structure the admin panel, 
 ✅ _Screenshot of the admin panel's base template with a structured layout. _ 
 Скриншот базового шаблона админ-панели с структурированным макетом.
 
-
 **Additionally, partials were implemented for modularity:**
 - `header.blade.php` - Contains the navbar.
 - `sidebar.blade.php` - Displays the admin menu.
@@ -36,6 +35,7 @@ A new layout file (`admin.blade.php`) was created to structure the admin panel, 
 ✅ _Screenshot showing the sidebar navigation menu with links. _ 
 Скриншот боковой панели с навигационным меню и ссылками.  
 
+![sidebar-menu](![sidebar-menu](https://github.com/MariaGena/Images/blob/main/task13/sidebar-menu.jpg?raw=true))
 
 ***
 
@@ -55,6 +55,15 @@ A new reporting page was added to display active memberships and desk assignment
 ✅ _Screenshot of the report page displaying filtered memberships._
 Скриншот страницы отчётов, отображающей отфильтрованные членства.  
 
+![February 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/February%202025%20filtration.jpg?raw=true)
+
+![March 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/March%202025%20filtration.jpg?raw=true)
+
+![May 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/May%202025%20filtration.jpg?raw=true)
+
+![August 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/August%202025%20filtration.jpg?raw=true)
+
+![December 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/December%202025%20filtration.jpg?raw=true)
 
 ***
 
@@ -81,7 +90,7 @@ git push origin develop
 _✅ _Screenshot of the GitHub commit log confirming the changes were pushed.
 Скриншот лога коммитов в GitHub, подтверждающий отправку изменений.
 
-
+![github-commit](https://github.com/MariaGena/Images/blob/main/task13/github-commit.jpg?raw=true)
 
 ***
 
