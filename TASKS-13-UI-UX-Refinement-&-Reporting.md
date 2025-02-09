@@ -10,7 +10,7 @@ The goal of this task was to improve the UI/UX of the admin panel by enhancing t
 To improve the styling and layout, Bootstrap was integrated into the project. This was done using CDN in the main layout file.
  
 
-_Screenshot of the browser's developer tools showing that Bootstrap is correctly loaded. _ 
+_Screenshot of the browser's developer tools showing that Bootstrap is correctly loaded._ 
 
 ![browser's developer tools showing that Bootstrap is correctly loaded](https://github.com/MariaGena/Images/blob/main/task13/bootstrap-integrated.jpg?raw=true)
 
