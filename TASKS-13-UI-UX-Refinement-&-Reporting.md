@@ -53,7 +53,6 @@ A new reporting page was added to display active memberships and desk assignment
 - A date filter was added to select specific months.
 
 _Screenshot of the report page displaying filtered memberships._
-Скриншот страницы отчётов, отображающей отфильтрованные членства.  
 
 ![Reports without filtration](https://github.com/MariaGena/Images/blob/main/task13/Reports%20without%20filtration.jpg?raw=true)
 
@@ -66,17 +65,11 @@ _Screenshot of the report page displaying filtered memberships._
 - Ensured smooth navigation between sections.
 
 _Screenshot of the final implementation showing the working reporting system._  
- Скриншот итоговой реализации с работающей системой отчетов.  
 
 ![February 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/February%202025%20filtration.jpg?raw=true)
 
 ![March 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/March%202025%20filtration.jpg?raw=true)
 
-![May 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/May%202025%20filtration.jpg?raw=true)
-
-![August 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/August%202025%20filtration.jpg?raw=true)
-
-![December 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/December%202025%20filtration.jpg?raw=true)
 
 ***
 
@@ -84,11 +77,14 @@ _Screenshot of the final implementation showing the working reporting system._
 ### **5. GitHub Commit**
 After successful testing, changes were committed to GitHub with the message:
 
-git commit -m "Improved UI for memberships and added basic reporting"
-git push origin develop
 
-_Screenshot of the GitHub commit log confirming the changes were pushed.
-Скриншот лога коммитов в GitHub, подтверждающий отправку изменений.
+
+`git commit -m "Improved UI for memberships and added basic reporting"`
+
+`git push origin develop`
+
+_Screenshot of the GitHub commit log confirming the changes were pushed._
+
 
 ![github-commit](https://github.com/MariaGena/Images/blob/main/task13/github-commit.jpg?raw=true)
 
