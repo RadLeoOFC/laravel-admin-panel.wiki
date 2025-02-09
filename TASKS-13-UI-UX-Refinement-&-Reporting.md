@@ -22,17 +22,18 @@ _Screenshot of the browser's developer tools showing that Bootstrap is correctly
 A new layout file (`admin.blade.php`) was created to structure the admin panel, making use of Bootstrap grid for better organization.
 
  
-_Screenshot of the admin panel's base template with a structured layout. _ 
+_Screenshot of the admin panel's base template with a structured layout._ 
+
+![The admin panel's base template with a structured layout](https://github.com/MariaGena/Images/blob/main/task13/the%20admin%20panel's%20base%20template%20with%20a%20structured%20layout.jpg?raw=true)
+
 
 **Additionally, partials were implemented for modularity:**
 - `header.blade.php` - Contains the navbar.
 - `sidebar.blade.php` - Displays the admin menu.
 - `footer.blade.php` - Includes the page footer.
 
-![The admin panel's base template with a structured layout](https://github.com/MariaGena/Images/blob/main/task13/the%20admin%20panel's%20base%20template%20with%20a%20structured%20layout.jpg?raw=true)
 
-
-_Screenshot showing the sidebar navigation menu with links. _ 
+_Screenshot showing the sidebar navigation menu with links._ 
 
 ![sidebar-menu](https://github.com/MariaGena/Images/blob/main/task13/sidebar-menu.jpg?raw=true)
 
