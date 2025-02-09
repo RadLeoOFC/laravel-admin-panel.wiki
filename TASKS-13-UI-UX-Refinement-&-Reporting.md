@@ -24,9 +24,7 @@ A new layout file (`admin.blade.php`) was created to structure the admin panel, 
  
 _Screenshot of the admin panel's base template with a structured layout._ 
 
-![Admin panel's base template with a structured layout](https://github.com/MariaGena/Images/blob/main/task13/admin%20panel's%20base%20template%20with%20a%20structured%20layout.jpg?raw=true)
-
-![Admin panel's base template with a structured layout (footer)](https://github.com/MariaGena/Images/blob/main/task13/admin%20panel's%20base%20template%20with%20a%20structured%20layout%20(footer).jpg?raw=true)
+![the admin panel's base template with a structured layout](https://github.com/MariaGena/Images/blob/main/task13/the%20admin%20panel's%20base%20template%20with%20a%20structured%20layout.jpg?raw=true)
 
 
 **Additionally, partials were implemented for modularity:**
@@ -37,7 +35,7 @@ _Screenshot of the admin panel's base template with a structured layout._
 
 _Screenshot showing the sidebar navigation menu with links._ 
 
-![Sidebar navigation menu](https://github.com/MariaGena/Images/blob/main/task13/Sidebar%20panel.jpg?raw=true)
+![Sidebar navigation menu](https://github.com/MariaGena/Images/blob/main/task13.2/Sidebar%20navigation%20menu.jpg?raw=true)
 
 ***
 
@@ -56,7 +54,7 @@ A new reporting page was added to display active memberships and desk assignment
 
 _Screenshot of the report page displaying filtered memberships._
 
-![Reports without filtration](https://github.com/MariaGena/Images/blob/main/task13/Reports%20without%20filtration.jpg?raw=true)
+![Reports without filtration](https://github.com/MariaGena/Images/blob/main/task13.2/Reports%20without%20filtration.jpg?raw=true)
 
 ***
 
@@ -68,9 +66,9 @@ _Screenshot of the report page displaying filtered memberships._
 
 _Screenshot of the final implementation showing the working reporting system._  
 
-![February 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/February%202025%20filtration.jpg?raw=true)
+![Reports with February filtration](https://github.com/MariaGena/Images/blob/main/task13.2/Reports%20with%20February%20filtration.jpg?raw=true)
 
-![March 2025 filtration](https://github.com/MariaGena/Images/blob/main/task13/March%202025%20filtration.jpg?raw=true)
+![Reports with March filtration](https://github.com/MariaGena/Images/blob/main/task13.2/Reports%20with%20March%20filtration.jpg?raw=true)
 
 
 ***
