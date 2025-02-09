@@ -24,7 +24,9 @@ A new layout file (`admin.blade.php`) was created to structure the admin panel, 
  
 _Screenshot of the admin panel's base template with a structured layout._ 
 
-![The admin panel's base template with a structured layout](https://github.com/MariaGena/Images/blob/main/task13/the%20admin%20panel's%20base%20template%20with%20a%20structured%20layout.jpg?raw=true)
+![Admin panel's base template with a structured layout](https://github.com/MariaGena/Images/blob/main/task13/admin%20panel's%20base%20template%20with%20a%20structured%20layout.jpg?raw=true)
+
+![Admin panel's base template with a structured layout (footer)](https://github.com/MariaGena/Images/blob/main/task13/admin%20panel's%20base%20template%20with%20a%20structured%20layout%20(footer).jpg?raw=true)
 
 
 **Additionally, partials were implemented for modularity:**
