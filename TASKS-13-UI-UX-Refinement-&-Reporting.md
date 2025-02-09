@@ -77,7 +77,7 @@ _Screenshot of the final implementation showing the working reporting system._
 ### **5. GitHub Commit**
 After successful testing, changes were committed to GitHub with the message:
 
-
+`git add .`
 
 `git commit -m "Improved UI for memberships and added basic reporting"`
 
