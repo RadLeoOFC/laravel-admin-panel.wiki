@@ -37,7 +37,7 @@ _Screenshot of the admin panel's base template with a structured layout._
 
 _Screenshot showing the sidebar navigation menu with links._ 
 
-![sidebar-menu](https://github.com/MariaGena/Images/blob/main/task13/sidebar-menu.jpg?raw=true)
+![Sidebar navigation menu](https://github.com/MariaGena/Images/blob/main/task13/Sidebar%20panel.jpg?raw=true)
 
 ***
 
