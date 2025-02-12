@@ -24,7 +24,7 @@ In the files resources\views\products\create.blade.php and resources\views\produ
 ### **Before Removing the Extra Input Field**
 
 
-### **File products create blade before deletion of superfluous placeholder**
+_**File products create blade before deletion of superfluous placeholder**_
 
 ```php
 <!DOCTYPE html>
@@ -84,9 +84,10 @@ In the files resources\views\products\create.blade.php and resources\views\produ
     <a href="{{ route('products.index') }}">Back to Products</a>
 </body>
 </html>
-
 ```
-_Screenshot: file products create blade in the UI before deletion of superfluous placeholder
+
+
+_Screenshot: file products create blade in the UI before deletion of superfluous placeholder_
 
 ![File products create blade in web before delition of superfluous placeholder](https://github.com/MariaGena/Images/blob/main/task14/File%20products%20create%20blade%20in%20web%20before%20delition%20of%20superfluous%20placeholder.jpg?raw=true)
 
@@ -156,7 +157,9 @@ _Screenshot: file products create blade in the UI before deletion of superfluous
 </html>
 
 ```
-_Screenshot: file products edit blade in the UI before deletion of superfluous placeholder
+
+
+_Screenshot: file products edit blade in the UI before deletion of superfluous placeholder_
 
 ![File products edit blade in web before delition of superfluous placeholder](https://github.com/MariaGena/Images/blob/main/task14/File%20products%20edit%20blade%20in%20web%20before%20delition%20of%20superfluous%20placeholder.jpg?raw=true)
 
@@ -164,11 +167,12 @@ _Screenshot: file products edit blade in the UI before deletion of superfluous p
 
 
  The extra input field became redundant because users can now add product categories in the designated category management section:
-_Screenshot: Create Categories in web
+
+_Screenshot: Create Categories in web_
 
 ![Create Categories file on web](https://github.com/MariaGena/Images/blob/main/task14/Create%20Categories%20in%20web.jpg?raw=true)
 
-### **After Removing the Extra Input Field**
+_**After Removing the Extra Input Field**_
 
 
 ***
@@ -230,10 +234,10 @@ _Screenshot: Create Categories in web
     <a href="{{ route('products.index') }}">Back to Products</a>
 </body>
 </html>
-
-
-
 ```
+
+
+
 _Screenshot: file products create blade in the UI after deletion of superfluous placeholder
 
 
@@ -296,10 +300,11 @@ _Screenshot: file products create blade in the UI after deletion of superfluous 
     <a href="{{ route('products.index') }}">Back to Products</a>
 </body>
 </html>
-
-
 ```
+
+
 _Screenshot: file products edit blade in the UI after deletion of superfluous placeholder
+
 
 ### Final Conclusion: The unnecessary placeholder input field was successfully removed, leading to a more streamlined product creation and editing process.
 
@@ -420,6 +425,7 @@ _Screenshot: Membership_Test_
 ![Successful test of membership creation](https://github.com/MariaGena/Images/blob/main/task14/Successful%20tests%20of%20membership%20creation.jpg?raw=true) 
 
 ### **2.3. Desk Availability Test**
+
 A test was created and executed to confirm that desk availability logic works correctly.
 
 
@@ -494,7 +500,7 @@ So, the test failure is due to test logic, not a bug in the system.
 ### **3.1. Updating README.md**
 The README file was updated with clear setup instructions, including database migration, running the project, and handling memberships.
 
-✅ _Screenshot: Update_README_
+_Screenshot: Update_README_
  
 - **Русский:** `08_Обновление_README.png`  
 
