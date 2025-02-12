@@ -80,7 +80,7 @@ _Screenshot: the failed test here_
 
 ![Unsuccessful test of desks availability logic](https://github.com/MariaGena/Images/blob/main/task14/Unsuccessful%20test%20of%20desks%20availability%20logic.jpg?raw=true)  
 
-> **"The test `desk is available by default` failed because the factory `DeskFactory.php` randomly assigns the status `occupied` instead of `available`. This is not an error in the code but a feature of the testing logic."_
+> The test `desk is available by default` failed because the factory `DeskFactory.php` randomly assigns the status `occupied` instead of `available`. This is not an error in the code but a feature of the testing logic._
 
 
 
