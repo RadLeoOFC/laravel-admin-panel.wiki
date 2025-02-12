@@ -10,13 +10,15 @@ The objective of this task was to ensure that the project is clean, functional, 
 
 ## **Commented-Out Code, Unused Routes, or Placeholders Removal**
 
-    There were no commented-out code, unused routes, or placeholders initially.
-    However, the second meaning of placeholders refers to an input field.
-    In the files resources\views\products\create.blade.php and resources\views\products\edit.blade.php, an extra input field was originally present. This field was initially used for testing but lost its purpose after the creation of app\Http\Controllers\CategoryController.php and the category-related Blade files:
-        resources\views\categories\create.blade.php
-        resources\views\categories\edit.blade.php
-        resources\views\categories\index.blade.php
+There were no commented-out code, unused routes, or placeholders initially.
+However, the second meaning of placeholders refers to an input field.
+In the files resources\views\products\create.blade.php and resources\views\products\edit.blade.php, an extra input field was originally present. This field was initially used for testing but lost its purpose after the creation of app\Http\Controllers\CategoryController.php and the category-related Blade files:
+* resources\views\categories\create.blade.php
+* resources\views\categories\edit.blade.php
+* resources\views\categories\index.blade.php
 
+
+***
 
 
 ### **Before Removing the Extra Input Field**
@@ -156,11 +158,16 @@ _Screenshot: file products create blade in the UI before deletion of superfluous
 _Screenshot: file products edit blade in the UI before deletion of superfluous placeholder
 
 
+***
+
 
  The extra input field became redundant because users can now add product categories in the designated category management section:
         📌 Attached screenshot: Create Categories in web
 
 ### **After Removing the Extra Input Field**
+
+
+***
 
 
 ### File products create blade after deletion of superfluous placeholder
