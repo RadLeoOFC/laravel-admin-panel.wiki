@@ -50,7 +50,9 @@ A test was written and executed to verify that a membership can be created succe
 
 ✅ _Screenshot: Membership_Test_
   
-- **Русский:** `06_Тест_членства.png`  
+- **Русский:** `06_Тест_членства.png` 
+
+![Successful test of membership creation](https://github.com/MariaGena/Images/blob/main/task14/Successful%20tests%20of%20membership%20creation.jpg?raw=true) 
 
 ### **2.3. Desk Availability Test**
 A test was created and executed to confirm that desk availability logic works correctly.
