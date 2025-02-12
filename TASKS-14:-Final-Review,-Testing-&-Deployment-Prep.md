@@ -236,10 +236,9 @@ _**After Removing the Extra Input Field**_
 </html>
 ```
 
-
-
 _Screenshot: file products create blade in the UI after deletion of superfluous placeholder
 
+![File products create blade in web after delition of superfluous placeholder](https://github.com/MariaGena/Images/blob/main/task14/File%20products%20create%20blade%20in%20web%20after%20delition%20of%20superfluous%20placeholder.jpg?raw=true)
 
 ### **File products edit blade code after deletion of superfluous placeholder**
 
@@ -302,9 +301,9 @@ _Screenshot: file products create blade in the UI after deletion of superfluous 
 </html>
 ```
 
-
 _Screenshot: file products edit blade in the UI after deletion of superfluous placeholder
 
+![File products edit blade in web after delition of superfluous placeholder](https://github.com/MariaGena/Images/blob/main/task14/File%20products%20edit%20blade%20in%20web%20after%20delition%20of%20superfluous%20placeholder.jpg?raw=true)
 
 ### Final Conclusion: The unnecessary placeholder input field was successfully removed, leading to a more streamlined product creation and editing process.
 
