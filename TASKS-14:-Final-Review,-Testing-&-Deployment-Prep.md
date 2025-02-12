@@ -12,21 +12,21 @@ The objective of this task was to ensure that the project is clean, functional, 
 ### **1.1. Removing Commented-Out Code**
 All unnecessary commented-out code was removed to improve code readability while keeping useful comments for explanation.
 
-✅ Screenshot: Removing_Comments.png  
+✅ _Screenshot: Removing_Comments_  
 
 - **Русский:** `01_Удаление_комментариев.png`  
 
 ### **1.2. Removing Unused Routes**
 Unused routes were identified and removed from `routes/web.php` and `routes/api.php` to prevent confusion and potential security risks.
 
-✅ Screenshot:Removing_Routes.png
+✅ _Screenshot:Removing_Routes_
 
 - **Русский:** `02_Удаление_маршрутов.png`  
 
 ### **1.3. Removing Placeholders**
 Temporary placeholders such as `TODO` comments, `return null;`, and `dd($var);` were eliminated to ensure that only functional code remains.
 
-✅ Screenshot: Removing_Placeholders.png 
+✅ _Screenshot: Removing_Placeholders_ 
  
 - **Русский:** `03_Удаление_заглушек.png`  
 
@@ -39,21 +39,21 @@ Temporary placeholders such as `TODO` comments, `return null;`, and `dd($var);` 
 ### **2.1. Running Laravel Tests**
 All Laravel tests were executed to ensure the existing functionality was intact. The test suite was run using `php artisan test`.
 
-✅ Screenshot: Run_Tests.png
+✅ _Screenshot: Run_Tests_
  
 - **Русский:** `05_Запуск_тестов.png`  
 
 ### **2.2. Membership Creation Test**
 A test was written and executed to verify that a membership can be created successfully.
 
-✅ Screenshot: Membership_Test.png
+✅ _Screenshot: Membership_Test_
   
 - **Русский:** `06_Тест_членства.png`  
 
 ### **2.3. Desk Availability Test**
 A test was created and executed to confirm that desk availability logic works correctly.
 
-✅ Screenshot: Desk_Test.png
+✅ _Screenshot: Desk_Test_
  
 - **Русский:** `07_Тест_столов.png`  
 
@@ -66,7 +66,7 @@ A test was created and executed to confirm that desk availability logic works co
 ### **3.1. Updating README.md**
 The README file was updated with clear setup instructions, including database migration, running the project, and handling memberships.
 
-✅ Screenshot: Update_README.png
+✅ _Screenshot: Update_README_
  
 - **Русский:** `08_Обновление_README.png`  
 
@@ -79,14 +79,14 @@ The README file was updated with clear setup instructions, including database mi
 ### **4.1. Tagging Version v2.0.0**
 The project was tagged as version `v2.0.0` and pushed to GitHub.
 
-✅ Screenshot: Create_Tag.png
+✅ _Screenshot: Create_Tag_
   
 - **Русский:** `09_Создание_тега.png`  
 
 ### **4.2. Verifying the GitHub Push**
 All changes were verified on GitHub to confirm that the latest version is successfully pushed.
 
-✅ Screenshot: GitHub_Check.png
+✅ _Screenshot: GitHub_Check_
 
 - **Русский:** `10_GitHub_проверка.png`  
 
