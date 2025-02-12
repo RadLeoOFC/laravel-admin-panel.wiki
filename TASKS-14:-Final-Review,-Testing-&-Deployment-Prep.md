@@ -39,7 +39,7 @@ Temporary placeholders such as `TODO` comments, `return null;`, and `dd($var);` 
 ### **2.1. Running Laravel Tests**
 All Laravel tests were executed to ensure the existing functionality was intact. The test suite was run using `php artisan test`.
 
-✅ _Screenshot: Run_Tests_
+_Screenshot: Run_Tests_
  
 - **Русский:** `05_Запуск_тестов.png` 
 
@@ -48,7 +48,15 @@ All Laravel tests were executed to ensure the existing functionality was intact.
 ### **2.2. Membership Creation Test**
 A test was written and executed to verify that a membership can be created successfully.
 
-✅ _Screenshot: Membership_Test_
+
+
+```php
+
+✅ КОД
+
+```
+
+_Screenshot: Membership_Test_
   
 - **Русский:** `06_Тест_членства.png` 
 
@@ -57,7 +65,14 @@ A test was written and executed to verify that a membership can be created succe
 ### **2.3. Desk Availability Test**
 A test was created and executed to confirm that desk availability logic works correctly.
 
-✅ _Screenshot: Desk_Test_
+
+```php
+
+✅ КОД
+
+```
+
+_Screenshot: Desk_Test_
  
 - **Русский:** `07_Тест_столов.png`  
 
