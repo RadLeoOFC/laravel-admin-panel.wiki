@@ -141,5 +141,5 @@ The project has been reviewed, cleaned, and tested.
 - Documentation updated for clarity.  
 - Final version **v2.0.0** tagged and pushed to GitHub.  
 
-**The project is now ready for presentation and deployment.
+The project is now ready for presentation and deployment.
 
