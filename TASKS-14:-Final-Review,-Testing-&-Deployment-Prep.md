@@ -24,7 +24,7 @@ In the files `resources\views\products\create.blade.php` and `resources\views\pr
 ### **Before Removing the Extra Input Field**
 
 
-_**File products create blade before deletion of superfluous placeholder**_
+_**File resources\views\products\create.blade.php before deletion of superfluous placeholder**_
 
 ```php
 <!DOCTYPE html>
@@ -91,7 +91,7 @@ _Screenshot: file products create blade in the UI before deletion of superfluous
 
 ![File products create blade in web before delition of superfluous placeholder](https://github.com/MariaGena/Images/blob/main/task14/File%20products%20create%20blade%20in%20web%20before%20delition%20of%20superfluous%20placeholder.jpg?raw=true)
 
-### **File products edit blade before deletion of superfluous placeholder**
+### **File resources\views\products\edit.blade.php before deletion of superfluous placeholder**
 
 ```php
 
@@ -178,7 +178,7 @@ _**After Removing the Extra Input Field**_
 ***
 
 
-### File products create blade after deletion of superfluous placeholder
+### File resources\views\products\create.blade.php after deletion of superfluous placeholder
 
 ```php
 <!DOCTYPE html>
@@ -240,7 +240,7 @@ _Screenshot: file products create blade in the UI after deletion of superfluous 
 
 ![File products create blade in web after delition of superfluous placeholder](https://github.com/MariaGena/Images/blob/main/task14/File%20products%20create%20blade%20in%20web%20after%20delition%20of%20superfluous%20placeholder.jpg?raw=true)
 
-### **File products edit blade code after deletion of superfluous placeholder**
+### **File resources\views\products\edit.blade.php code after deletion of superfluous placeholder**
 
 ```php
 
