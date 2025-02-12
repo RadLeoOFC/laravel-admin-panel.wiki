@@ -88,27 +88,33 @@ You can change the default admin credentials in the database.
 │   │   │   ├── Auth/
 │   │   │   ├── ProductController.php
 │   │   │   ├── CategoryController.php
+│   │   │   ├── DeskController.php
+│   │   │   ├── MembershipController.php
 │   │   │   ├── ProfileController.php
 │   ├── Models/
 │   │   ├── Product.php
 │   │   ├── Category.php
+│   │   ├── Desk.php
+│   │   ├── Membership.php
 │   │   ├── User.php
 │── resources/
 │   ├── views/
 │   │   ├── auth/
 │   │   ├── categories/
+│   │   ├── desks/
+│   │   ├── memberships/
 │   │   ├── components/
 │   │   ├── layouts/
 │   │   ├── products/
 │   │   ├── profile/
 │   │   ├── dashboard.blade.php
-│   │   ├── welcome.blade.php
 │── routes/
 │   │── auth.php
 │   │── console.php
 │   ├── web.php
 │── .env
 │── README.md
+
 ```
 
 
