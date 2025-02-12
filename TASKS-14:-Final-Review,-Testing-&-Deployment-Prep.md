@@ -12,7 +12,7 @@ The objective of this task was to ensure that the project is clean, functional, 
 
 There were no commented-out code, unused routes, or placeholders initially.
 However, the second meaning of placeholders refers to an input field.
-In the files resources\views\products\create.blade.php and resources\views\products\edit.blade.php, an extra input field was originally present. This field was initially used for testing but lost its purpose after the creation of app\Http\Controllers\CategoryController.php and the category-related Blade files:
+In the files `resources\views\products\create.blade.php` and `resources\views\products\edit.blade.php`, an extra input field was originally present. This field was initially used for testing but lost its purpose after the creation of app\Http\Controllers\CategoryController.php and the category-related Blade files:
 * resources\views\categories\create.blade.php
 * resources\views\categories\edit.blade.php
 * resources\views\categories\index.blade.php
