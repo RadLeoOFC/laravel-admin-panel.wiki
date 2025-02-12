@@ -76,14 +76,16 @@ _Screenshot: Desk_Test_
 
 ### **2.3. Issues & Findings**
 
-📌 **Attached Screenshot:**  
-*(Insert the screenshot of the failed test here)*
+_Screenshot: the failed test here_
 
 ![Unsuccessful test of desks availability logic](https://github.com/MariaGena/Images/blob/main/task14/Unsuccessful%20test%20of%20desks%20availability%20logic.jpg?raw=true)  
 
 > **"The test `desk is available by default` failed because the factory `DeskFactory.php` randomly assigns the status `occupied` instead of `available`. This is not an error in the code but a feature of the testing logic."_
 
----
+
+
+***
+
 
 ## Conclusion
 
@@ -115,6 +117,7 @@ The README file was updated with clear setup instructions, including database mi
 
 ## **4. Final Commit**
 ### **4.1. Tagging Version v2.0.0**
+
 The project was tagged as version `v2.0.0` and pushed to GitHub.
 
 ✅ _Screenshot: Create_Tag_
