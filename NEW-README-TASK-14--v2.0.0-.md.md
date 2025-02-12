@@ -245,6 +245,26 @@ A reporting page has been added:
 - **Desk Occupancy** (Which desks are currently in use)
 - **Date Range Filtering** (Filter memberships active in a specific period)
 
+
+
+***
+## Final Steps
+
+### 1. Testing
+
+Run tests to ensure everything is working correctly:
+
+`php artisan test`
+
+### 2. Deployment Preparation
+
+**Before deploying, tag a stable version:**
+
+`git tag v2.0.0`
+
+`git push origin v2.0.0`
+
+
 ***
 
 ## About This Project
