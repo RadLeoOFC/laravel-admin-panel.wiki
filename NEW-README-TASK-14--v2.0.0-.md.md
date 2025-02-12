@@ -3,6 +3,8 @@
 ## Project Overview
 This project is a Laravel-based admin panel for managing products, categories, workspaces (desks), and memberships. It includes authentication, profile management, and an admin dashboard.
 
+**Current Version:** `v2.0.0`
+
 ## Features
 - **User Authentication** (Login, Registration, Password Reset)
 - **Admin Dashboard** (Protected Routes for Admins)
@@ -248,4 +250,10 @@ A reporting page has been added:
 ## About This Project
 
 This is an educational project created by **Radislav Lebedev** for learning and practice purposes.
+
+## Version
+
+Current Release: **v2.0.0**
+
+
 
