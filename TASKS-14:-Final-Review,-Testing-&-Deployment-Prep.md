@@ -17,9 +17,12 @@ The objective of this task was to ensure that the project is clean, functional, 
         resources\views\categories\edit.blade.php
         resources\views\categories\index.blade.php
 
+
+
 ### **Before Removing the Extra Input Field**
 
-    File products create blade in before deletion of superfluous placeholder
+
+### **File products create blade before deletion of superfluous placeholder**
 
 ```php
 <!DOCTYPE html>
@@ -81,10 +84,10 @@ The objective of this task was to ensure that the project is clean, functional, 
 </html>
 
 ```
-### Screenshot: file products create blade in the UI before deletion of superfluous placeholder
+_Screenshot: file products create blade in the UI before deletion of superfluous placeholder
 
 
-### **File products edit blade code before deletion of superfluous placeholder**
+### **File products edit blade before deletion of superfluous placeholder**
 
 ```php
 
@@ -112,15 +115,15 @@ The objective of this task was to ensure that the project is clean, functional, 
     <form action="{{ route('products.update', $product->id) }}" method="POST">
         @csrf
         @method('PUT')
-        <div>
+        <div class="mb-3">
             <label for="name">Name:</label>
             <input type="text" name="name" id="name" value="{{ old('name', $product->name) }}" required>
         </div>
-        <div>
+        <div class="mb-3">
             <label for="price">Price:</label>
             <input type="text" name="price" id="price" value="{{ old('price', $product->price) }}" required>
         </div>
-        <div>
+        <div class="mb-3">
             <label for="description">Description:</label>
             <textarea name="description" id="description">{{ old('description', $product->description) }}</textarea>
         </div>
@@ -141,7 +144,7 @@ The objective of this task was to ensure that the project is clean, functional, 
         </div>
 
         <div>
-            <button type="submit">Update</button>
+            <button type="submit" class="btn btn-success">Update</button>
         </div>
     </form>
 
@@ -150,7 +153,7 @@ The objective of this task was to ensure that the project is clean, functional, 
 </html>
 
 ```
-### Screenshot: file products edit blade in the UI before deletion of superfluous placeholder
+_Screenshot: file products edit blade in the UI before deletion of superfluous placeholder
 
 
 
@@ -160,7 +163,7 @@ The objective of this task was to ensure that the project is clean, functional, 
 ### **After Removing the Extra Input Field**
 
 
-### File products create blade in after deletion of superfluous placeholder
+### File products create blade after deletion of superfluous placeholder
 
 ```php
 <!DOCTYPE html>
@@ -208,10 +211,6 @@ The objective of this task was to ensure that the project is clean, functional, 
                 @endforeach
             </select>
         </div>
-        <div class="form-group">
-            <label for="new_category" class="form-label">Or create a new category:</label>
-            <input type="text" name="new_category" id="new_category" class="mb-3" placeholder="Enter a new category">
-        </div>
         <div>
             <button type="submit" class="btn btn-success">Create</button>
         </div>
@@ -221,8 +220,10 @@ The objective of this task was to ensure that the project is clean, functional, 
 </body>
 </html>
 
+
+
 ```
-### Screenshot: file products create blade in the UI after deletion of superfluous placeholder
+_Screenshot: file products create blade in the UI after deletion of superfluous placeholder
 
 
 ### **File products edit blade code after deletion of superfluous placeholder**
@@ -253,15 +254,15 @@ The objective of this task was to ensure that the project is clean, functional, 
     <form action="{{ route('products.update', $product->id) }}" method="POST">
         @csrf
         @method('PUT')
-        <div>
+        <div class="mb-3">
             <label for="name">Name:</label>
             <input type="text" name="name" id="name" value="{{ old('name', $product->name) }}" required>
         </div>
-        <div>
+        <div class="mb-3">
             <label for="price">Price:</label>
             <input type="text" name="price" id="price" value="{{ old('price', $product->price) }}" required>
         </div>
-        <div>
+        <div class="mb-3">
             <label for="description">Description:</label>
             <textarea name="description" id="description">{{ old('description', $product->description) }}</textarea>
         </div>
@@ -276,13 +277,8 @@ The objective of this task was to ensure that the project is clean, functional, 
                 @endforeach
             </select>
         </div>
-        <div class="form-group">
-            <label for="new_category">Or create a new category:</label>
-            <input type="text" name="new_category" id="new_category" class="mb-3" placeholder="Enter a new category">
-        </div>
-
         <div>
-            <button type="submit">Update</button>
+            <button type="submit" class="btn btn-success">Update</button>
         </div>
     </form>
 
@@ -290,8 +286,9 @@ The objective of this task was to ensure that the project is clean, functional, 
 </body>
 </html>
 
+
 ```
-### Screenshot: file products edit blade in the UI after deletion of superfluous placeholder
+_Screenshot: file products edit blade in the UI after deletion of superfluous placeholder
 
 ### Final Conclusion: The unnecessary placeholder input field was successfully removed, leading to a more streamlined product creation and editing process.
 
