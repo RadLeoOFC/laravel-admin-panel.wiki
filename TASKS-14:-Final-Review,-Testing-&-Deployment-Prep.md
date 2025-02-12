@@ -63,6 +63,29 @@ A test was created and executed to confirm that desk availability logic works co
 
 ![Successful test of desks availability logic](https://github.com/MariaGena/Images/blob/main/task14/Successful%20test%20of%20desks%20availability%20logic.jpg?raw=true)
 
+### **2.3. Issues & Findings**
+
+📌 **Attached Screenshot:**  
+*(Insert the screenshot of the failed test here)*
+
+![Unsuccessful test of desks availability logic](https://github.com/MariaGena/Images/blob/main/task14/Unsuccessful%20test%20of%20desks%20availability%20logic.jpg?raw=true)  
+
+> **"The test `desk is available by default` failed because the factory `DeskFactory.php` randomly assigns the status `occupied` instead of `available`. This is not an error in the code but a feature of the testing logic."_
+
+---
+
+## Conclusion
+
+- The issue is **not related to the application logic**.  
+- The test **cannot reliably pass** due to the random status assignment.  
+
+### Possible solutions:  
+- Modify the test to **validate the correctness of any assigned status** instead of expecting `available` by default.  
+- Explicitly set `available` as the **default status** in the factory _(if allowed by the project requirements)_.  
+
+🚀 **Final Verdict:** The test failure is due to test logic, not a bug in the system.
+
+
 ***
 
 
