@@ -120,8 +120,6 @@ You can change the default admin credentials in the database.
 
 ## Available Routes
 
-## Available Routes
-
 | Method   | URL                                         | Description                      | Middleware |
 |----------|---------------------------------------------|----------------------------------|------------|
 | **GET**  | `http://127.0.0.1:8000/`                   | Home Page                        | -          |
@@ -148,8 +146,35 @@ You can change the default admin credentials in the database.
 
 
 
+***
+
+## Desk Availability Check
+Before creating a new membership, the system checks whether the selected desk is available for the requested period:
+
+```php
+$existing = Membership::where('desk_id', $request->desk_id)
+    ->whereDate('start_date', '<=', $request->end_date)
+    ->whereDate('end_date', '>=', $request->start_date)
+    ->exists();
+
+if ($existing) {
+    return back()->withErrors(['desk_id' => 'This desk is already booked for the selected period.']);
+}
+```
 
 
+***
+
+
+## Payment Tracking & Membership Extensions
+
+Payment tracking has been added with the following columns:
+
+- `amount_paid` – Payment amount
+- `payment_status` – Status (paid/unpaid)
+- `payment_method` – Payment method
+
+Users can extend memberships by updating end_date or creating a new record.
 
 ***
 
