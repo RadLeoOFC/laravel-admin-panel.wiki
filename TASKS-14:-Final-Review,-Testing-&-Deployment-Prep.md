@@ -8,7 +8,7 @@ The objective of this task was to ensure that the project is clean, functional, 
 ***
 
 
-## **Commented-Out Code, Unused Routes, or Placeholders Removal**
+## **1. Commented-Out Code, Unused Routes, or Placeholders Removal**
 
 There were no commented-out code, unused routes, or placeholders initially.
 However, the second meaning of placeholders refers to an input field.
