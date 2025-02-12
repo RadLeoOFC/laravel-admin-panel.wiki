@@ -41,7 +41,9 @@ All Laravel tests were executed to ensure the existing functionality was intact.
 
 ✅ _Screenshot: Run_Tests_
  
-- **Русский:** `05_Запуск_тестов.png`  
+- **Русский:** `05_Запуск_тестов.png` 
+
+![Run_BuiltIn_Tests](https://github.com/MariaGena/Images/blob/main/task14/Run_BuiltIn_Tests.jpg?raw=true) 
 
 ### **2.2. Membership Creation Test**
 A test was written and executed to verify that a membership can be created successfully.
