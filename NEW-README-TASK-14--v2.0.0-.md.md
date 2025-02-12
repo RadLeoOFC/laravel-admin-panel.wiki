@@ -250,10 +250,7 @@ A reporting page has been added:
 ## About This Project
 
 This is an educational project created by **Radislav Lebedev** for learning and practice purposes.
-
-## Version
-
-Current Release: **v2.0.0**
+**v2.0.0**
 
 
 
