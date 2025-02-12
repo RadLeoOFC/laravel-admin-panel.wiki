@@ -41,8 +41,6 @@ All Laravel tests were executed to ensure the existing functionality was intact.
 
 _Screenshot: Run_Tests_
  
-- **Русский:** `05_Запуск_тестов.png` 
-
 ![Run_BuiltIn_Tests](https://github.com/MariaGena/Images/blob/main/task14/Run_BuiltIn_Tests.jpg?raw=true) 
 
 ### **2.2. Membership Creation Test**
@@ -57,8 +55,7 @@ A test was written and executed to verify that a membership can be created succe
 ```
 
 _Screenshot: Membership_Test_
-  
-- **Русский:** `06_Тест_членства.png` 
+ 
 
 ![Successful test of membership creation](https://github.com/MariaGena/Images/blob/main/task14/Successful%20tests%20of%20membership%20creation.jpg?raw=true) 
 
@@ -73,8 +70,7 @@ A test was created and executed to confirm that desk availability logic works co
 ```
 
 _Screenshot: Desk_Test_
- 
-- **Русский:** `07_Тест_столов.png`  
+  
 
 ![Successful test of desks availability logic](https://github.com/MariaGena/Images/blob/main/task14/Successful%20test%20of%20desks%20availability%20logic.jpg?raw=true)
 
