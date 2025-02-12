@@ -83,11 +83,7 @@ _Screenshot: the failed test here_
 > The test `desk is available by default` failed because the factory `DeskFactory.php` randomly assigns the status `occupied` instead of `available`. This is not an error in the code but a feature of the testing logic._
 
 
-
-***
-
-
-## Conclusion
+### Conclusion
 
 - The issue is **not related to the application logic**.  
 - The test **cannot reliably pass** due to the random status assignment.  
@@ -96,7 +92,7 @@ _Screenshot: the failed test here_
 - Modify the test to **validate the correctness of any assigned status** instead of expecting `available` by default.  
 - Explicitly set `available` as the **default status** in the factory _(if allowed by the project requirements)_.  
 
-🚀 **Final Verdict:** The test failure is due to test logic, not a bug in the system.
+So, the test failure is due to test logic, not a bug in the system.
 
 
 ***
