@@ -61,7 +61,7 @@ A test was created and executed to confirm that desk availability logic works co
  
 - **Русский:** `07_Тест_столов.png`  
 
-
+![Successful test of desks availability logic](https://github.com/MariaGena/Images/blob/main/task14/Successful%20test%20of%20desks%20availability%20logic.jpg?raw=true)
 
 ***
 
