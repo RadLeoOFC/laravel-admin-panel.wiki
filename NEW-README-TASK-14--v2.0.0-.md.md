@@ -222,7 +222,26 @@ class ProductController extends Controller
 
 - **Environment Variables** are excluded from Git (.env is in .gitignore).
 - **Middleware Protection** ensures only authenticated users can access admin pages.
-- **Validation Rules** prevent invalid data entry.
+- **Validation Rules** prevent invalid data entry:
+
+```php
+$request->validate([
+    'user_id' => 'required|exists:users,id',
+    'desk_id' => 'required|exists:desks,id',
+    'start_date' => 'required|date',
+    'end_date' => 'required|date|after_or_equal:start_date',
+    'membership_type' => 'required|in:daily,monthly,yearly',
+]);
+```
+
+***
+
+## Reporting
+A reporting page has been added:
+
+- **Active Memberships** (List of current tenants)
+- **Desk Occupancy** (Which desks are currently in use)
+- **Date Range Filtering** (Filter memberships active in a specific period)
 
 ***
 
