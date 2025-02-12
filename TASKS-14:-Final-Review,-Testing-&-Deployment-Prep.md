@@ -8,27 +8,292 @@ The objective of this task was to ensure that the project is clean, functional, 
 ***
 
 
-## **1. Code Review & Cleanup**
-### **1.1. Removing Commented-Out Code**
-All unnecessary commented-out code was removed to improve code readability while keeping useful comments for explanation.
+## **Commented-Out Code, Unused Routes, or Placeholders Removal**
 
-✅ _Screenshot: Removing_Comments_  
+    There were no commented-out code, unused routes, or placeholders initially.
+    However, the second meaning of placeholders refers to an input field.
+    In the files resources\views\products\create.blade.php and resources\views\products\edit.blade.php, an extra input field was originally present. This field was initially used for testing but lost its purpose after the creation of app\Http\Controllers\CategoryController.php and the category-related Blade files:
+        resources\views\categories\create.blade.php
+        resources\views\categories\edit.blade.php
+        resources\views\categories\index.blade.php
 
-- **Русский:** `01_Удаление_комментариев.png`  
+### **Before Removing the Extra Input Field**
 
-### **1.2. Removing Unused Routes**
-Unused routes were identified and removed from `routes/web.php` and `routes/api.php` to prevent confusion and potential security risks.
+    File products create blade in before deletion of superfluous placeholder
 
-✅ _Screenshot:Removing_Routes_
+```php
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Product</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Create Product</h1>
 
-- **Русский:** `02_Удаление_маршрутов.png`  
+    @if ($errors->any())
+        <div class="alert alert-danger">
+            <strong>Error!</strong> Please correct the following errors:
+            <ul>
+                @foreach ($errors->all() as $error)
+                    <li class="text-danger">{{ $error }}</li>
+                @endforeach
+            </ul>
+        </div>
+    @endif
 
-### **1.3. Removing Placeholders**
-Temporary placeholders such as `TODO` comments, `return null;`, and `dd($var);` were eliminated to ensure that only functional code remains.
+    <form action="{{ route('products.store') }}" method="POST">
+        @csrf
+        <div>
+            <label for="name" class="form-label">Name:</label>
+            <input type="text" name="name" id="name" value="{{ old('name') }}" required>
+        </div>
+        <div>
+            <label for="price" class="form-label">Price:</label>
+            <input type="text" name="price" id="price" value="{{ old('price') }}" required>
+        </div>
+        <div>
+            <label for="description" class="form-label">Description:</label>
+            <textarea name="description" id="description">{{ old('description') }}</textarea>
+        </div>
+        <div class="form-group">
+            <label for="category_id" class="form-label">Category</label>
+            <select name="category_id" id="category_id" class="mb-3">
+                <option value="">Select category</option>
+                @foreach($categories as $category)
+                    <option value="{{ $category->id }}" {{ old('category_id') == $category->id ? 'selected' : '' }}>
+                        {{ $category->name }}
+                    </option>
+                @endforeach
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="new_category" class="form-label">Or create a new category:</label>
+            <input type="text" name="new_category" id="new_category" class="mb-3" placeholder="Enter a new category">
+        </div>
+        <div>
+            <button type="submit" class="btn btn-success">Create</button>
+        </div>
+    </form>
 
-✅ _Screenshot: Removing_Placeholders_ 
- 
-- **Русский:** `03_Удаление_заглушек.png`  
+    <a href="{{ route('products.index') }}">Back to Products</a>
+</body>
+</html>
+
+```
+### Screenshot: file products create blade in the UI before deletion of superfluous placeholder
+
+
+### **File products edit blade code before deletion of superfluous placeholder**
+
+```php
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Product</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Edit Product</h1>
+
+
+    @if ($errors->any())
+        <div class="alert alert-danger">
+            <strong>Error!</strong> Please correct the following errors:
+            <ul>
+                @foreach ($errors->all() as $error)
+                    <li class="text-danger">{{ $error }}</li>
+                @endforeach
+            </ul>
+        </div>
+    @endif
+
+    <form action="{{ route('products.update', $product->id) }}" method="POST">
+        @csrf
+        @method('PUT')
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" value="{{ old('name', $product->name) }}" required>
+        </div>
+        <div>
+            <label for="price">Price:</label>
+            <input type="text" name="price" id="price" value="{{ old('price', $product->price) }}" required>
+        </div>
+        <div>
+            <label for="description">Description:</label>
+            <textarea name="description" id="description">{{ old('description', $product->description) }}</textarea>
+        </div>
+        <div class="form-group">
+            <label for="category_id">Category</label>
+            <select name="category_id" id="category_id" class="mb-3">
+                <option value="">Select category</option>
+                @foreach($categories as $category)
+                    <option value="{{ $category->id }}" {{ $product->category_id == $category->id ? 'selected' : '' }}>
+                        {{ $category->name }}
+                    </option>
+                @endforeach
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="new_category">Or create a new category:</label>
+            <input type="text" name="new_category" id="new_category" class="mb-3" placeholder="Enter a new category">
+        </div>
+
+        <div>
+            <button type="submit">Update</button>
+        </div>
+    </form>
+
+    <a href="{{ route('products.index') }}">Back to Products</a>
+</body>
+</html>
+
+```
+### Screenshot: file products edit blade in the UI before deletion of superfluous placeholder
+
+
+
+ The extra input field became redundant because users can now add product categories in the designated category management section:
+        📌 Attached screenshot: Create Categories in web
+
+### **After Removing the Extra Input Field**
+
+
+### File products create blade in after deletion of superfluous placeholder
+
+```php
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Product</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Create Product</h1>
+
+    @if ($errors->any())
+        <div class="alert alert-danger">
+            <strong>Error!</strong> Please correct the following errors:
+            <ul>
+                @foreach ($errors->all() as $error)
+                    <li class="text-danger">{{ $error }}</li>
+                @endforeach
+            </ul>
+        </div>
+    @endif
+
+    <form action="{{ route('products.store') }}" method="POST">
+        @csrf
+        <div>
+            <label for="name" class="form-label">Name:</label>
+            <input type="text" name="name" id="name" value="{{ old('name') }}" required>
+        </div>
+        <div>
+            <label for="price" class="form-label">Price:</label>
+            <input type="text" name="price" id="price" value="{{ old('price') }}" required>
+        </div>
+        <div>
+            <label for="description" class="form-label">Description:</label>
+            <textarea name="description" id="description">{{ old('description') }}</textarea>
+        </div>
+        <div class="form-group">
+            <label for="category_id" class="form-label">Category</label>
+            <select name="category_id" id="category_id" class="mb-3">
+                <option value="">Select category</option>
+                @foreach($categories as $category)
+                    <option value="{{ $category->id }}" {{ old('category_id') == $category->id ? 'selected' : '' }}>
+                        {{ $category->name }}
+                    </option>
+                @endforeach
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="new_category" class="form-label">Or create a new category:</label>
+            <input type="text" name="new_category" id="new_category" class="mb-3" placeholder="Enter a new category">
+        </div>
+        <div>
+            <button type="submit" class="btn btn-success">Create</button>
+        </div>
+    </form>
+
+    <a href="{{ route('products.index') }}">Back to Products</a>
+</body>
+</html>
+
+```
+### Screenshot: file products create blade in the UI after deletion of superfluous placeholder
+
+
+### **File products edit blade code after deletion of superfluous placeholder**
+
+```php
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Product</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Edit Product</h1>
+
+
+    @if ($errors->any())
+        <div class="alert alert-danger">
+            <strong>Error!</strong> Please correct the following errors:
+            <ul>
+                @foreach ($errors->all() as $error)
+                    <li class="text-danger">{{ $error }}</li>
+                @endforeach
+            </ul>
+        </div>
+    @endif
+
+    <form action="{{ route('products.update', $product->id) }}" method="POST">
+        @csrf
+        @method('PUT')
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" value="{{ old('name', $product->name) }}" required>
+        </div>
+        <div>
+            <label for="price">Price:</label>
+            <input type="text" name="price" id="price" value="{{ old('price', $product->price) }}" required>
+        </div>
+        <div>
+            <label for="description">Description:</label>
+            <textarea name="description" id="description">{{ old('description', $product->description) }}</textarea>
+        </div>
+        <div class="form-group">
+            <label for="category_id">Category</label>
+            <select name="category_id" id="category_id" class="mb-3">
+                <option value="">Select category</option>
+                @foreach($categories as $category)
+                    <option value="{{ $category->id }}" {{ $product->category_id == $category->id ? 'selected' : '' }}>
+                        {{ $category->name }}
+                    </option>
+                @endforeach
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="new_category">Or create a new category:</label>
+            <input type="text" name="new_category" id="new_category" class="mb-3" placeholder="Enter a new category">
+        </div>
+
+        <div>
+            <button type="submit">Update</button>
+        </div>
+    </form>
+
+    <a href="{{ route('products.index') }}">Back to Products</a>
+</body>
+</html>
+
+```
+### Screenshot: file products edit blade in the UI after deletion of superfluous placeholder
+
+### Final Conclusion: The unnecessary placeholder input field was successfully removed, leading to a more streamlined product creation and editing process.
 
 
 
