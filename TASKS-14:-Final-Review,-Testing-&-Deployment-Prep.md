@@ -133,4 +133,13 @@ All changes were verified on GitHub to confirm that the latest version is succes
 
 
 ## **Conclusion**
-The project has been thoroughly reviewed and cleaned, ensuring it is free of unnecessary code, redundant routes, and temporary placeholders. Automated tests were successfully written and executed to validate key functionalities. Documentation has been updated for clarity, and the final version has been tagged and pushed to GitHub. The project is now fully prepared for deployment.
+
+The project has been reviewed, cleaned, and tested.  
+
+- Removed unnecessary code and placeholders.  
+- Automated tests confirmed key features work as expected.  
+- Documentation updated for clarity.  
+- Final version **v2.0.0** tagged and pushed to GitHub.  
+
+**The project is now ready for presentation and deployment.
+
