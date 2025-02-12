@@ -1,16 +1,19 @@
-
 # Laravel Admin Panel
 
 ## Project Overview
-This project is a Laravel-based admin panel that provides functionalities for managing products and categories. It includes authentication, profile management, and an admin dashboard.
+This project is a Laravel-based admin panel for managing products, categories, workspaces (desks), and memberships. It includes authentication, profile management, and an admin dashboard.
 
 ## Features
-- User Authentication (Login, Registration, Password Reset)
-- Admin Dashboard (Protected Routes for Admins)
-- Product Management (CRUD: Create, Read, Update, Delete)
-- Category Management (CRUD: Create, Read, Update, Delete)
-- Caching (Optimized queries for improved performance)
-- Middleware Protection (Routes secured by authentication middleware)
+- **User Authentication** (Login, Registration, Password Reset)
+- **Admin Dashboard** (Protected Routes for Admins)
+- **Product Management** (CRUD: Create, Read, Update, Delete)
+- **Category Management** (CRUD: Create, Read, Update, Delete)
+- **Workspace Management (Desks)** (CRUD + Availability Check)
+- **Membership Management** (CRUD + Rental Validation)
+- **Caching** (Optimized queries for better performance)
+- **Desk Availability Check** before booking
+- **Payment Tracking & Membership Extensions**
+- **Middleware Protection** (Routes secured by authentication)
 
 ##  Installation Guide
 
