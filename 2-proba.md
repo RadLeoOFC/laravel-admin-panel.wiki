@@ -93,6 +93,7 @@ You can change the default admin credentials in the database.
 │   │   │   ├── DeskController.php
 │   │   │   ├── MembershipController.php
 │   │   │   ├── ProfileController.php
+│   │   │   ├── ReportController.php
 │   ├── Models/
 │   │   ├── Product.php
 │   │   ├── Category.php
@@ -109,6 +110,7 @@ You can change the default admin credentials in the database.
 │   │   ├── layouts/
 │   │   ├── products/
 │   │   ├── profile/
+│   │   ├── reports/
 │   │   ├── dashboard.blade.php
 │── routes/
 │   │── auth.php
@@ -122,30 +124,31 @@ You can change the default admin credentials in the database.
 
 ## Available Routes
 
-| Method   | URL                                         | Description                      | Middleware |
-|----------|---------------------------------------------|----------------------------------|------------|
-| **GET**  | `http://127.0.0.1:8000/`                   | Home Page                        | -          |
-| **GET**  | `http://127.0.0.1:8000/login`              | Login Page                       | -          |
-| **GET**  | `http://127.0.0.1:8000/admin`              | Admin Dashboard                  | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/products`           | List all products                | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/products/create`    | Show create product form         | `auth`     |
-| **POST** | `http://127.0.0.1:8000/products`           | Store a new product              | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/products/{id}/edit` | Edit product                     | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/categories`         | List all categories              | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/categories/create`  | Show create category form        | `auth`     |
-| **POST** | `http://127.0.0.1:8000/categories`         | Store a new category             | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/categories/{id}/edit` | Edit category                    | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/desks`             | List all desks                   | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/desks/create`      | Show create desk form            | `auth`     |
-| **POST** | `http://127.0.0.1:8000/desks`             | Store a new desk                 | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/desks/{id}/edit`   | Edit desk                        | `auth`     |
-| **DELETE** | `http://127.0.0.1:8000/desks/{id}`      | Delete desk                      | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/memberships`       | List all memberships             | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/memberships/create` | Show create membership form      | `auth`     |
-| **POST** | `http://127.0.0.1:8000/memberships`       | Store a new membership           | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/memberships/{id}/edit` | Edit membership                 | `auth`     |
-| **DELETE** | `http://127.0.0.1:8000/memberships/{id}` | Delete membership               | `auth`     |
-| **GET**  | `http://127.0.0.1:8000/reports`           | View reports                     | `auth`     |
+| Method   | URL                                        | Description                    | Middleware  |
+|----------|--------------------------------------------|--------------------------------|-------------|
+| **GET**  | `http://127.0.0.1:8000/`                   | Home Page                      | -           |
+| **GET**  | `http://127.0.0.1:8000/login`              | Login Page                     | -           |
+| **GET**  | `http://127.0.0.1:8000/admin`              | Admin Dashboard                |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/products`           | List all products              |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/products/create`    | Show create product form       |  `auth`     |
+| **POST** | `http://127.0.0.1:8000/products`           | Store a new product            |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/products/{id}/edit` | Edit product                   |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/categories`         | List all categories            |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/categories/create`  | Show create category form      |  `auth`     |
+| **POST** | `http://127.0.0.1:8000/categories`         | Store a new category           |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/categories/{id}/edit` | Edit category                |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/desks`             | List all desks                  |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/desks/create`      | Show create desk form           |  `auth`     |
+| **POST** | `http://127.0.0.1:8000/desks`             | Store a new desk                |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/desks/{id}/edit`   | Edit desk                       |  `auth`     |
+| **DELETE** | `http://127.0.0.1:8000/desks/{id}`      | Delete desk                     |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/memberships`       | List all memberships            |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/memberships/create` | Show create membership form    |  `auth`     |
+| **POST** | `http://127.0.0.1:8000/memberships`       | Store a new membership          |  `auth`     |
+| **GET**  | `http://127.0.0.1:8000/memberships/{id}/edit` | Edit membership             |  `auth`     |
+| **DELETE** | `http://127.0.0.1:8000/memberships/{id}` | Delete membership              |  `auth`     |
+| **GET**  |   `http://127.0.0.1:8000/reports`           | View reports                  |  `auth`     |
+
 
 
 ***
@@ -211,6 +214,7 @@ class ProductController extends Controller
     
         return view('products.index', compact('products'));
     }
+}
 ```
 
 ### Clear Cache Manually
@@ -233,6 +237,7 @@ $request->validate([
     'start_date' => 'required|date',
     'end_date' => 'required|date|after_or_equal:start_date',
     'membership_type' => 'required|in:daily,monthly,yearly',
+    'price' => 'nullable|numeric|min:0',
 ]);
 ```
 
@@ -271,6 +276,10 @@ Run tests to ensure everything is working correctly:
 
 This is an educational project created by **Radislav Lebedev** for learning and practice purposes.
 **v2.0.0**
+
+
+
+
 
 
 
