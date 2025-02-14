@@ -500,10 +500,8 @@ So, the test failure is due to test logic, not a bug in the system.
 The README file was updated with clear setup instructions, including database migration, running the project, and handling memberships.
 
 _Screenshot: Update_README_
- 
-- **Русский:** `08_Обновление_README.png`  
 
-
+![Updated README.md file](https://github.com/MariaGena/Images/blob/main/task14/Updated%20README.md%20file.jpg?raw=true)
 
 ***
 
@@ -515,16 +513,14 @@ The project was tagged as version `v2.0.0` and pushed to GitHub.
 
 ✅ _Screenshot: Create_Tag_
   
-- **Русский:** `09_Создание_тега.png`  
+![Create_Tag](https://github.com/MariaGena/Images/blob/main/task14/Create_Tag.jpg?raw=true)
 
 ### **4.2. Verifying the GitHub Push**
 All changes were verified on GitHub to confirm that the latest version is successfully pushed.
 
 ✅ _Screenshot: GitHub_Check_
 
-- **Русский:** `10_GitHub_проверка.png`  
-
-
+![GitHub_Check](https://github.com/MariaGena/Images/blob/main/task14/GitHub_Check.jpg?raw=true)
 
 ***
 
