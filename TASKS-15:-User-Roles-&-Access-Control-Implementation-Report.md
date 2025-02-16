@@ -123,8 +123,7 @@ public function destroy(Membership $membership)
 
 _📌 Screenshot 6: MembershipController.php enforcing user restrictions_
 
-(Скриншот 6: Файл MembershipController.php, ограничивающий доступ пользователей)
-
+![MembershipController.php enforcing user restrictions](https://github.com/MariaGena/Images/blob/main/task15/MembershipController.php%20enforcing%20user%20restrictions.jpg?raw=true)
 
 ***
 
