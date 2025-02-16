@@ -76,8 +76,10 @@ In `routes/web.php`, admin-only routes were protected:
 
 ```php
 Route::middleware('admin')->group(function () {
-    Route::resource('desks', DeskController::class)->except(['index']);
+    // Additional membership-related route
     Route::post('/memberships/{id}/update-payment', [MembershipController::class, 'updatePaymentStatus'])->name('memberships.updatePayment');
+
+    // 📌 Added route for reports
     Route::get('/reports', [ReportController::class, 'index'])->name('reports.index');
 });
 ```
