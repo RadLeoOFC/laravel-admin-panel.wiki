@@ -111,14 +111,32 @@ _📌 Screenshot 5: DeskController.php with admin-only restrictions_
 Regular users can only manage their own memberships, while admins have full control.
 
 ```php
-public function destroy(Membership $membership)
+class MembershipController extends Controller
 {
-    if (auth()->user()->role !== 'admin' && auth()->id() !== $membership->user_id) {
-        abort(403, 'You can only delete your own memberships.');
+    /**
+     * MembershipController manages user memberships.
+     * This constructor ensures that only admin users can manage all memberships.
+     */
+    public function __construct()
+    {
+        // Only admin users can update payment statuses
+        $this->middleware('admin')->only(['updatePaymentStatus']);
     }
-    $membership->delete();
-    return redirect()->route('memberships.index')->with('success', 'Membership deleted successfully!');
-}
+
+    /**
+     * Display a listing of the resource.
+     */
+    public function index()
+    {
+        // Admins see all memberships, users see only their own
+        $query = Membership::with(['user', 'desk']);
+        if (auth()->user()->role !== 'admin') {
+            $query->where('user_id', auth()->id());
+        }
+        $memberships = $query->get();
+        
+        return view('memberships.index', compact('memberships'));
+    }
 ```
 
 _📌 Screenshot 6: MembershipController.php enforcing user restrictions_
