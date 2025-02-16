@@ -147,42 +147,6 @@ _📌 Screenshot 6: MembershipController.php enforcing user restrictions_
 
 ***
 
-
-### 5. Securing Reports Page
-To prevent unauthorized access to the reports page, an admin check was added to `ReportController.php`:
-
-```php
-public function index()
-{
-    if (auth()->user()->role !== 'admin') {
-        abort(403, 'Access denied.');
-    }
-    $memberships = \App\Models\Membership::with(['user', 'desk'])->get();
-    return view('reports.index', compact('memberships'));
-}
-```
-
-_📌 Screenshot 7: ReportController.php restricting access to reports_
-
-(Скриншот 7: Файл ReportController.php, ограничивающий доступ к отчетам)
-
-
-
-Additionally, the Reports menu item is now hidden from regular users:
-
-```
-@if(auth()->user()->role === 'admin')
-    <li><a href="{{ route('reports.index') }}">Reports</a></li>
-@endif
-```
-
-_📌 Screenshot 8: UI menu hiding Reports from regular users_
-
-(Скриншот 8: Интерфейс меню, скрывающий отчеты для обычных пользователей)
-
-
-***
-
 ## Testing & Results
 
 ### Expected Behavior
