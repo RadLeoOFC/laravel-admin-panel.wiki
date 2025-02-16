@@ -127,7 +127,10 @@ _📌 Screenshot 6: MembershipController.php enforcing user restrictions_
 (Скриншот 6: Файл MembershipController.php, ограничивающий доступ пользователей)
 
 
-#### 5. Securing Reports Page
+***
+
+
+### 5. Securing Reports Page
 To prevent unauthorized access to the reports page, an admin check was added to `ReportController.php`:
 
 ```php
