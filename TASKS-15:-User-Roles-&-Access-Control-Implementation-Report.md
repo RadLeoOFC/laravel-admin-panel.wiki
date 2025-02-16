@@ -26,6 +26,7 @@ Schema::table('users', function (Blueprint $table) {
 ```
 
 📌 Screenshot 1: Users table in the database with the new role column
+
 (Скриншот 1: Таблица пользователей в базе данных с добавленным столбцом role)
 
 
@@ -48,6 +49,7 @@ public function handle(Request $request, Closure $next): Response
 ```
 
 📌 Screenshot 2: `AdminMiddleware.php` with access restriction logic
+
 (Скриншот 2: Файл AdminMiddleware.php с логикой ограничения доступа)
 
 
@@ -62,6 +64,7 @@ The middleware was registered in `bootstrap/app.php`:
 })
 ```
 📌 Screenshot 3: bootstrap/app.php with middleware registration
+
 (Скриншот 3: Файл bootstrap/app.php с регистрацией middleware)
 
 
@@ -80,6 +83,7 @@ Route::middleware('admin')->group(function () {
 ```
 
 📌 Screenshot 4: routes/web.php with admin-only route restrictions
+
 (Скриншот 4: Файл routes/web.php с ограниченными маршрутами для админов)
 
 
@@ -99,6 +103,7 @@ public function __construct()
 ```
 
 📌 Screenshot 5: DeskController.php with admin-only restrictions
+
 (Скриншот 5: Файл DeskController.php с ограничением действий только для администраторов)
 
 
@@ -118,6 +123,7 @@ public function destroy(Membership $membership)
 ```
 
 📌 Screenshot 6: MembershipController.php enforcing user restrictions
+
 (Скриншот 6: Файл MembershipController.php, ограничивающий доступ пользователей)
 
 
@@ -136,6 +142,7 @@ public function index()
 ```
 
 📌 Screenshot 7: ReportController.php restricting access to reports
+
 (Скриншот 7: Файл ReportController.php, ограничивающий доступ к отчетам)
 
 
@@ -149,6 +156,7 @@ Additionally, the Reports menu item is now hidden from regular users:
 ```
 
 📌 Screenshot 8: UI menu hiding Reports from regular users
+
 (Скриншот 8: Интерфейс меню, скрывающий отчеты для обычных пользователей)
 
 
@@ -169,12 +177,19 @@ Additionally, the Reports menu item is now hidden from regular users:
 
 
 📌 Screenshot 9: Regular user attempting to access admin features (403 Forbidden)
+
 (Скриншот 9: Обычный пользователь пытается выполнить запрещенное действие (403 Forbidden))
 
+
+
 📌 Screenshot 10: Regular user successfully extending their own membership
+
 (Скриншот 10: Обычный пользователь успешно продлевает свое членство)
 
+
+
 📌 Screenshot 11: Admin successfully managing all desks and memberships
+
 (Скриншот 11: Администратор управляет всеми рабочими местами и членствами)
 
 
@@ -189,5 +204,6 @@ Successfully implemented role-based access control (RBAC) for desks, memberships
 * All security measures were tested and confirmed to work as expected.
 
 📌 Final Screenshot 12: Push to GitHub with commit message
+
 (Скриншот 12: Отправка изменений на GitHub с коммитом "Restricted user permissions now only admins can modify data")
 
