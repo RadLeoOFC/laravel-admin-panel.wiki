@@ -197,20 +197,19 @@ _📌 Screenshot 8: UI menu hiding Reports from regular users_
 
 _📌 Screenshot 9: Regular user attempting to access admin features (403 Forbidden)_
 
-(Скриншот 9: Обычный пользователь пытается выполнить запрещенное действие (403 Forbidden))
-
-
+![Regular user attempting to access admin features (403 ACESS DENIED)](https://github.com/MariaGena/Images/blob/main/task15/Regular%20user%20attempting%20to%20access%20admin%20features%20(403%20ACESS%20DENIED).jpg?raw=true)
 
 _📌 Screenshot 10: Regular user successfully extending their own membership_
 
-(Скриншот 10: Обычный пользователь успешно продлевает свое членство)
+![Regular user successfully extending their own membership](https://github.com/MariaGena/Images/blob/main/task15/Regular%20user%20successfully%20extending%20their%20own%20membership.jpg?raw=true)
 
 
 
 _📌 Screenshot 11: Admin successfully managing all desks and memberships_
 
-(Скриншот 11: Администратор управляет всеми рабочими местами и членствами)
+![Admin successfully managing all desks and memberships](https://github.com/MariaGena/Images/blob/main/task15/Admin%20successfully%20managing%20all%20desks%20and%20memberships.jpg?raw=true)
 
+![Admin successfully managing all desks and memberships](https://github.com/MariaGena/Images/blob/main/task15/Admin%20successfully%20managing%20all%20desks%20and%20memberships...jpg?raw=true)
 
 ***
 
