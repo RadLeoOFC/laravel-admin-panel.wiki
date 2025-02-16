@@ -1,5 +1,7 @@
 # User Roles & Access Control Implementation Report
+
 ## Objective
+
 The goal of this task was to differentiate between Admin users, who have full control over desks, memberships, and payments, and Regular users, who can only book desks and manage their own memberships. To achieve this, the following steps were implemented:
 
 1. **Role-based access control (RBAC)** was introduced by adding a role column to the users table.
