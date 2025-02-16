@@ -50,7 +50,7 @@ public function handle(Request $request, Closure $next): Response
 
 _📌 Screenshot 2: `AdminMiddleware.php` with access restriction logic_
 
-(Скриншот 2: Файл AdminMiddleware.php с логикой ограничения доступа)
+![AdminMiddleware.php with access restriction logic](https://github.com/MariaGena/Images/blob/main/task15/AdminMiddleware.php%20with%20access%20restriction%20logic.jpg?raw=true)
 
 
 
@@ -65,7 +65,7 @@ The middleware was registered in `bootstrap/app.php`:
 ```
 _📌 Screenshot 3: bootstrap/app.php with middleware registration_
 
-(Скриншот 3: Файл bootstrap/app.php с регистрацией middleware)
+![bootstrap/app.php with middleware registration](https://github.com/MariaGena/Images/blob/main/task15/Bootstrap%20app.php%20with%20middleware%20registration.jpg?raw=true)
 
 
 ***
@@ -84,7 +84,7 @@ Route::middleware('admin')->group(function () {
 
 _📌 Screenshot 4: routes/web.php with admin-only route restrictions_
 
-(Скриншот 4: Файл routes/web.php с ограниченными маршрутами для админов)
+![Routes with admin-only route restrictions](https://github.com/MariaGena/Images/blob/main/task15/routes%20with%20admin-only%20route%20restrictions.jpg?raw=true)
 
 
 
@@ -104,8 +104,7 @@ public function __construct()
 
 _📌 Screenshot 5: DeskController.php with admin-only restrictions_
 
-(Скриншот 5: Файл DeskController.php с ограничением действий только для администраторов)
-
+![DeskController.php with admin-only restrictions](https://github.com/MariaGena/Images/blob/main/task15/DeskController.php%20with%20admin-only%20restrictions.jpg?raw=true)
 
 
 #### 4.2. MembershipController Protection
@@ -208,5 +207,4 @@ Successfully implemented role-based access control (RBAC) for desks, memberships
 
 _📌 Final Screenshot 12: Push to GitHub with commit message_
 
-(Скриншот 12: Отправка изменений на GitHub с коммитом "Restricted user permissions now only admins can modify data")
-
+![Push to GitHub with commit message](https://github.com/MariaGena/Images/blob/main/task15/Push%20to%20GitHub%20with%20commit%20message.jpg?raw=true)
