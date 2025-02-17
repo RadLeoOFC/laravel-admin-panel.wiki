@@ -25,7 +25,7 @@ Schema::table('users', function (Blueprint $table) {
 });
 ```
 
-_Screenshot 1: Users table in the database with the new role column_
+_Screenshot: Users table in the database with the new role column_
 
 ![Users table in the database with the new role column](https://github.com/MariaGena/Images/blob/main/task15/Users%20table%20in%20the%20database%20with%20the%20new%20role%20column.jpg?raw=true)
 
@@ -48,7 +48,7 @@ public function handle(Request $request, Closure $next): Response
 }
 ```
 
-_Screenshot 2: `AdminMiddleware.php` with access restriction logic_
+_Screenshot: `AdminMiddleware.php` with access restriction logic_
 
 ![AdminMiddleware.php with access restriction logic](https://github.com/MariaGena/Images/blob/main/task15/AdminMiddleware.php%20with%20access%20restriction%20logic.jpg?raw=true)
 
@@ -63,7 +63,7 @@ The middleware was registered in `bootstrap/app.php`:
     ]);
 })
 ```
-_Screenshot 3: bootstrap/app.php with middleware registration_
+_Screenshot: bootstrap/app.php with middleware registration_
 
 ![bootstrap/app.php with middleware registration](https://github.com/MariaGena/Images/blob/main/task15/Bootstrap%20app.php%20with%20middleware%20registration.jpg?raw=true)
 
@@ -84,7 +84,7 @@ Route::middleware('admin')->group(function () {
 });
 ```
 
-_Screenshot 4: routes/web.php with admin-only route restrictions_
+_Screenshot: routes/web.php with admin-only route restrictions_
 
 ![Routes with admin-only route restrictions](https://github.com/MariaGena/Images/blob/main/task15/routes%20with%20admin-only%20route%20restrictions.jpg?raw=true)
 
@@ -104,7 +104,7 @@ public function __construct()
 }
 ```
 
-_Screenshot 5: DeskController.php with admin-only restrictions_
+_Screenshot: DeskController.php with admin-only restrictions_
 
 ![DeskController.php with admin-only restrictions](https://github.com/MariaGena/Images/blob/main/task15/DeskController.php%20with%20admin-only%20restrictions.jpg?raw=true)
 
