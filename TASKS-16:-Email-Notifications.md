@@ -46,7 +46,8 @@ The objective of this task was to implement automated email notifications for us
 
 ### Screenshot:
 - _(Insert Screenshot: MembershipController.php)_  
-  _Скриншот метода store в файле MembershipController.php._  
+
+![Method store in MembershipController](https://github.com/MariaGena/Images/blob/main/task16/Method%20store%20in%20MembershipController.jpg?raw=true)
 
 ***
 
@@ -63,7 +64,8 @@ The objective of this task was to implement automated email notifications for us
 
 ### Screenshot:
 - _(Insert Screenshot: SendMembershipExpirationReminder.php)_  
-  _Скриншот кода Artisan команды SendMembershipExpirationReminder.php._  
+
+![SendMembershipExpirationReminder.php code](https://github.com/MariaGena/Images/blob/main/task16/SendMembershipExpirationReminder.php%20code.jpg?raw=true)
 
 ***
 
@@ -112,7 +114,8 @@ The objective of this task was to implement automated email notifications for us
 
 ### Screenshot:
 - _(Insert Screenshot: Git Push Output)_  
-  _Скриншот вывода команд Git в терминале при пуше в ветку `develop`._  
+
+![Git Push Output](https://github.com/MariaGena/Images/blob/main/task16/Git%20Push%20Output.jpg?raw=true) 
 
 ***
 
