@@ -25,7 +25,7 @@ Schema::table('users', function (Blueprint $table) {
 });
 ```
 
-_📌 Screenshot 1: Users table in the database with the new role column_
+_Screenshot 1: Users table in the database with the new role column_
 
 ![Users table in the database with the new role column](https://github.com/MariaGena/Images/blob/main/task15/Users%20table%20in%20the%20database%20with%20the%20new%20role%20column.jpg?raw=true)
 
@@ -48,7 +48,7 @@ public function handle(Request $request, Closure $next): Response
 }
 ```
 
-_📌 Screenshot 2: `AdminMiddleware.php` with access restriction logic_
+_Screenshot 2: `AdminMiddleware.php` with access restriction logic_
 
 ![AdminMiddleware.php with access restriction logic](https://github.com/MariaGena/Images/blob/main/task15/AdminMiddleware.php%20with%20access%20restriction%20logic.jpg?raw=true)
 
@@ -63,7 +63,7 @@ The middleware was registered in `bootstrap/app.php`:
     ]);
 })
 ```
-_📌 Screenshot 3: bootstrap/app.php with middleware registration_
+_Screenshot 3: bootstrap/app.php with middleware registration_
 
 ![bootstrap/app.php with middleware registration](https://github.com/MariaGena/Images/blob/main/task15/Bootstrap%20app.php%20with%20middleware%20registration.jpg?raw=true)
 
@@ -79,12 +79,12 @@ Route::middleware('admin')->group(function () {
     // Additional membership-related route
     Route::post('/memberships/{id}/update-payment', [MembershipController::class, 'updatePaymentStatus'])->name('memberships.updatePayment');
 
-    // 📌 Added route for reports
+    // Added route for reports
     Route::get('/reports', [ReportController::class, 'index'])->name('reports.index');
 });
 ```
 
-_📌 Screenshot 4: routes/web.php with admin-only route restrictions_
+_Screenshot 4: routes/web.php with admin-only route restrictions_
 
 ![Routes with admin-only route restrictions](https://github.com/MariaGena/Images/blob/main/task15/routes%20with%20admin-only%20route%20restrictions.jpg?raw=true)
 
@@ -104,7 +104,7 @@ public function __construct()
 }
 ```
 
-_📌 Screenshot 5: DeskController.php with admin-only restrictions_
+_Screenshot 5: DeskController.php with admin-only restrictions_
 
 ![DeskController.php with admin-only restrictions](https://github.com/MariaGena/Images/blob/main/task15/DeskController.php%20with%20admin-only%20restrictions.jpg?raw=true)
 
@@ -141,7 +141,7 @@ class MembershipController extends Controller
     }
 ```
 
-_📌 Screenshot 6: MembershipController.php enforcing user restrictions_
+_Screenshot: MembershipController.php enforcing user restrictions_
 
 ![MembershipController.php enforcing user restrictions](https://github.com/MariaGena/Images/blob/main/task15/MembershipController.php%20enforcing%20user%20restrictions.jpg?raw=true)
 
@@ -161,17 +161,17 @@ _📌 Screenshot 6: MembershipController.php enforcing user restrictions_
 * Can extend, modify, or delete any membership.
 
 
-_📌 Screenshot 9: Regular user attempting to access admin features (403 Forbidden)_
+_Screenshot: Regular user attempting to access admin features (403 Forbidden)_
 
 ![Regular user attempting to access admin features (403 ACESS DENIED)](https://github.com/MariaGena/Images/blob/main/task15/Regular%20user%20attempting%20to%20access%20admin%20features%20(403%20ACESS%20DENIED).jpg?raw=true)
 
-_📌 Screenshot 10: Regular user successfully extending their own membership_
+_Screenshot: Regular user successfully extending their own membership_
 
 ![Regular user successfully extending their own membership](https://github.com/MariaGena/Images/blob/main/task15/Regular%20user%20successfully%20extending%20their%20own%20membership.jpg?raw=true)
 
 
 
-_📌 Screenshot 11: Admin successfully managing all desks and memberships_
+_Screenshot: Admin successfully managing all desks and memberships_
 
 ![Admin successfully managing all desks and memberships](https://github.com/MariaGena/Images/blob/main/task15/Admin%20successfully%20managing%20all%20desks%20and%20memberships.jpg?raw=true)
 
@@ -187,6 +187,6 @@ Successfully implemented role-based access control (RBAC) for desks, memberships
 * The reports page is now restricted to admins.
 * All security measures were tested and confirmed to work as expected.
 
-_📌 Final Screenshot 12: Push to GitHub with commit message_
+_Final Screenshot: Push to GitHub with commit message_
 
 ![Push to GitHub with commit message](https://github.com/MariaGena/Images/blob/main/task15/Push%20to%20GitHub%20with%20commit%20message.jpg?raw=true)
