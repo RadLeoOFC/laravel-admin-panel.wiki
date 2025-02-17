@@ -13,7 +13,8 @@ The objective of this task was to implement automated email notifications for us
 
 ### Screenshot:
 - _(Insert Screenshot: Mailtrap SMTP Configuration)_  
-  _Скриншот настроек Mailtrap, включая хост, порт, имя пользователя и пароль._  
+
+![Mailtrap SMTP Configuration](https://github.com/MariaGena/Images/blob/main/task16/Mailtrap%20SMTP%20Configuration.jpg?raw=true)
 
 ***
 
@@ -28,7 +29,8 @@ The objective of this task was to implement automated email notifications for us
 
 ### Screenshot:
 - _(Insert Screenshot: MembershipCreated.php Class)_  
-  _Скриншот кода класса MembershipCreated.php._  
+
+![MembershipCreated.php Class](https://github.com/MariaGena/Images/blob/main/task16/MembershipCreated.php%20Class.jpg?raw=true)
 
 ***
 
