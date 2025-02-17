@@ -84,7 +84,7 @@ Route::middleware('admin')->group(function () {
 });
 ```
 
-_Screenshot: routes/web.php with admin-only route restrictions_
+_Screenshot: `routes/web.php` with admin-only route restrictions_
 
 ![Routes with admin-only route restrictions](https://github.com/MariaGena/Images/blob/main/task15/routes%20with%20admin-only%20route%20restrictions.jpg?raw=true)
 
@@ -104,7 +104,7 @@ public function __construct()
 }
 ```
 
-_Screenshot: DeskController.php with admin-only restrictions_
+_Screenshot: `DeskController.php` with admin-only restrictions_
 
 ![DeskController.php with admin-only restrictions](https://github.com/MariaGena/Images/blob/main/task15/DeskController.php%20with%20admin-only%20restrictions.jpg?raw=true)
 
@@ -141,7 +141,7 @@ class MembershipController extends Controller
     }
 ```
 
-_Screenshot: MembershipController.php enforcing user restrictions_
+_Screenshot: `MembershipController.php` enforcing user restrictions_
 
 ![MembershipController.php enforcing user restrictions](https://github.com/MariaGena/Images/blob/main/task15/MembershipController.php%20enforcing%20user%20restrictions.jpg?raw=true)
 
