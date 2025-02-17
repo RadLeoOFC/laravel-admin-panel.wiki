@@ -21,9 +21,9 @@ The objective of this task was to implement automated email notifications for us
 
 ### Steps Taken:
 - Created the `MembershipCreated` Mailable class using:
-  ```bash
-  php artisan make:mail MembershipCreated
-  ```
+` `
+`php artisan make:mail MembershipCreated`
+
 - Defined the email subject and template.
 
 ### Screenshot:
@@ -37,6 +37,7 @@ The objective of this task was to implement automated email notifications for us
 ### Steps Taken:
 - Updated the `MembershipController@store` method to send an email after successfully saving a membership.
 - Used:
+
   ```php
   Mail::to($membership->user->email)->send(new MembershipCreated($membership));
   ```
@@ -51,9 +52,10 @@ The objective of this task was to implement automated email notifications for us
 
 ### Steps Taken:
 - Created a new Artisan command:
-  ```bash
-  php artisan make:command SendMembershipExpirationReminder
-  ```
+
+`php artisan make:command SendMembershipExpirationReminder`
+
+
 - Implemented logic to fetch memberships expiring in 3 days and send emails.
 - Registered the command in the scheduler.
 
@@ -68,11 +70,13 @@ The objective of this task was to implement automated email notifications for us
 ### Steps Taken:
 - Changed the application timezone to `Europe/Kyiv` in `config/app.php`.
 - Cleared and cached the configuration:
-  ```bash
-  php artisan config:clear
-  php artisan cache:clear
-  php artisan config:cache
-  ```
+
+`php artisan config:clear`
+
+`php artisan cache:clear`
+
+`php artisan config:cache`
+
 - Verified timezone alignment between Laravel and MySQL.
 
 ### Screenshots:
@@ -86,22 +90,23 @@ The objective of this task was to implement automated email notifications for us
 
 ### Steps Taken:
 - Checked the repository status:
-  ```bash
-  git status
-  ```
+
+`git status`
+
 - Committed changes:
-  ```bash
-  git add .
-  git commit -m "Implemented email notifications and membership expiration reminders"
-  ```
+
+`git add .`
+
+`git commit -m "Implemented email notifications and membership expiration reminders"`
+
 - Switched to the `develop` branch:
-  ```bash
-  git checkout develop
-  ```
+
+`git checkout develop`
+
 - Pushed changes to GitHub:
-  ```bash
-  git push origin develop
-  ```
+
+`git push origin develop`
+
 
 ### Screenshot:
 - _(Insert Screenshot: Git Push Output)_  
