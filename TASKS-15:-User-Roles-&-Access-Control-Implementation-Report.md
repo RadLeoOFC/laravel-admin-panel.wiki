@@ -63,7 +63,7 @@ The middleware was registered in `bootstrap/app.php`:
     ]);
 })
 ```
-_Screenshot: bootstrap/app.php with middleware registration_
+_Screenshot: `bootstrap/app.php` with middleware registration_
 
 ![bootstrap/app.php with middleware registration](https://github.com/MariaGena/Images/blob/main/task15/Bootstrap%20app.php%20with%20middleware%20registration.jpg?raw=true)
 
