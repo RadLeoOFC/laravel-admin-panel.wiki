@@ -49,6 +49,10 @@ The objective of this task was to implement automated email notifications for us
 
 ![Method store in MembershipController](https://github.com/MariaGena/Images/blob/main/task16/Method%20store%20in%20MembershipController.jpg?raw=true)
 
+- _(Insert Screenshot: Membership creation message)_
+
+![Membership Creation Message](https://github.com/MariaGena/Images/blob/main/task16/The%20creation%20membership%20letter%20was%20sent.jpg?raw=true)
+
 ***
 
 ## 4. Implementing Membership Expiration Reminders
