@@ -67,6 +67,10 @@ The objective of this task was to implement automated email notifications for us
 
 ![SendMembershipExpirationReminder.php code](https://github.com/MariaGena/Images/blob/main/task16/SendMembershipExpirationReminder.php%20code.jpg?raw=true)
 
+- _(Insert Screenshot: Membership expiration reminder was sent)_
+
+![Membership expiration reminder ](https://github.com/MariaGena/Images/blob/main/task16/Warning%20that%20the%20membership%20will%20past%20soon.jpg?raw=true)
+
 ***
 
 ## 5. Resolving Timezone Issues
