@@ -85,7 +85,13 @@ The objective of this task was to implement automated email notifications for us
 
 ### Screenshots:
 - _(Insert Screenshot: Laravel Timezone in Tinker)_  
+
+![Laravel Timezone in Tinker](https://github.com/MariaGena/Images/blob/main/task16/Laravel%20Timezone%20in%20Tinker.jpg?raw=true)
+
 - _(Insert Screenshot: MySQL Timezone Check)_  
+
+![MySQL Timezone Check](https://github.com/MariaGena/Images/blob/main/task16/MySQL%20Timezone%20Check.jpg?raw=true)
+
   _Скриншоты вывода команды `now()` в Laravel Tinker и SQL-запроса `SELECT NOW();` в MySQL._  
 
 ***
