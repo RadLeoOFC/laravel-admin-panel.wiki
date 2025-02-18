@@ -21,8 +21,9 @@ _Screenshot: Mailtrap SMTP Configuration_
 ## 2. Creating the Mailable Class
 
 ### Steps Taken:
+
 - Created the `MembershipCreated` Mailable class using:
-` `
+
 `php artisan make:mail MembershipCreated`
 
 - Defined the email subject and template.
@@ -49,7 +50,7 @@ _Screenshot: MembershipController.php_
 
 ![Method store in MembershipController](https://github.com/MariaGena/Images/blob/main/task16/Method%20store%20in%20MembershipController.jpg?raw=true)
 
-- Insert Screenshot: Membership creation message_
+-Screenshot: Membership creation message_
 
 ![Membership Creation Message](https://github.com/MariaGena/Images/blob/main/task16/The%20creation%20membership%20letter%20was%20sent.jpg?raw=true)
 
@@ -71,7 +72,7 @@ _Screenshot: SendMembershipExpirationReminder.php_
 
 ![SendMembershipExpirationReminder.php code](https://github.com/MariaGena/Images/blob/main/task16/SendMembershipExpirationReminder.php%20code.jpg?raw=true)
 
-_Screenshot: Membership expiration reminder was sent)_
+_Screenshot: Membership expiration reminder was sent_
 
 ![Membership expiration reminder ](https://github.com/MariaGena/Images/blob/main/task16/Warning%20that%20the%20membership%20will%20past%20soon.jpg?raw=true)
 
@@ -101,13 +102,14 @@ _Screenshot: MySQL Timezone Check_
 
 ![MySQL Timezone Check](https://github.com/MariaGena/Images/blob/main/task16/MySQL%20Timezone%20Check.jpg?raw=true)
 
-  _Скриншоты вывода команды `now()` в Laravel Tinker и SQL-запроса `SELECT NOW();` в MySQL._  
+
 
 ***
 
 ## 6. Pushing the Project to GitHub
 
 ### Steps Taken:
+
 - Checked the repository status:
 
 `git status`
