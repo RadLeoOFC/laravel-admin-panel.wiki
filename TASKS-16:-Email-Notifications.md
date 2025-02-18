@@ -11,8 +11,8 @@ The objective of this task was to implement automated email notifications for us
 - Updated the `.env` file with Mailtrap SMTP credentials.
 - Ensured that the `MAIL_FROM_ADDRESS` was set correctly.
 
-### Screenshot:
-- _(Insert Screenshot: Mailtrap SMTP Configuration)_  
+
+_Screenshot: Mailtrap SMTP Configuration_  
 
 ![Mailtrap SMTP Configuration](https://github.com/MariaGena/Images/blob/main/task16/Mailtrap%20SMTP%20Configuration.jpg?raw=true)
 
@@ -27,8 +27,8 @@ The objective of this task was to implement automated email notifications for us
 
 - Defined the email subject and template.
 
-### Screenshot:
-- _(Insert Screenshot: MembershipCreated.php Class)_  
+
+_Screenshot: MembershipCreated.php Class_  
 
 ![MembershipCreated.php Class](https://github.com/MariaGena/Images/blob/main/task16/MembershipCreated.php%20Class.jpg?raw=true)
 
@@ -44,12 +44,12 @@ The objective of this task was to implement automated email notifications for us
   Mail::to($membership->user->email)->send(new MembershipCreated($membership));
   ```
 
-### Screenshot:
-- _(Insert Screenshot: MembershipController.php)_  
+
+_Screenshot: MembershipController.php_  
 
 ![Method store in MembershipController](https://github.com/MariaGena/Images/blob/main/task16/Method%20store%20in%20MembershipController.jpg?raw=true)
 
-- _(Insert Screenshot: Membership creation message)_
+- Insert Screenshot: Membership creation message_
 
 ![Membership Creation Message](https://github.com/MariaGena/Images/blob/main/task16/The%20creation%20membership%20letter%20was%20sent.jpg?raw=true)
 
@@ -66,12 +66,12 @@ The objective of this task was to implement automated email notifications for us
 - Implemented logic to fetch memberships expiring in 3 days and send emails.
 - Registered the command in the scheduler.
 
-### Screenshot:
-- _(Insert Screenshot: SendMembershipExpirationReminder.php)_  
+
+_Screenshot: SendMembershipExpirationReminder.php_  
 
 ![SendMembershipExpirationReminder.php code](https://github.com/MariaGena/Images/blob/main/task16/SendMembershipExpirationReminder.php%20code.jpg?raw=true)
 
-- _(Insert Screenshot: Membership expiration reminder was sent)_
+_Screenshot: Membership expiration reminder was sent)_
 
 ![Membership expiration reminder ](https://github.com/MariaGena/Images/blob/main/task16/Warning%20that%20the%20membership%20will%20past%20soon.jpg?raw=true)
 
@@ -91,12 +91,13 @@ The objective of this task was to implement automated email notifications for us
 
 - Verified timezone alignment between Laravel and MySQL.
 
-### Screenshots:
-- _(Insert Screenshot: Laravel Timezone in Tinker)_  
+_Screenshot: Laravel Timezone in Tinker_  
 
 ![Laravel Timezone in Tinker](https://github.com/MariaGena/Images/blob/main/task16/Laravel%20Timezone%20in%20Tinker.jpg?raw=true)
 
-- _(Insert Screenshot: MySQL Timezone Check)_  
+
+
+_Screenshot: MySQL Timezone Check_  
 
 ![MySQL Timezone Check](https://github.com/MariaGena/Images/blob/main/task16/MySQL%20Timezone%20Check.jpg?raw=true)
 
@@ -126,8 +127,7 @@ The objective of this task was to implement automated email notifications for us
 `git push origin develop`
 
 
-### Screenshot:
-- _(Insert Screenshot: Git Push Output)_  
+_Screenshot: Git Push Output_  
 
 ![Git Push Output](https://github.com/MariaGena/Images/blob/main/task16/Git%20Push%20Output.jpg?raw=true) 
 
