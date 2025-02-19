@@ -1,0 +1,179 @@
+
+# Payment Gateway Integration Report
+
+## Introduction
+
+This report documents the integration of the Stripe payment gateway into the Laravel project located at `C:\xampp\htdocs\internship-project`. The implementation was carried out in a local development environment without using real accounts or credit cards.
+
+The goal of this task was to allow users to pay for their memberships or desk bookings via Stripe. The following steps were taken:
+
+***
+
+## 1. Installation of Stripe SDK
+
+The Stripe PHP SDK was installed using Composer. The following command was executed:
+
+```sh
+composer require stripe/stripe-php
+```
+
+*Screenshot 1: Successful installation of Stripe SDK.*  
+_Скриншот 1: Успешная установка Stripe SDK._
+
+***
+
+## 2. Database Setup
+
+### Creating the `payments` Table
+
+A new migration was created and the following schema was defined:
+
+```php
+Schema::create('payments', function (Blueprint $table) {
+    $table->id();
+    $table->foreignId('user_id')->constrained()->onDelete('cascade');
+    $table->foreignId('membership_id')->constrained()->onDelete('cascade');
+    $table->decimal('amount', 10, 2);
+    $table->enum('status', ['pending', 'paid', 'failed'])->default('pending');
+    $table->string('payment_method')->nullable();
+    $table->string('transaction_reference')->nullable();
+    $table->json('gateway_response')->nullable();
+    $table->timestamps();
+});
+```
+
+*Screenshot 2: Migration file for the `payments` table.*  
+_Скриншот 2: Файл миграции для таблицы `payments`._
+
+The migration was executed using:
+
+```sh
+php artisan migrate
+```
+
+*Screenshot 3: Successful execution of the migration.*  
+_Скриншот 3: Успешное выполнение миграции._
+
+***
+
+## 3. Model Creation
+
+A model `Payment` was created to interact with the `payments` table. The model defines relationships with the `User` and `Membership` models.
+
+```php
+class Payment extends Model {
+    use HasFactory;
+
+    protected $fillable = ['user_id', 'membership_id', 'amount', 'status', 'payment_method', 'transaction_reference', 'gateway_response'];
+
+    public function user() {
+        return $this->belongsTo(User::class);
+    }
+
+    public function membership() {
+        return $this->belongsTo(Membership::class);
+    }
+}
+```
+
+*Screenshot 4: Payment model file (`Payment.php`).*  
+_Скриншот 4: Файл модели `Payment.php`._
+
+***
+
+## 4. Payment Controller
+
+A controller `PaymentController` was created to handle payment processing. It includes methods for displaying the checkout form, processing payments via Stripe, and handling payment success.
+
+```php
+public function processPayment(Request $request) {
+    $request->validate([
+        'membership_id' => 'required|exists:memberships,id',
+        'stripeToken' => 'required'
+    ]);
+
+    try {
+        Stripe::setApiKey(env('STRIPE_SECRET'));
+
+        $charge = Charge::create([
+            'amount' => $membership->amount_paid * 100,
+            'currency' => 'usd',
+            'source' => $request->stripeToken,
+            'description' => "Payment for Membership ID: {$membership->id}",
+        ]);
+
+        Payment::create([...]); // Payment record creation
+
+        $membership->update(['payment_status' => 'paid']);
+
+        return redirect()->route('payment.success');
+
+    } catch (\Exception $e) {
+        return back()->withErrors(['message' => 'Payment failed: ' . $e->getMessage()]);
+    }
+}
+```
+
+*Screenshot 5: PaymentController file (`PaymentController.php`).*  
+_Скриншот 5: Файл `PaymentController.php`._
+
+***
+
+## 5. Routing
+
+Routes were added in `routes/web.php`:
+
+```php
+Route::get('/checkout/{membership_id}', [PaymentController::class, 'showCheckoutForm'])->name('checkout');
+Route::post('/process-payment', [PaymentController::class, 'processPayment'])->name('process.payment');
+Route::get('/payment-success', [PaymentController::class, 'paymentSuccess'])->name('payment.success');
+```
+
+*Screenshot 6: Routes file (`web.php`).*  
+_Скриншот 6: Файл маршрутов `web.php`._
+
+***
+
+## 6. Checkout Page
+
+A checkout page (`checkout.blade.php`) was created for users to enter payment details.
+
+```blade
+<form action="{{ route('process.payment') }}" method="POST">
+    @csrf
+    <input type="hidden" name="membership_id" value="{{ $membership->id }}">
+    <input type="text" id="card-element" name="stripeToken">
+    <button type="submit">Pay ${{ $membership->amount_paid }}</button>
+</form>
+```
+
+*Screenshot 7: Checkout page (`checkout.blade.php`).*  
+_Скриншот 7: Файл `checkout.blade.php`._
+
+***
+
+## 7. Testing the Integration
+
+### Steps Performed:
+1. The Laravel server was started using `php artisan serve`.
+2. The checkout page was accessed via `http://127.0.0.1:8000/checkout/{membership_id}`.
+3. A test payment was submitted using a Stripe test token.
+
+*Screenshot 8: Checkout form before payment submission.*  
+_Скриншот 8: Форма оплаты перед отправкой._
+
+4. After successful payment, the user was redirected to the success page.
+
+*Screenshot 9: Payment success page.*  
+_Скриншот 9: Страница успешного платежа._
+
+5. The database was checked to confirm that the transaction was recorded in the `payments` table.
+
+*Screenshot 10: Database entry for the payment transaction.*  
+_Скриншот 10: Запись о платеже в базе данных._
+
+***
+
+## Conclusion
+
+The Stripe payment gateway was successfully integrated into the Laravel project. Users can now pay for their memberships, and payment transactions are securely recorded in the database. The implementation ensures a structured approach by separating payment records into a dedicated `payments` table, making the system scalable and maintainable.
