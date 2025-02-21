@@ -18,7 +18,8 @@ composer require stripe/stripe-php
 ```
 
 *Screenshot 1: Successful installation of Stripe SDK.*  
-_Скриншот 1: Успешная установка Stripe SDK._
+
+![Successful installation of Stripe SDK](https://github.com/MariaGena/Images/blob/main/task17/Successful%20installation%20of%20Stripe%20SDK.jpg?raw=true)
 
 ***
 
@@ -43,7 +44,8 @@ Schema::create('payments', function (Blueprint $table) {
 ```
 
 *Screenshot 2: Migration file for the `payments` table.*  
-_Скриншот 2: Файл миграции для таблицы `payments`._
+
+![Migration file for the 'payments' table](https://github.com/MariaGena/Images/blob/main/task17/Migration%20file%20for%20the%20payments%20table..jpg?raw=true)
 
 The migration was executed using:
 
@@ -52,7 +54,8 @@ php artisan migrate
 ```
 
 *Screenshot 3: Successful execution of the migration.*  
-_Скриншот 3: Успешное выполнение миграции._
+
+![Successful execution of the migration](https://github.com/MariaGena/Images/blob/main/task17/Successful%20execution%20of%20the%20migration.jpg?raw=true)
 
 ***
 
@@ -77,7 +80,8 @@ class Payment extends Model {
 ```
 
 *Screenshot 4: Payment model file (`Payment.php`).*  
-_Скриншот 4: Файл модели `Payment.php`._
+
+![Payment model file (Payment.php)](https://github.com/MariaGena/Images/blob/main/task17/Payment%20model%20file%20(Payment.php).jpg?raw=true)
 
 ***
 
@@ -115,7 +119,10 @@ public function processPayment(Request $request) {
 ```
 
 *Screenshot 5: PaymentController file (`PaymentController.php`).*  
-_Скриншот 5: Файл `PaymentController.php`._
+
+![PaymentController file (PaymentController.php)](https://github.com/MariaGena/Images/blob/main/task17/PaymentController%20file%20(PaymentController.php).jpg?raw=true)
+
+![PaymentController file](https://github.com/MariaGena/Images/blob/main/task17/PaymentController%20file.jpg?raw=true)
 
 ***
 
