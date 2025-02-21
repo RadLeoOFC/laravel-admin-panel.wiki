@@ -147,12 +147,43 @@ Route::get('/payment-success', [PaymentController::class, 'paymentSuccess'])->na
 A checkout page (`checkout.blade.php`) was created for users to enter payment details.
 
 ```blade
-<form action="{{ route('process.payment') }}" method="POST">
-    @csrf
-    <input type="hidden" name="membership_id" value="{{ $membership->id }}">
-    <input type="text" id="card-element" name="stripeToken">
-    <button type="submit">Pay ${{ $membership->amount_paid }}</button>
-</form>
+<div class="container mt-4">
+    <div class="col-md-6">
+
+        <!-- Page title with increased size and bold font -->
+        <h2 class="fw-bold mb-3" style="font-size: 28px;">Membership Payment</h2>
+
+        <!-- Display membership pricing details -->
+        <p><strong>Total Price:</strong> ${{ number_format($membership->price, 2) }}</p>
+        <p><strong>Amount Paid:</strong> ${{ number_format($membership->amount_paid, 2) }}</p>
+
+        @php
+            // Calculate the remaining amount to be paid
+            $amount_due = max($membership->price - $membership->amount_paid, 0);
+        @endphp
+
+        <p><strong>Amount Due:</strong> ${{ number_format($amount_due, 2) }}</p>
+
+        <!-- Show payment form only if there is an outstanding amount -->
+        @if($amount_due > 0)
+            <form id="payment-form">
+                <!-- Stripe Card Element -->
+                <div id="card-element" class="form-control mb-3"></div>
+                
+                <!-- Payment button -->
+                <button id="submit-button" class="btn btn-primary">
+                    Pay ${{ number_format($amount_due, 2) }}
+                </button>
+            </form>
+        @else
+            <!-- Display a message when membership is fully paid -->
+            <p class="text-success">Membership is fully paid!</p>
+        @endif
+
+        <!-- Display payment messages -->
+        <p id="payment-message" class="text-danger mt-3 hidden"></p>
+    </div>
+</div>
 ```
 
 *Screenshot 7: Checkout page (`checkout.blade.php`).*  
