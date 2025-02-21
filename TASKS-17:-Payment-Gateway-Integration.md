@@ -188,7 +188,15 @@ _Error when pressing the pay button with an invalid card number entered
 
 ![Payment success page](https://github.com/MariaGena/Images/blob/main/task17/Payment%20success%20page..jpg?raw=true)
 
+_Payment success page with a pop-up window from the browser
+
+![Payment success page with a pop-up window from the browser](https://github.com/MariaGena/Images/blob/main/task17/Payment%20success%20page....jpg?raw=true)
+
 5. The database was checked to confirm that the transaction was recorded in the `payments` table.
+
+_'Payments' table before first payment
+
+![Empty payments table in database before payment](https://github.com/MariaGena/Images/blob/main/task17/empty%20payments%20table%20in%20database%20before%20payment.jpg?raw=true)
 
 *Screenshot 10: Database entry for the payment transaction.*  
 
