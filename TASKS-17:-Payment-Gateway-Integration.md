@@ -17,7 +17,7 @@ The Stripe PHP SDK was installed using Composer. The following command was execu
 composer require stripe/stripe-php
 ```
 
-*Screenshot: Successful installation of Stripe SDK.*  
+_Screenshot: Successful installation of Stripe SDK._
 
 ![Successful installation of Stripe SDK](https://github.com/MariaGena/Images/blob/main/task17/Successful%20installation%20of%20Stripe%20SDK.jpg?raw=true)
 
@@ -43,7 +43,7 @@ Schema::create('payments', function (Blueprint $table) {
 });
 ```
 
-*Screenshot: Migration file for the `payments` table.*  
+_Screenshot: Migration file for the `payments` table._  
 
 ![Migration file for the 'payments' table](https://github.com/MariaGena/Images/blob/main/task17/Migration%20file%20for%20the%20payments%20table..jpg?raw=true)
 
@@ -53,7 +53,7 @@ The migration was executed using:
 php artisan migrate
 ```
 
-*Screenshot: Successful execution of the migration.*  
+_Screenshot: Successful execution of the migration._
 
 ![Successful execution of the migration](https://github.com/MariaGena/Images/blob/main/task17/Successful%20execution%20of%20the%20migration.jpg?raw=true)
 
@@ -79,7 +79,7 @@ class Payment extends Model {
 }
 ```
 
-*Screenshot: Payment model file (`Payment.php`).*  
+_Screenshot: Payment model file (`Payment.php`)._ 
 
 ![Payment model file (Payment.php)](https://github.com/MariaGena/Images/blob/main/task17/Payment%20model%20file%20(Payment.php).jpg?raw=true)
 
@@ -144,7 +144,7 @@ A controller `PaymentController` was created to handle payment processing. It in
     }    
 ```
 
-*Screenshot: PaymentController file (`PaymentController.php`).*  
+_Screenshot: PaymentController file (`PaymentController.php`)._ 
 
 ![PaymentController file (PaymentController.php)](https://github.com/MariaGena/Images/blob/main/task17/PaymentController%20file%20(PaymentController.php).jpg?raw=true)
 
@@ -161,7 +161,7 @@ Route::get('/payment/{membership_id}', [PaymentController::class, 'showPaymentFo
 Route::post('/payment/process', [PaymentController::class, 'processPayment'])->name('payment.process');
 ```
 
-*Screenshot: Routes file (`web.php`).*  
+_Screenshot: Routes file (`web.php`)._ 
 
 ![Routes file (web.php)](https://github.com/MariaGena/Images/blob/main/task17/Routes%20file%20(web.php)..jpg?raw=true)
 
@@ -211,7 +211,7 @@ A checkout page (`checkout.blade.php`) was created for users to enter payment de
 </div>
 ```
 
-*Screenshot: Checkout page (`checkout.blade.php`).*  
+_Screenshot: Checkout page (`checkout.blade.php`)._  
 
 ![Checkout page (checkout.blade.php)](https://github.com/MariaGena/Images/blob/main/task17/Checkout%20page%20(checkout.blade.php).jpg?raw=true)
 
@@ -226,7 +226,7 @@ A checkout page (`checkout.blade.php`) was created for users to enter payment de
 2. The checkout page was accessed via `http://127.0.0.1:8000/checkout/{membership_id}`.
 3. A test payment was submitted using a Stripe test token.
 
-_Memeberships table before payment in interface of regular user
+_Screenshot: Memeberships table before payment in interface of regular user_
 
 ![Memeberships table before payment (regular user interface)](https://github.com/MariaGena/Images/blob/main/task17/Memeberships%20table%20before%20payment%20(this%20is%20no%20admin%20interfeice).jpg?raw=true)
 
@@ -244,17 +244,17 @@ _Screenshot: Error when pressing the pay button with an invalid card number ente
 
 4. After successful payment, the user was redirected to the success page.
 
-_Screenshot: Payment success page. _
+_Screenshot: Payment success page._
 
 ![Payment success page](https://github.com/MariaGena/Images/blob/main/task17/Payment%20success%20page..jpg?raw=true)
 
-_Screenshot: Payment success page with a pop-up window from the browser_
+_Screenshot: Payment success page with a pop-up window from the browser._
 
 ![Payment success page with a pop-up window from the browser](https://github.com/MariaGena/Images/blob/main/task17/Payment%20success%20page....jpg?raw=true)
 
 5. The database was checked to confirm that the transaction was recorded in the `payments` table.
 
-_Screenshot: 'Payments' table before first payment_
+_Screenshot: 'Payments' table before first payment._
 
 ![Empty payments table in database before payment](https://github.com/MariaGena/Images/blob/main/task17/empty%20payments%20table%20in%20database%20before%20payment.jpg?raw=true)
 
