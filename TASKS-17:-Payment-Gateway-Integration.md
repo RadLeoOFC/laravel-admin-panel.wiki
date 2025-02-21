@@ -155,7 +155,10 @@ A checkout page (`checkout.blade.php`) was created for users to enter payment de
 ```
 
 *Screenshot 7: Checkout page (`checkout.blade.php`).*  
-_Скриншот 7: Файл `checkout.blade.php`._
+
+![Checkout page (checkout.blade.php)](https://github.com/MariaGena/Images/blob/main/task17/Checkout%20page%20(checkout.blade.php).jpg?raw=true)
+
+![Checkout page (checkout.blade.php)](https://github.com/MariaGena/Images/blob/main/task17/Checkout%20page%20(checkout.blade.php)..jpg?raw=true)
 
 ***
 
