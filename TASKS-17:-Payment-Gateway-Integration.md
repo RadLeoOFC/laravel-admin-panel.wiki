@@ -137,7 +137,8 @@ Route::get('/payment-success', [PaymentController::class, 'paymentSuccess'])->na
 ```
 
 *Screenshot 6: Routes file (`web.php`).*  
-_Скриншот 6: Файл маршрутов `web.php`._
+
+![Routes file (web.php)](https://github.com/MariaGena/Images/blob/main/task17/Routes%20file%20(web.php)..jpg?raw=true)
 
 ***
 
@@ -170,17 +171,20 @@ A checkout page (`checkout.blade.php`) was created for users to enter payment de
 3. A test payment was submitted using a Stripe test token.
 
 *Screenshot 8: Checkout form before payment submission.*  
-_Скриншот 8: Форма оплаты перед отправкой._
+
+![Checkout form before payment submission](https://github.com/MariaGena/Images/blob/main/task17/Checkout%20form%20before%20payment%20submission..jpg?raw=true)
 
 4. After successful payment, the user was redirected to the success page.
 
 *Screenshot 9: Payment success page.*  
-_Скриншот 9: Страница успешного платежа._
+
+![Payment success page](https://github.com/MariaGena/Images/blob/main/task17/Payment%20success%20page..jpg?raw=true)
 
 5. The database was checked to confirm that the transaction was recorded in the `payments` table.
 
 *Screenshot 10: Database entry for the payment transaction.*  
-_Скриншот 10: Запись о платеже в базе данных._
+
+![Database entry for the payment transaction](https://github.com/MariaGena/Images/blob/main/task17/Database%20entry%20for%20the%20payment%20transaction..jpg?raw=true)
 
 ***
 
