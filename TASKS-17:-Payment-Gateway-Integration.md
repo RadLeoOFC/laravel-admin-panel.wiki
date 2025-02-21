@@ -17,7 +17,7 @@ The Stripe PHP SDK was installed using Composer. The following command was execu
 composer require stripe/stripe-php
 ```
 
-*Screenshot 1: Successful installation of Stripe SDK.*  
+*Screenshot: Successful installation of Stripe SDK.*  
 
 ![Successful installation of Stripe SDK](https://github.com/MariaGena/Images/blob/main/task17/Successful%20installation%20of%20Stripe%20SDK.jpg?raw=true)
 
@@ -43,7 +43,7 @@ Schema::create('payments', function (Blueprint $table) {
 });
 ```
 
-*Screenshot 2: Migration file for the `payments` table.*  
+*Screenshot: Migration file for the `payments` table.*  
 
 ![Migration file for the 'payments' table](https://github.com/MariaGena/Images/blob/main/task17/Migration%20file%20for%20the%20payments%20table..jpg?raw=true)
 
@@ -53,7 +53,7 @@ The migration was executed using:
 php artisan migrate
 ```
 
-*Screenshot 3: Successful execution of the migration.*  
+*Screenshot: Successful execution of the migration.*  
 
 ![Successful execution of the migration](https://github.com/MariaGena/Images/blob/main/task17/Successful%20execution%20of%20the%20migration.jpg?raw=true)
 
@@ -79,7 +79,7 @@ class Payment extends Model {
 }
 ```
 
-*Screenshot 4: Payment model file (`Payment.php`).*  
+*Screenshot: Payment model file (`Payment.php`).*  
 
 ![Payment model file (Payment.php)](https://github.com/MariaGena/Images/blob/main/task17/Payment%20model%20file%20(Payment.php).jpg?raw=true)
 
@@ -144,7 +144,7 @@ A controller `PaymentController` was created to handle payment processing. It in
     }    
 ```
 
-*Screenshot 5: PaymentController file (`PaymentController.php`).*  
+*Screenshot: PaymentController file (`PaymentController.php`).*  
 
 ![PaymentController file (PaymentController.php)](https://github.com/MariaGena/Images/blob/main/task17/PaymentController%20file%20(PaymentController.php).jpg?raw=true)
 
@@ -161,7 +161,7 @@ Route::get('/payment/{membership_id}', [PaymentController::class, 'showPaymentFo
 Route::post('/payment/process', [PaymentController::class, 'processPayment'])->name('payment.process');
 ```
 
-*Screenshot 6: Routes file (`web.php`).*  
+*Screenshot: Routes file (`web.php`).*  
 
 ![Routes file (web.php)](https://github.com/MariaGena/Images/blob/main/task17/Routes%20file%20(web.php)..jpg?raw=true)
 
@@ -211,7 +211,7 @@ A checkout page (`checkout.blade.php`) was created for users to enter payment de
 </div>
 ```
 
-*Screenshot 7: Checkout page (`checkout.blade.php`).*  
+*Screenshot: Checkout page (`checkout.blade.php`).*  
 
 ![Checkout page (checkout.blade.php)](https://github.com/MariaGena/Images/blob/main/task17/Checkout%20page%20(checkout.blade.php).jpg?raw=true)
 
@@ -230,39 +230,39 @@ _Memeberships table before payment in interface of regular user
 
 ![Memeberships table before payment (regular user interface)](https://github.com/MariaGena/Images/blob/main/task17/Memeberships%20table%20before%20payment%20(this%20is%20no%20admin%20interfeice).jpg?raw=true)
 
-*Screenshot 8: Checkout form before payment submission.*  
+_Screenshot: Checkout form before payment submission._
 
 ![Checkout form before payment submission](https://github.com/MariaGena/Images/blob/main/task17/Checkout%20form%20before%20payment%20submission..jpg?raw=true)
 
-_Error when pressing the pay button without entering the card number
+_Screenshot: Error when pressing the pay button without entering the card number_
 
 ![User can not pay without entering a card number](https://github.com/MariaGena/Images/blob/main/task17/User%20can%20not%20pay%20without%20entering%20a%20card%20number.jpg?raw=true)
 
-_Error when pressing the pay button with an invalid card number entered
+_Screenshot: Error when pressing the pay button with an invalid card number entered_
 
 ![User can not pay with invalid card number](https://github.com/MariaGena/Images/blob/main/task17/User%20can%20not%20pay%20with%20invalid%20card%20number.jpg?raw=true)
 
 4. After successful payment, the user was redirected to the success page.
 
-*Screenshot 9: Payment success page.*  
+_Screenshot: Payment success page. _
 
 ![Payment success page](https://github.com/MariaGena/Images/blob/main/task17/Payment%20success%20page..jpg?raw=true)
 
-_Payment success page with a pop-up window from the browser
+_Screenshot: Payment success page with a pop-up window from the browser_
 
 ![Payment success page with a pop-up window from the browser](https://github.com/MariaGena/Images/blob/main/task17/Payment%20success%20page....jpg?raw=true)
 
 5. The database was checked to confirm that the transaction was recorded in the `payments` table.
 
-_'Payments' table before first payment
+_Screenshot: 'Payments' table before first payment_
 
 ![Empty payments table in database before payment](https://github.com/MariaGena/Images/blob/main/task17/empty%20payments%20table%20in%20database%20before%20payment.jpg?raw=true)
 
-*Screenshot 10: Database entry for the payment transaction.*  
+_Screenshot: Database entry for the payment transaction._
 
 ![Database entry for the payment transaction](https://github.com/MariaGena/Images/blob/main/task17/Database%20entry%20for%20the%20payment%20transaction..jpg?raw=true)
 
-_Memeberships table after successfull payment in interface of regular user
+_Screenshot: Memeberships table after successfull payment in interface of regular user_
 
 ![Memeberships table after success payment in interface of regular user](https://github.com/MariaGena/Images/blob/main/task17/Memeberships%20table%20after%20success%20payment.jpg?raw=true)
 
