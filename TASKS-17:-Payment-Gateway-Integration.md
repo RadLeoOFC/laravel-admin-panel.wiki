@@ -268,7 +268,27 @@ _Screenshot: Memeberships table after successfull payment in interface of regula
 
 ***
 
-## ****GitHub push****
+## 6. Pushing the Project to GitHub
+
+### Steps Taken:
+
+- Checked the repository status:
+
+`git status`
+
+- Committed changes:
+
+`git add .`
+
+`git commit -m "[Implemented Stripe payment integration with transaction logging and membership updates"`
+
+- Switched to the `develop` branch:
+
+`git checkout develop`
+
+- Pushed changes to GitHub:
+
+`git push origin develop`
 
 ![Successful push of main changes to GitHab](https://github.com/MariaGena/Images/blob/main/Successful%20push%20of%20main%20changes%20to%20GitHab.jpg?raw=true)
 
