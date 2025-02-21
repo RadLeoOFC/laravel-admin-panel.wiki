@@ -272,9 +272,6 @@ _Screenshot: Memeberships table after successfull payment in interface of regula
 
 ### Steps Taken:
 
-- Checked the repository status:
-
-`git status`
 
 - Committed changes:
 
@@ -282,9 +279,9 @@ _Screenshot: Memeberships table after successfull payment in interface of regula
 
 `git commit -m "[Implemented Stripe payment integration with transaction logging and membership updates"`
 
-- Switched to the `develop` branch:
+- Checking if I am on a branch develop:
 
-`git checkout develop`
+`git branch`
 
 - Pushed changes to GitHub:
 
