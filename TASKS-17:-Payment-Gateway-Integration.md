@@ -157,9 +157,8 @@ A controller `PaymentController` was created to handle payment processing. It in
 Routes were added in `routes/web.php`:
 
 ```php
-Route::get('/checkout/{membership_id}', [PaymentController::class, 'showCheckoutForm'])->name('checkout');
-Route::post('/process-payment', [PaymentController::class, 'processPayment'])->name('process.payment');
-Route::get('/payment-success', [PaymentController::class, 'paymentSuccess'])->name('payment.success');
+Route::get('/payment/{membership_id}', [PaymentController::class, 'showPaymentForm'])->name('payment.form');
+Route::post('/payment/process', [PaymentController::class, 'processPayment'])->name('payment.process');
 ```
 
 *Screenshot 6: Routes file (`web.php`).*  
