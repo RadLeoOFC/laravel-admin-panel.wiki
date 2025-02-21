@@ -268,6 +268,13 @@ _Screenshot: Memeberships table after successfull payment in interface of regula
 
 ***
 
+## ****GitHub push****
+
+![Successful push of main changes to GitHab](https://github.com/MariaGena/Images/blob/main/Successful%20push%20of%20main%20changes%20to%20GitHab.jpg?raw=true)
+
+***
+
+
 ## Conclusion
 
 The Stripe payment gateway was successfully integrated into the Laravel project. Users can now pay for their memberships, and payment transactions are securely recorded in the database. The implementation ensures a structured approach by separating payment records into a dedicated `payments` table, making the system scalable and maintainable.
