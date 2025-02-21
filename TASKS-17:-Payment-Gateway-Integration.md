@@ -170,6 +170,10 @@ A checkout page (`checkout.blade.php`) was created for users to enter payment de
 2. The checkout page was accessed via `http://127.0.0.1:8000/checkout/{membership_id}`.
 3. A test payment was submitted using a Stripe test token.
 
+_Memeberships table before payment in interface of regular user
+
+![Memeberships table before payment (regular user interface)](https://github.com/MariaGena/Images/blob/main/task17/Memeberships%20table%20before%20payment%20(this%20is%20no%20admin%20interfeice).jpg?raw=true)
+
 *Screenshot 8: Checkout form before payment submission.*  
 
 ![Checkout form before payment submission](https://github.com/MariaGena/Images/blob/main/task17/Checkout%20form%20before%20payment%20submission..jpg?raw=true)
@@ -201,6 +205,10 @@ _'Payments' table before first payment
 *Screenshot 10: Database entry for the payment transaction.*  
 
 ![Database entry for the payment transaction](https://github.com/MariaGena/Images/blob/main/task17/Database%20entry%20for%20the%20payment%20transaction..jpg?raw=true)
+
+_Memeberships table after successfull payment in interface of regular user
+
+![Memeberships table after success payment in interface of regular user](https://github.com/MariaGena/Images/blob/main/task17/Memeberships%20table%20after%20success%20payment.jpg?raw=true)
 
 ***
 
