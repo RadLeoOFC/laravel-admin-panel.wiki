@@ -174,6 +174,14 @@ A checkout page (`checkout.blade.php`) was created for users to enter payment de
 
 ![Checkout form before payment submission](https://github.com/MariaGena/Images/blob/main/task17/Checkout%20form%20before%20payment%20submission..jpg?raw=true)
 
+_Error when pressing the pay button without entering the card number
+
+![User can not pay without entering a card number](https://github.com/MariaGena/Images/blob/main/task17/User%20can%20not%20pay%20without%20entering%20a%20card%20number.jpg?raw=true)
+
+_Error when pressing the pay button with an invalid card number entered
+
+![User can not pay with invalid card number](https://github.com/MariaGena/Images/blob/main/task17/User%20can%20not%20pay%20with%20invalid%20card%20number.jpg?raw=true)
+
 4. After successful payment, the user was redirected to the success page.
 
 *Screenshot 9: Payment success page.*  
