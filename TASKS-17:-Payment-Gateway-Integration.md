@@ -268,7 +268,7 @@ _Screenshot: Memeberships table after successfull payment in interface of regula
 
 ***
 
-## 6. Pushing the Project to GitHub
+## 8. Pushing the Project to GitHub
 
 ### Steps Taken:
 
@@ -277,7 +277,7 @@ _Screenshot: Memeberships table after successfull payment in interface of regula
 
 `git add .`
 
-`git commit -m "[Implemented Stripe payment integration with transaction logging and membership updates"`
+`git commit -m "Implemented Stripe payment integration with transaction logging and membership updates"`
 
 - Checking if I am on a branch develop:
 
