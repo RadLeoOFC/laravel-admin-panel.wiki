@@ -12,7 +12,8 @@ stripe listen --forward-to http://127.0.0.1:8000/webhook/stripe
 ```
 
 _Screenshot: Terminal showing the Stripe webhook listener active._
-_(Скриншот: Терминал с активным прослушивателем вебхуков Stripe)_
+
+![Terminal showing the Stripe webhook listener active](https://github.com/MariaGena/Images/blob/main/task17.2/Terminal%20showing%20the%20Stripe%20webhook%20listener%20active.jpg?raw=true)
 
 ***
 
@@ -52,7 +53,8 @@ public function handle(Request $request)
 ```
 
 _Screenshot: Code editor displaying the `handle` method in `WebhookController.php`._
-_(Скриншот: Редактор кода с методом `handle` в файле `WebhookController.php`)_
+
+![Code editor displaying the handle method in StripeWebhookController.php](https://github.com/MariaGena/Images/blob/main/task17.2/Code%20editor%20displaying%20the%20handle%20method%20in%20StripeWebhookController.php%20code.jpg?raw=true)
 
 ***
 
@@ -66,7 +68,8 @@ stripe trigger payment_intent.succeeded
 If the webhook is correctly set up, the event should be logged in Laravel.
 
 _Screenshot: Terminal displaying webhook events received from Stripe._
-_(Скриншот: Терминал с полученными вебхуками от Stripe)_
+
+![Terminal displaying webhook events received from Stripe](https://github.com/MariaGena/Images/blob/main/task17.2/Terminal%20displaying%20webhook%20events%20received%20from%20Stripe.jpg?raw=true)
 
 ***
 
@@ -74,7 +77,8 @@ _(Скриншот: Терминал с полученными вебхукам�
 After triggering a payment event, the system logs should confirm that the webhook was processed correctly. Additionally, the database should reflect the updated payment status.
 
 - _Screenshot: Database view in phpMyAdmin showing the `payments` table with recorded transactions._
-  _(Скриншот: phpMyAdmin с таблицей `payments`, содержащей записанные транзакции)_
+  
+![Database view in phpMyAdmin showing the payments table with recorded transactions](https://github.com/MariaGena/Images/blob/main/task17.2/Database%20view%20in%20phpMyAdmin%20showing%20the%20payments%20table%20with%20recorded%20transactions.jpg?raw=true)
 
 - _Screenshot: Admin panel displaying updated membership payment statuses._
   _(Скриншот: Админ-панель с обновленными статусами оплаты членства)_
