@@ -11,7 +11,7 @@ Before integrating the webhook, the Stripe CLI must be used to listen for webhoo
 stripe listen --forward-to http://127.0.0.1:8000/webhook/stripe
 ```
 
-_Screenshot: Terminal showing the Stripe webhook listener active._
+_Screenshot: Stripe CLI log and webhook processing_
 
 ![Terminal showing the Stripe webhook listener active](https://github.com/MariaGena/Images/blob/main/task17.2/Terminal%20showing%20the%20Stripe%20webhook%20listener%20active.jpg?raw=true)
 
