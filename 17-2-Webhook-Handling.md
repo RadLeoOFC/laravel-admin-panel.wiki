@@ -81,7 +81,8 @@ After triggering a payment event, the system logs should confirm that the webhoo
 ![Database view in phpMyAdmin showing the payments table with recorded transactions](https://github.com/MariaGena/Images/blob/main/task17.2/Database%20view%20in%20phpMyAdmin%20showing%20the%20payments%20table%20with%20recorded%20transactions.jpg?raw=true)
 
 - _Screenshot: Admin panel displaying updated membership payment statuses._
-  _(Скриншот: Админ-панель с обновленными статусами оплаты членства)_
+
+![Admin panel displaying updated membership payment statuses](https://github.com/MariaGena/Images/blob/main/task17.2/Admin%20panel%20displaying%20updated%20membership%20payment%20statuses.jpg?raw=true)
 
 ***
 
