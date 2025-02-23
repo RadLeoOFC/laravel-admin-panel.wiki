@@ -389,17 +389,6 @@ After triggering a payment event, the system logs should confirm that the webhoo
 
 ![Admin panel displaying updated membership payment statuses](https://github.com/MariaGena/Images/blob/main/task17.2/Admin%20panel%20displaying%20updated%20membership%20payment%20statuses.jpg?raw=true)
 
-***
-
-### 5. **Handling Webhook Errors**
-Errors such as missing CSRF verification or incorrect webhook signing secret can prevent webhook processing. These can be debugged by:
-
-1. Ensuring the `VerifyCsrfToken` middleware excludes the webhook route.
-2. Checking the `STRIPE_WEBHOOK_SECRET` in the `.env` file.
-3. Restarting the Stripe listener and Laravel server.
-
-_Screenshot: Terminal output showing Stripe webhook errors._
-_(Скриншот: Терминал с ошибками вебхуков Stripe)_
 
 ***
 
