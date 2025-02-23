@@ -113,7 +113,7 @@ This setup ensures that payments are automatically updated in real-time, improvi
 
 `git add .`
 
-`git commit -m "Implemented email notifications and membership expiration reminders"
+`git commit -m "Completed Stripe integration with real-time webhook handling for payment updates"
 
 _Screenshot: Git commit_  `
 
