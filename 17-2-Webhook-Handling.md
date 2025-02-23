@@ -99,3 +99,42 @@ _(Скриншот: Терминал с ошибками вебхуков Stripe
 ***
 
 This setup ensures that payments are automatically updated in real-time, improving system reliability and user experience.
+
+
+***
+
+
+## 5. Pushing the Project to GitHub
+
+### Steps Taken:
+
+
+- Committed changes:
+
+`git add .`
+
+`git commit -m "Implemented email notifications and membership expiration reminders"
+
+_Screenshot: Git commit_  `
+
+![Git commit](https://github.com/MariaGena/Images/blob/main/task17.2/Git%20commit.jpg?raw=true)
+
+- Switched to the `develop` branch:
+
+`git checkout develop`
+
+- Pushed changes to GitHub:
+
+`git push origin develop`
+
+
+_Screenshot: Git Push Output_  
+
+![Git Push Output](https://github.com/MariaGena/Images/blob/main/task17.2/Git%20push%20output.jpg?raw=true)
+
+***
+
+## Conclusion
+- Successfully implemented email notifications for membership creation and expiration reminders.
+- Resolved timezone discrepancies between Laravel and MySQL.
+- Pushed the project to GitHub in the `develop` branch.
