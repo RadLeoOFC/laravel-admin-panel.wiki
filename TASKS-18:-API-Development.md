@@ -14,7 +14,7 @@ The task was to develop an API for managing desks and memberships, ensuring prop
 
 **Screenshot:** API route list _(Скриншот: список маршрутов API)_
 
-![API Routes](image-placeholder)
+![API route list](https://github.com/MariaGena/Images/blob/main/task18/API%20route%20list.jpg?raw=true)
 
 ***
 
