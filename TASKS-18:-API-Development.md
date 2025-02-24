@@ -59,11 +59,11 @@ The task was to develop an API for managing desks and memberships, ensuring prop
 
 **Screenshot:** Incorrect character encoding in API response _(Скриншот: некорректное кодирование символов в API-ответе)_
 
-![Encoding Issue](image-placeholder)
+![API request with Encoding Issue](https://github.com/MariaGena/Images/blob/main/task18/API%20request%20with%20Encoding%20Issue.png?raw=true)
 
 **Screenshot:** Correct character encoding after fix _(Скриншот: корректное кодирование символов после исправления)_
 
-![Encoding Fixed](image-placeholder)
+![API request with Encoding Fixed](https://github.com/MariaGena/Images/blob/main/task18/API%20request%20with%20Encoding%20Fixed.jpg?raw=true)
 
 ***
 
