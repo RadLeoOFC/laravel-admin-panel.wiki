@@ -142,8 +142,8 @@ A basic API documentation folder (`docs/`) has been created to store endpoint de
 
 Additionally, Postman can be used for documenting and testing the API.
 
-**Screenshot: API Request in Postman**
-_(Скриншот выполнения запроса в Postman)_
+**Screenshot: API Requests in Postman**
+_(Скриншот выполнения запросов в Postman)_
 
 _Creation of desk
 ![API Request in Postman](https://github.com/MariaGena/Images/blob/main/task18/API%20Request%20in%20Postman.jpg?raw=true)
