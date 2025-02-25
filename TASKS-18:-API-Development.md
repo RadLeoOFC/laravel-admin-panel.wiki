@@ -43,7 +43,15 @@ API controllers handle the logic for interacting with desks and memberships. Sep
 ```bash
 php artisan make:controller Api/DeskController
 php artisan make:controller Api/MembershipController
+php artisan make:controller Api/AuthController
 ```
+![Creation of Api controllers](https://github.com/MariaGena/Images/blob/main/task18/Creation%20of%20Api%20controllers.jpg?raw=true)
+
+![Api/DeskController.php in code editor](https://github.com/MariaGena/Images/blob/main/task18/Api%20DeskController.php%20in%20code%20editor.jpg?raw=true)
+
+![Api/MembershipController.php in code editor](https://github.com/MariaGena/Images/blob/main/task18/Api%20MembershipController.php%20in%20code%20editor.jpg?raw=true)
+
+![Api/AuthController.php in code editor](https://github.com/MariaGena/Images/blob/main/task18/Api%20AuthController.php%20in%20code%20editor.jpg?raw=true)
 
 ### Example: DeskController Implementation
 ```php
