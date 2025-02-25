@@ -47,10 +47,14 @@ php artisan make:controller Api/AuthController
 ```
 ![Creation of Api controllers](https://github.com/MariaGena/Images/blob/main/task18/Creation%20of%20Api%20controllers.jpg?raw=true)
 
+
+**Screenshot: Api/DeskController.php**
 ![Api/DeskController.php in code editor](https://github.com/MariaGena/Images/blob/main/task18/Api%20DeskController.php%20in%20code%20editor.jpg?raw=true)
 
+**Screenshot: Api/MembershipController.php**
 ![Api/MembershipController.php in code editor](https://github.com/MariaGena/Images/blob/main/task18/Api%20MembershipController.php%20in%20code%20editor.jpg?raw=true)
 
+**Screenshot: Api/AuthController.php**
 ![Api/AuthController.php in code editor](https://github.com/MariaGena/Images/blob/main/task18/Api%20AuthController.php%20in%20code%20editor.jpg?raw=true)
 
 ### Example: DeskController Implementation
@@ -141,8 +145,10 @@ Additionally, Postman can be used for documenting and testing the API.
 **Screenshot: API Request in Postman**
 _(Скриншот выполнения запроса в Postman)_
 
+_Creation of desk
 ![API Request in Postman](https://github.com/MariaGena/Images/blob/main/task18/API%20Request%20in%20Postman.jpg?raw=true)
 
+_Creation of membership
 ![API Request in Postman for membership creation](https://github.com/MariaGena/Images/blob/main/task18/API%20Request%20in%20Postman%20for%20membership%20creation.jpg?raw=true)
 
 ---
