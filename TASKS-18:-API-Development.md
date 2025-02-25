@@ -133,7 +133,9 @@ _Screenshot: Logging In and Retrieving Token_
 
 ![Logging In and Retrieving Token](https://github.com/MariaGena/Images/blob/main/task18/Logging%20In%20and%20Retrieving%20Token.jpg?raw=true)
 
+
 ***
+
 
 ## 4. Versioning & Documentation
 
@@ -163,7 +165,9 @@ _Creation of membership_
 
 ![Creating a membership in Potstam causes the new membership to appear in the user interface](https://github.com/MariaGena/Images/blob/main/task18/Membership%20creation%20in%20potstam%20result%20in%20UI.jpg?raw=true)
 
----
+
+***
+
 
 ## Conclusion
 
