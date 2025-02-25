@@ -4,7 +4,9 @@
 
 The objective of this task is to expose certain functionalities, such as listing desks and memberships, via an API for external or frontend integration. The API should be secured using token-based authentication and properly documented.
 
----
+***
+
+
 
 ## 1. API Routes
 
@@ -29,12 +31,14 @@ Route::prefix('v1')->group(function () {
     Route::post('/logout', [AuthController::class, 'logout'])->middleware('auth:sanctum');
 });
 ```
-**Screenshot: Laravel Route List**
-_(Скриншот с результатом `php artisan route:list`)_
+_Screenshot: Laravel Route List_
+
 
 ![Laravel Route List](https://github.com/MariaGena/Images/blob/main/task18/Laravel%20Route%20List.jpg?raw=true)
 
----
+
+***
+
 
 ## 2. API Controllers
 
@@ -48,13 +52,13 @@ php artisan make:controller Api/AuthController
 ![Creation of Api controllers](https://github.com/MariaGena/Images/blob/main/task18/Creation%20of%20Api%20controllers.jpg?raw=true)
 
 
-**Screenshot: Api/DeskController.php**
+_Screenshot: Api/DeskController.php_
 ![Api/DeskController.php in code editor](https://github.com/MariaGena/Images/blob/main/task18/Api%20DeskController.php%20in%20code%20editor.jpg?raw=true)
 
-**Screenshot: Api/MembershipController.php**
+_Screenshot: Api/MembershipController.php_
 ![Api/MembershipController.php in code editor](https://github.com/MariaGena/Images/blob/main/task18/Api%20MembershipController.php%20in%20code%20editor.jpg?raw=true)
 
-**Screenshot: Api/AuthController.php**
+_Screenshot: Api/AuthController.php_
 ![Api/AuthController.php in code editor](https://github.com/MariaGena/Images/blob/main/task18/Api%20AuthController.php%20in%20code%20editor.jpg?raw=true)
 
 ### Example: DeskController Implementation
@@ -73,12 +77,15 @@ public function update(Request $request, Desk $desk)
 }
 ```
 
-**Screenshot: Updating a Desk**
-_(Скриншот успешного выполнения PUT-запроса к `/api/v1/desks/{id}`)_
+_Screenshot: Updating a Desk_
+
 
 ![Updating a Desk](https://github.com/MariaGena/Images/blob/main/task18/Updating%20a%20Desk.jpg?raw=true)
 
----
+
+***
+
+
 
 ## 3. API Authentication
 
@@ -115,17 +122,18 @@ To protect the API endpoints, Laravel Sanctum was implemented for token-based au
    });
    ```
 
-**Screenshot: Unauthorized API Request (401 Error)**
-_(Скриншот ошибки 401 при попытке изменить данные без токена)_
+_Screenshot: Unauthorized API Request (401 Error)_
+
 
 ![Unauthorized Error](https://github.com/MariaGena/Images/blob/main/task18/Unauthorized%20Error.jpg?raw=true)
 
-**Screenshot: Logging In and Retrieving Token**
-_(Скриншот успешного логина и получения токена)_
+_Screenshot: Logging In and Retrieving Token_
+
+
 
 ![Logging In and Retrieving Token](https://github.com/MariaGena/Images/blob/main/task18/Logging%20In%20and%20Retrieving%20Token.jpg?raw=true)
 
----
+***
 
 ## 4. Versioning & Documentation
 
@@ -142,15 +150,15 @@ A basic API documentation folder (`docs/`) has been created to store endpoint de
 
 Additionally, Postman can be used for documenting and testing the API.
 
-**Screenshot: API Requests in Postman**
-_(Скриншот выполнения запросов в Postman)_
+_Screenshot: API Requests in Postman_
 
-_Creation of desk
+
+_Creation of desk_
 ![API Request in Postman](https://github.com/MariaGena/Images/blob/main/task18/API%20Request%20in%20Postman.jpg?raw=true)
 
 ![Creating a desk in Potstam causes the new desk to appear in the user interface](https://github.com/MariaGena/Images/blob/main/task18/Desk%20creation%20in%20potstam%20result%20in%20UI.jpg?raw=true)
 
-_Creation of membership
+_Creation of membership_
 ![API Request in Postman for membership creation](https://github.com/MariaGena/Images/blob/main/task18/API%20Request%20in%20Postman%20for%20membership%20creation.jpg?raw=true)
 
 ![Creating a membership in Potstam causes the new membership to appear in the user interface](https://github.com/MariaGena/Images/blob/main/task18/Membership%20creation%20in%20potstam%20result%20in%20UI.jpg?raw=true)
