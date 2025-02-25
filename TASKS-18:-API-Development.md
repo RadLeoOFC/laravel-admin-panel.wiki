@@ -62,7 +62,8 @@ public function update(Request $request, Desk $desk)
 
 **Screenshot: Updating a Desk**
 _(Скриншот успешного выполнения PUT-запроса к `/api/v1/desks/{id}`)_
-![Desk Update](desk-update.png)
+
+![Updating a Desk](https://github.com/MariaGena/Images/blob/main/task18/Updating%20a%20Desk.jpg?raw=true)
 
 ---
 
@@ -97,11 +98,13 @@ To protect the API endpoints, Laravel Sanctum was implemented for token-based au
 
 **Screenshot: Unauthorized API Request (401 Error)**
 _(Скриншот ошибки 401 при попытке изменить данные без токена)_
-![Unauthorized Error](unauthorized-error.png)
+
+![Unauthorized Error](https://github.com/MariaGena/Images/blob/main/task18/Unauthorized%20Error.jpg?raw=true)
 
 **Screenshot: Logging In and Retrieving Token**
 _(Скриншот успешного логина и получения токена)_
-![Login Token](login-token.png)
+
+![Logging In and Retrieving Token](https://github.com/MariaGena/Images/blob/main/task18/Logging%20In%20and%20Retrieving%20Token.jpg?raw=true)
 
 ---
 
@@ -122,7 +125,8 @@ Additionally, Postman can be used for documenting and testing the API.
 
 **Screenshot: API Request in Postman**
 _(Скриншот выполнения запроса в Postman)_
-![Postman Request](postman-request.png)
+
+![API Request in Postman](https://github.com/MariaGena/Images/blob/main/task18/API%20Request%20in%20Postman.jpg?raw=true)
 
 ---
 
