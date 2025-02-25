@@ -1,83 +1,140 @@
 # API Development Report
 
-## Task Overview
-The task was to develop an API for managing desks and memberships, ensuring proper authentication, data handling, and correct character encoding for multilingual support. The API was built using Laravel 11, and authentication was implemented using Laravel Sanctum.
+## Objective
 
-***
+The objective of this task is to expose certain functionalities, such as listing desks and memberships, via an API for external or frontend integration. The API should be secured using token-based authentication and properly documented.
 
-## Steps Taken
+---
 
-### **1. Setting Up API Routes**
-- The API routes were defined in `routes/api.php`.
-- Controllers for `DeskController` and `MembershipController` were created under `App\Http\Controllers\Api`.
-- Authentication routes were added for login/logout functionalities.
+## 1. API Routes
 
-**Screenshot:** API route list _(Скриншот: список маршрутов API)_
+The API routes are defined in `routes/api.php`. These routes allow for reading and writing data related to desks and memberships. The routes are prefixed with `v1/` to support future versioning.
 
-![API route list](https://github.com/MariaGena/Images/blob/main/task18/API%20route%20list.jpg?raw=true)
+### Implemented Routes:
+```php
+Route::prefix('v1')->group(function () {
+    Route::get('/desks', [DeskController::class, 'index']);
+    Route::post('/desks', [DeskController::class, 'store']);
+    Route::get('/desks/{desk}', [DeskController::class, 'show']);
+    Route::put('/desks/{desk}', [DeskController::class, 'update']);
+    Route::delete('/desks/{desk}', [DeskController::class, 'destroy']);
 
-***
+    Route::get('/memberships', [MembershipController::class, 'index']);
+    Route::post('/memberships', [MembershipController::class, 'store']);
+    Route::get('/memberships/{membership}', [MembershipController::class, 'show']);
+    Route::put('/memberships/{membership}', [MembershipController::class, 'update']);
+    Route::delete('/memberships/{membership}', [MembershipController::class, 'destroy']);
 
-### **2. Implementing API Controllers**
-- Controllers were implemented with standard CRUD functionalities.
-- Methods for listing, creating, updating, and deleting desks and memberships were added.
-- Response data was formatted in JSON.
+    Route::post('/login', [AuthController::class, 'login']);
+    Route::post('/logout', [AuthController::class, 'logout'])->middleware('auth:sanctum');
+});
+```
+**Screenshot: Laravel Route List**
+_(Скриншот с результатом `php artisan route:list`)_
+![Route List](route-list.png)
 
-**Screenshot:** API request returning JSON _(Скриншот: API-запрос, возвращающий JSON)_
+---
 
-![API JSON Response](image-placeholder)
+## 2. API Controllers
 
-***
+API controllers handle the logic for interacting with desks and memberships. Separate controllers were created using Laravel Artisan:
 
-### **3. Handling Authentication**
-- Laravel Sanctum was used for token-based authentication.
-- The login endpoint was tested to generate an access token.
-- Authenticated routes were secured with middleware.
+```bash
+php artisan make:controller Api/DeskController
+php artisan make:controller Api/MembershipController
+```
 
-**Screenshot:** API authentication using Laravel Sanctum _(Скриншот: аутентификация API через Laravel Sanctum)_
+### Example: DeskController Implementation
+```php
+public function update(Request $request, Desk $desk)
+{
+    $request->validate([
+        'name' => 'string|max:255',
+        'location' => 'string|max:255',
+        'status' => 'in:available,occupied,maintenance',
+    ]);
 
-![API Authentication](image-placeholder)
+    $desk->update($request->all());
 
-***
+    return response()->json(['message' => 'Desk updated successfully', 'desk' => $desk], 200);
+}
+```
 
-### **4. Testing API Requests**
-- `Invoke-RestMethod` was used in PowerShell to test API endpoints.
-- `curl` was used in the command prompt (CMD) to verify data consistency.
-- API calls for creating, updating, and deleting desks and memberships were executed.
+**Screenshot: Updating a Desk**
+_(Скриншот успешного выполнения PUT-запроса к `/api/v1/desks/{id}`)_
+![Desk Update](desk-update.png)
 
-**Screenshot:** Successful API request _(Скриншот: успешный API-запрос)_
+---
 
-![Successful API Request](image-placeholder)
+## 3. API Authentication
 
-***
+To protect the API endpoints, Laravel Sanctum was implemented for token-based authentication. Only authenticated users can modify resources.
 
-### **5. Fixing Character Encoding Issue**
-- Initially, the `№` symbol was replaced by `?` when sending API requests.
-- The database charset was confirmed to be `utf8mb4`.
-- The `.env` file was updated to include `DB_CHARSET=utf8mb4` and `DB_COLLATION=utf8mb4_unicode_ci`.
-- API request encoding was fixed using UTF-8.
+### Steps:
+1. Install Sanctum
+   ```bash
+   composer require laravel/sanctum
+   php artisan vendor:publish --provider="Laravel\Sanctum\SanctumServiceProvider"
+   php artisan migrate
+   ```
+2. Configure Sanctum Middleware in `app/Http/Kernel.php`
+   ```php
+   protected $middlewareGroups = [
+       'api' => [
+           \Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful::class,
+           'throttle:api',
+           \Illuminate\Routing\Middleware\SubstituteBindings::class,
+       ],
+   ];
+   ```
+3. Protect Routes
+   ```php
+   Route::middleware('auth:sanctum')->group(function () {
+       Route::put('/desks/{desk}', [DeskController::class, 'update']);
+       Route::delete('/desks/{desk}', [DeskController::class, 'destroy']);
+   });
+   ```
 
-**Screenshot:** Incorrect character encoding in API response _(Скриншот: некорректное кодирование символов в API-ответе)_
+**Screenshot: Unauthorized API Request (401 Error)**
+_(Скриншот ошибки 401 при попытке изменить данные без токена)_
+![Unauthorized Error](unauthorized-error.png)
 
-![API request with Encoding Issue](https://github.com/MariaGena/Images/blob/main/task18/API%20request%20with%20Encoding%20Issue.png?raw=true)
+**Screenshot: Logging In and Retrieving Token**
+_(Скриншот успешного логина и получения токена)_
+![Login Token](login-token.png)
 
-**Screenshot:** Correct character encoding after fix _(Скриншот: корректное кодирование символов после исправления)_
+---
 
-![API request with Encoding Fixed](https://github.com/MariaGena/Images/blob/main/task18/API%20request%20with%20Encoding%20Fixed.jpg?raw=true)
+## 4. Versioning & Documentation
 
-***
+To support API versioning, all routes are prefixed with `v1/`. This ensures future compatibility as new versions of the API can be introduced without breaking existing implementations.
 
-## **Final Validation**
-- The API was tested in Postman, PowerShell, and CMD.
-- Character encoding was verified to be correct.
-- Data was stored and retrieved accurately.
+### API Documentation
 
-**Screenshot:** Final API response with correct data _(Скриншот: финальный API-ответ с корректными данными)_
+A basic API documentation folder (`docs/`) has been created to store endpoint details. The documentation includes:
 
-![Final API Response](image-placeholder)
+- **HTTP Method**: `GET`, `POST`, `PUT`, `DELETE`
+- **Endpoint**: `/api/v1/desks`
+- **Request Parameters**: JSON payload examples
+- **Response Examples**
 
-***
+Additionally, Postman can be used for documenting and testing the API.
 
-## **Conclusion**
-The API was successfully developed and tested. The authentication, CRUD operations, and character encoding issues were resolved. The system is now capable of handling multi-language input and securely managing desks and memberships.
+**Screenshot: API Request in Postman**
+_(Скриншот выполнения запроса в Postman)_
+![Postman Request](postman-request.png)
+
+---
+
+## Conclusion
+
+The API has been successfully developed with the following key features:
+
+- **RESTful API endpoints** for desks and memberships.
+- **Token-based authentication** using Laravel Sanctum.
+- **Proper validation** for incoming requests.
+- **Versioning support** for future updates.
+- **Basic API documentation** for external developers.
+
+Future improvements can include rate limiting, API logging, and detailed Swagger documentation.
 
