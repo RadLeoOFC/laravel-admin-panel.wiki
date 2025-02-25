@@ -31,7 +31,8 @@ Route::prefix('v1')->group(function () {
 ```
 **Screenshot: Laravel Route List**
 _(Скриншот с результатом `php artisan route:list`)_
-![Route List](route-list.png)
+
+![Laravel Route List](https://github.com/MariaGena/Images/blob/main/task18/Laravel%20Route%20List.jpg?raw=true)
 
 ---
 
