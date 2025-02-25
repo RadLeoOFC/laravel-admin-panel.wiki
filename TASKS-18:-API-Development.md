@@ -79,6 +79,8 @@ To protect the API endpoints, Laravel Sanctum was implemented for token-based au
    php artisan vendor:publish --provider="Laravel\Sanctum\SanctumServiceProvider"
    php artisan migrate
    ```
+![Sanctum installation](https://github.com/MariaGena/Images/blob/main/task18/Sanctum%20installation.jpg?raw=true)
+
 2. Configure Sanctum Middleware in `app/Http/Kernel.php`
    ```php
    protected $middlewareGroups = [
@@ -89,6 +91,10 @@ To protect the API endpoints, Laravel Sanctum was implemented for token-based au
        ],
    ];
    ```
+
+![Kernel file with API](https://github.com/MariaGena/Images/blob/main/task18/Kernel%20file%20with%20API.jpg?raw=true)
+
+
 3. Protect Routes
    ```php
    Route::middleware('auth:sanctum')->group(function () {
@@ -128,6 +134,8 @@ Additionally, Postman can be used for documenting and testing the API.
 _(Скриншот выполнения запроса в Postman)_
 
 ![API Request in Postman](https://github.com/MariaGena/Images/blob/main/task18/API%20Request%20in%20Postman.jpg?raw=true)
+
+![API Request in Postman for membership creation](https://github.com/MariaGena/Images/blob/main/task18/API%20Request%20in%20Postman%20for%20membership%20creation.jpg?raw=true)
 
 ---
 
