@@ -148,8 +148,12 @@ _(Скриншот выполнения запросов в Postman)_
 _Creation of desk
 ![API Request in Postman](https://github.com/MariaGena/Images/blob/main/task18/API%20Request%20in%20Postman.jpg?raw=true)
 
+![Creating a desk in Potstam causes the new desk to appear in the user interface](https://github.com/MariaGena/Images/blob/main/task18/Desk%20creation%20in%20potstam%20result%20in%20UI.jpg?raw=true)
+
 _Creation of membership
 ![API Request in Postman for membership creation](https://github.com/MariaGena/Images/blob/main/task18/API%20Request%20in%20Postman%20for%20membership%20creation.jpg?raw=true)
+
+![Creating a membership in Potstam causes the new membership to appear in the user interface](https://github.com/MariaGena/Images/blob/main/task18/Membership%20creation%20in%20potstam%20result%20in%20UI.jpg?raw=true)
 
 ---
 
