@@ -20,6 +20,10 @@ Route::get('/admin/dashboard', [DashboardController::class, 'index'])->name('adm
 
 _Screenshot: **Routes Configuration** (`routes_web.png`) — Настройки маршрутов_
 
+![Added routes in web.php file](https://github.com/MariaGena/Images/blob/main/task19/Added%20routes%20in%20web.php%20file.jpg?raw=true)
+
+![Added routes in the web.php file](https://github.com/MariaGena/Images/blob/main/task19/Added%20routes%20in%20the%20web.php%20file.jpg?raw=true)
+
 ***
 
 ### 2. Creating the Dashboard Controller
@@ -46,6 +50,12 @@ $totalRevenue = Payment::whereBetween('created_at', [$startDate, $endDate])->sum
 
 _Screenshot: **Dashboard Controller Code** (`dashboard_controller.png`) — Код контроллера_
 
+![Logic in DashboardController](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20DashboardController.jpg?raw=true)
+
+![Logic in DashboardController](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20DashboardController...jpg?raw=true)
+
+![Logic in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20Dashboard%20Controller.jpg?raw=true)
+
 ***
 
 ### 3. Creating the Blade View
@@ -53,6 +63,10 @@ _Screenshot: **Dashboard Controller Code** (`dashboard_controller.png`) — Ко
 A new Blade file `resources/views/admin/dashboard.blade.php` was created to display the dashboard with charts and filters.
 
 _Screenshot: **Dashboard View** (`admin_dashboard.png`) — Визуальный вид панели администратора_
+
+![Dashboard View](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View.jpg?raw=true)
+
+
 
 ***
 
