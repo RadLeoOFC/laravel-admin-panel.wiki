@@ -17,6 +17,10 @@ _Screenshot: Dashboard UI_
 _Скриншот: Внешний вид панели администратора_  
 *File: fixed_dashboard_active.png*
 
+***
+
+
+
 ### 2. Querying Data
 Eloquent queries were used to aggregate key data:  
 ```php
@@ -49,6 +53,10 @@ $totalRevenue = Payment::whereIn('membership_id', $membershipIds)->sum('amount')
 _Screenshot: Data filtering UI_  
 _Скриншот: Фильтрация данных_  
 *File: fixed_revenue_chart.png*
+
+
+***
+
 
 ### 3. Chart Integration
 A doughnut chart was implemented using Chart.js to visualize desk occupancy:
