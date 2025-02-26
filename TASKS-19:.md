@@ -1,115 +1,139 @@
-# Analytics & Reporting - Implementation Report
+# Analytics & Reporting Implementation Report
 
 ## Objective
-The goal of this task was to develop an admin dashboard displaying key metrics such as desk occupancy, total memberships, active memberships, and revenue generated. The dashboard includes data visualization with charts and allows filtering by date.
+
+The objective of this task was to create an admin dashboard that displays key metrics, including desk occupancy, total memberships, active memberships, and revenue generated. The dashboard should allow filtering by date and visualize data using charts.
 
 ***
 
-## Implementation Details
+## Implementation Steps
 
-### 1. Dashboard View
-A Blade file `resources/views/admin/dashboard.blade.php` was created to display the dashboard. It includes:  
-- A summary of total memberships, active memberships, and revenue.
-- A chart showing occupied vs. available desks.
-- A date range filter for analytics.
+### 1. Setting Up Routes
 
-_Screenshot: Dashboard UI_  
-_Скриншот: Внешний вид панели администратора_  
-*File: fixed_dashboard_active.png*
+A route for the admin dashboard was added in `routes/web.php`:
 
-***
-
-
-
-### 2. Querying Data
-Eloquent queries were used to aggregate key data:  
 ```php
-// Count total memberships
-$totalMemberships = Membership::count();
+use App\Http\Controllers\Admin\DashboardController;
 
-// Count active memberships within selected period
-$activeMemberships = Membership::where(function ($query) use ($startDate, $endDate) {
-    $query->whereBetween('start_date', [$startDate, $endDate])
-          ->orWhereBetween('end_date', [$startDate, $endDate])
-          ->orWhere(function ($q) use ($startDate, $endDate) {
-              $q->where('start_date', '<=', $startDate)
-                ->where('end_date', '>=', $endDate);
-          });
-})->count();
-
-// Calculate revenue based on memberships in the selected period
-$membershipIds = Membership::where(function ($query) use ($startDate, $endDate) {
-    $query->whereBetween('start_date', [$startDate, $endDate])
-          ->orWhereBetween('end_date', [$startDate, $endDate])
-          ->orWhere(function ($q) use ($startDate, $endDate) {
-              $q->where('start_date', '<=', $startDate)
-                ->where('end_date', '>=', $endDate);
-          });
-})->pluck('id');
-
-$totalRevenue = Payment::whereIn('membership_id', $membershipIds)->sum('amount');
+Route::get('/admin/dashboard', [DashboardController::class, 'index'])->name('admin.dashboard');
 ```
 
-_Screenshot: Data filtering UI_  
-_Скриншот: Фильтрация данных_  
-*File: fixed_revenue_chart.png*
-
+_Screenshot: **Routes Configuration** (`routes_web.png`) — Настройки маршрутов_
 
 ***
 
+### 2. Creating the Dashboard Controller
 
-### 3. Chart Integration
-A doughnut chart was implemented using Chart.js to visualize desk occupancy:
+A new controller was created: `app/Http/Controllers/Admin/DashboardController.php`. This controller retrieves necessary metrics using Eloquent queries and processes data for visualization.
+
+**Code snippet for fetching key metrics:**
+
+```php
+$totalMemberships = Membership::count();
+
+$activeMemberships = Membership::where(function ($query) use ($startDate, $endDate) {
+        $query->whereBetween('start_date', [$startDate, $endDate])
+              ->orWhereBetween('end_date', [$startDate, $endDate])
+              ->orWhere(function ($q) use ($startDate, $endDate) {
+                  $q->where('start_date', '<=', $startDate)
+                    ->where('end_date', '>=', $endDate);
+              });
+    })
+    ->count();
+
+$totalRevenue = Payment::whereBetween('created_at', [$startDate, $endDate])->sum('amount');
+```
+
+_Screenshot: **Dashboard Controller Code** (`dashboard_controller.png`) — Код контроллера_
+
+***
+
+### 3. Creating the Blade View
+
+A new Blade file `resources/views/admin/dashboard.blade.php` was created to display the dashboard with charts and filters.
+
+_Screenshot: **Dashboard View** (`admin_dashboard.png`) — Визуальный вид панели администратора_
+
+***
+
+### 4. Implementing Filtering by Date
+
+A date range selection form was added to filter results dynamically.
 
 ```blade
-<!-- Desk Occupancy Chart with fixed size -->
+<form action="{{ route('admin.dashboard') }}" method="GET" class="mb-4">
+    <div class="row">
+        <div class="col-md-3">
+            <input type="date" name="start_date" class="form-control" value="{{ $startDate }}">
+        </div>
+        <div class="col-md-3">
+            <input type="date" name="end_date" class="form-control" value="{{ $endDate }}">
+        </div>
+        <div class="col-md-3">
+            <button type="submit" class="btn btn-primary">Filter</button>
+        </div>
+    </div>
+</form>
+```
+
+_Screenshot: **Date Filtering UI** (`date_filter.png`) — Фильтрация по дате_
+
+***
+
+### 5. Integrating Chart.js
+
+Chart.js was used to visualize desk occupancy. The `<canvas>` element was properly resized to avoid excessive scaling issues.
+
+```blade
 <div class="d-flex justify-content-center mt-4">
     <canvas id="deskChart" style="max-width: 500px; max-height: 500px;"></canvas>
 </div>
-
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<script>
-    var ctx = document.getElementById('deskChart').getContext('2d');
-    var deskChart = new Chart(ctx, {
-        type: 'doughnut',
-        data: {
-            labels: ['Occupied Desks', 'Available Desks'],
-            datasets: [{
-                data: [{{ $occupiedDesks }}, {{ $availableDesks }}],
-                backgroundColor: ['#FF6384', '#36A2EB']
-            }]
-        },
-        options: {
-            responsive: true,
-            maintainAspectRatio: false
-        }
-    });
-</script>
 ```
 
-_Screenshot: Fixed chart size_  
-_Скриншот: Исправленный размер диаграммы_  
-*File: fixed_chart_size.png*
-
-### 4. Sidebar Navigation Fix
-An issue was identified where the "Dashboard" menu item was not highlighted when on the dashboard page. The issue was resolved by modifying the sidebar Blade file:
-
-**Before:**
-```php
-<a href="{{ route('admin.dashboard') }}" class="nav-link {{ request()->routeIs('admin.dashboard.*') ? 'active' : 'text-dark' }}">
+```js
+var ctx = document.getElementById('deskChart').getContext('2d');
+var deskChart = new Chart(ctx, {
+    type: 'doughnut',
+    data: {
+        labels: ['Occupied Desks', 'Available Desks'],
+        datasets: [{
+            data: [{{ $occupiedDesks }}, {{ $availableDesks }}],
+            backgroundColor: ['#FF6384', '#36A2EB']
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false
+    }
+});
 ```
 
-**After (Fixed Version):**
+_Screenshot: **Chart Display with Fixed Size** (`fixed_chart_size.png`) — Отображение диаграммы с фиксированным размером_
+
+***
+
+### 6. Fixing Navigation Issues
+
+The sidebar navigation was updated to highlight the active menu item when accessing `/admin/dashboard`:
+
 ```php
 <a href="{{ route('admin.dashboard') }}" class="nav-link {{ request()->routeIs('admin.dashboard') ? 'active' : 'text-dark' }}">
+    <i class="bi bi-people"></i> Dashboard
+</a>
 ```
 
-_Screenshot: Fixed active menu highlight_  
-_Скриншот: Исправленное выделение активного меню_  
-*File: fixed_dashboard_active.png*
+_Screenshot: **Sidebar Active State Fixed** (`fixed_sidebar_active.png`) — Исправленный активный пункт в боковом меню_
 
 ***
 
 ## Conclusion
 
-The admin dashboard was successfully implemented, displaying key analytics such as desk occupancy, active memberships, and revenue within a selected date range. Several issues were identified and resolved, including incorrect membership filtering, revenue calculations, and sidebar navigation highlighting. The final implementation provides a well-structured, visually appealing, and user-friendly analytics dashboard.
+The implementation successfully added an admin dashboard displaying key business metrics. The following enhancements were achieved:
+
+- Date range filtering for relevant data.
+- Correct calculation of active memberships and revenue within a given period.
+- Proper visualization of desk occupancy using Chart.js.
+- Fixes for navigation highlighting.
+- Resolved chart size issues for better readability.
+
+The admin dashboard now provides a clear and functional summary of key analytics, allowing administrators to track workspace utilization and revenue efficiently.
