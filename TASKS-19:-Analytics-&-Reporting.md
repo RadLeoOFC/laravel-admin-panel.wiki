@@ -92,7 +92,15 @@ A date range selection form was added to filter results dynamically.
 
 _Screenshot: **Date Filtering UI** (`date_filter.png`) — Фильтрация по дате_
 
+In March
+
 ![Date filtering UI](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20%20%20View.jpg?raw=true)
+
+In April
+
+![Date filtering UI](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20(April).jpg?raw=true)
+
+In May
 
 ![Date Filtering UI](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20%20View.jpg?raw=true)
 
