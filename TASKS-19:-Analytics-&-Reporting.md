@@ -33,28 +33,85 @@ A new controller was created: `app/Http/Controllers/Admin/DashboardController.ph
 **Code snippet for fetching key metrics:**
 
 ```php
-$totalMemberships = Membership::count();
+       // Count total memberships
+        $totalMemberships = Membership::count();
 
-$activeMemberships = Membership::where(function ($query) use ($startDate, $endDate) {
-        $query->whereBetween('start_date', [$startDate, $endDate])
-              ->orWhereBetween('end_date', [$startDate, $endDate])
-              ->orWhere(function ($q) use ($startDate, $endDate) {
-                  $q->where('start_date', '<=', $startDate)
-                    ->where('end_date', '>=', $endDate);
-              });
-    })
-    ->count();
+        // Count active memberships (memberships that are ongoing)
+        $activeMemberships = Membership::where(function ($query) use ($startDate, $endDate) {
+            $query->whereBetween('start_date', [$startDate, $endDate])
+                  ->orWhereBetween('end_date', [$startDate, $endDate])
+                  ->orWhere(function ($q) use ($startDate, $endDate) {
+                      $q->where('start_date', '<=', $startDate)
+                        ->where('end_date', '>=', $endDate);
+                  });
+        })
+        ->count();
+    
 
-$totalRevenue = Payment::whereBetween('created_at', [$startDate, $endDate])->sum('amount');
+        // Get memberships active in the selected period
+        $membershipIds = Membership::where(function ($query) use ($startDate, $endDate) {
+            $query->whereBetween('start_date', [$startDate, $endDate])
+                ->orWhereBetween('end_date', [$startDate, $endDate])
+                ->orWhere(function ($q) use ($startDate, $endDate) {
+                    $q->where('start_date', '<=', $startDate)
+                        ->where('end_date', '>=', $endDate);
+                });
+        })
+        ->pluck('id'); // Get membership IDs
+
+        // Calculate total revenue based on active memberships in the given period
+        $totalRevenue = Membership::where(function ($query) use ($startDate, $endDate) {
+            $query->whereBetween('start_date', [$startDate, $endDate])
+                ->orWhereBetween('end_date', [$startDate, $endDate])
+                ->orWhere(function ($q) use ($startDate, $endDate) {
+                    $q->where('start_date', '<=', $startDate)
+                      ->where('end_date', '>=', $endDate);
+                });
+        })
+        ->get()
+        ->sum(function ($membership) use ($startDate, $endDate) {
+            $membershipStart = Carbon::parse($membership->start_date);
+            $membershipEnd = Carbon::parse($membership->end_date);
+    
+            // Determine the actual membership period within the requested range
+            $effectiveStart = Carbon::parse($startDate)->max($membershipStart);
+            $effectiveEnd = Carbon::parse($endDate)->min($membershipEnd);
+    
+            // Check if there is no overlap at all, in which case revenue = 0
+            if ($effectiveEnd < $effectiveStart) {
+                return 0;
+            }
+    
+            // Retrieve the full membership amount paid
+            $membershipPrice = $membership->amount_paid; // Use the price from the database
+    
+            // Calculate the portion of the membership that falls within this period
+            $totalMembershipDays = $membershipStart->diffInDays($membershipEnd);
+            $filteredMembershipDays = $effectiveStart->diffInDays($effectiveEnd);
+    
+            // Proportion of the period in the full membership term
+            $proportion = $filteredMembershipDays / $totalMembershipDays;
+    
+            // Calculate revenue for this period
+            return $membershipPrice * $proportion;
+        });
 ```
 
 _Screenshot: **Dashboard Controller Code** (`dashboard_controller.png`) — Код контроллера_
 
+Total membership count
+
 ![Logic in DashboardController](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20DashboardController.jpg?raw=true)
+
+Membership activity and revenue count in Dashboard Controller
 
 ![Membership activity and revenue count in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Membership%20activity%20and%20revenue%20count%20in%20Dashboard%20Controller.jpg?raw=true)
 
+Revenue and occupied desks count in Dashboard Controller
+
 ![Revenue and occupied desks count in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Revenue%20and%20occupied%20desks%20count%20in%20%20Dashboard%20Controller.jpg?raw=true)
+
+Count memberships by type
 
 ![Logic in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20Dashboard%20Controller.jpg?raw=true)
 
@@ -66,7 +123,7 @@ A new Blade file `resources/views/admin/dashboard.blade.php` was created to disp
 
 _Screenshot: **Dashboard View** (`admin_dashboard.png`) — Визуальный вид панели администратора_
 
-![Dashboard View](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View.jpg?raw=true)
+![Dashboard View in February](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20February.jpg?raw=true)
 
 
 
@@ -94,17 +151,21 @@ A date range selection form was added to filter results dynamically.
 
 _Screenshot: **Date Filtering UI** (`date_filter.png`) — Фильтрация по дате_
 
-_In March_
+In February
 
-![Date filtering UI](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20%20%20View.jpg?raw=true)
+![Dashboard View in February](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20February.jpg?raw=true)
 
-_In April_
+In March
 
-![Date filtering UI](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20(April).jpg?raw=true)
+![Dashboard View in March](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20March.jpg?raw=true)
 
-_In May_
+In February and March
 
-![Date Filtering UI](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20%20View.jpg?raw=true)
+![Dashboard View in February and March](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20February%20and%20March.jpg?raw=true)
+
+In May
+
+![Dashboard View in May](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20May.jpg?raw=true)
 
 ***
 
