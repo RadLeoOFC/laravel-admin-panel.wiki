@@ -99,7 +99,7 @@ A new controller was created: `app/Http/Controllers/Admin/DashboardController.ph
 
 _Screenshot: Dashboard Controller Code_
 
-Total membership count
+_Total membership count_
 
 ![Logic in DashboardController](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20DashboardController.jpg?raw=true)
 
