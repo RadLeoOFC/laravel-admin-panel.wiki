@@ -199,19 +199,31 @@ var deskChart = new Chart(ctx, {
 
 _Screenshot: **Chart Display with Fixed Size** (`fixed_chart_size.png`) — Отображение диаграммы с фиксированным размером_
 
+![Chart Display with Fixed Size](https://github.com/MariaGena/Images/blob/main/task19/Chart%20Display%20with%20Fixed%20Size.jpg?raw=true)
+
 ***
 
-### 6. Fixing Navigation Issues
+### 6. Pushing the Project to GitHub
 
-The sidebar navigation was updated to highlight the active menu item when accessing `/admin/dashboard`:
+### Steps Taken:
 
-```php
-<a href="{{ route('admin.dashboard') }}" class="nav-link {{ request()->routeIs('admin.dashboard') ? 'active' : 'text-dark' }}">
-    <i class="bi bi-people"></i> Dashboard
-</a>
-```
+- Switched to the `develop` branch:
 
-_Screenshot: **Sidebar Active State Fixed** (`fixed_sidebar_active.png`) — Исправленный активный пункт в боковом меню_
+`git checkout develop`
+
+- Committed changes:
+
+`git add .`
+
+`git commit -m "Completed Stripe integration with real-time webhook handling for payment updates"`
+
+- Pushed changes to GitHub:
+
+`git push origin develop`
+
+_Screenshot: Git Push Output_  
+
+![Successful push to GitHub](https://github.com/MariaGena/Images/blob/main/task19/Successful%20push%20to%20GitHub.jpg?raw=true)
 
 ***
 
