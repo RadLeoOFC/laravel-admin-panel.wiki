@@ -18,7 +18,7 @@ use App\Http\Controllers\Admin\DashboardController;
 Route::get('/admin/dashboard', [DashboardController::class, 'index'])->name('admin.dashboard');
 ```
 
-_Screenshot: **Routes Configuration** (`routes_web.png`) — Настройки маршрутов_
+_Screenshot: Routes Configuration_
 
 ![Added routes in web.php file](https://github.com/MariaGena/Images/blob/main/task19/Added%20routes%20in%20web.php%20file.jpg?raw=true)
 
@@ -97,21 +97,21 @@ A new controller was created: `app/Http/Controllers/Admin/DashboardController.ph
         });
 ```
 
-_Screenshot: **Dashboard Controller Code** (`dashboard_controller.png`) — Код контроллера_
+_Screenshot: Dashboard Controller Code_
 
 Total membership count
 
 ![Logic in DashboardController](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20DashboardController.jpg?raw=true)
 
-Membership activity and revenue count in Dashboard Controller
+_Membership activity and revenue count in Dashboard Controller_
 
 ![Membership activity and revenue count in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Membership%20activity%20and%20revenue%20count%20in%20Dashboard%20Controller.jpg?raw=true)
 
-Revenue and occupied desks count in Dashboard Controller
+_Revenue and occupied desks count in Dashboard Controller_
 
 ![Revenue and occupied desks count in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Revenue%20and%20occupied%20desks%20count%20in%20%20Dashboard%20Controller.jpg?raw=true)
 
-Count memberships by type
+_Count memberships by type_
 
 ![Logic in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20Dashboard%20Controller.jpg?raw=true)
 
@@ -121,7 +121,7 @@ Count memberships by type
 
 A new Blade file `resources/views/admin/dashboard.blade.php` was created to display the dashboard with charts and filters.
 
-_Screenshot: **Dashboard View** (`admin_dashboard.png`) — Визуальный вид панели администратора_
+_Screenshot: Dashboard View_
 
 ![Dashboard View in February](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20February.jpg?raw=true)
 
@@ -149,21 +149,21 @@ A date range selection form was added to filter results dynamically.
 </form>
 ```
 
-_Screenshot: **Date Filtering UI** (`date_filter.png`) — Фильтрация по дате_
+_Screenshot: Date Filtering UI_
 
-In February
+_In February_
 
 ![Dashboard View in February](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20February.jpg?raw=true)
 
-In March
+_In March_
 
 ![Dashboard View in March](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20March.jpg?raw=true)
 
-In February and March
+_In February and March_
 
 ![Dashboard View in February and March](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20February%20and%20March.jpg?raw=true)
 
-In May
+_In May_
 
 ![Dashboard View in May](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20May.jpg?raw=true)
 
@@ -197,7 +197,7 @@ var deskChart = new Chart(ctx, {
 });
 ```
 
-_Screenshot: **Chart Display with Fixed Size** (`fixed_chart_size.png`) — Отображение диаграммы с фиксированным размером_
+_Screenshot: Chart Display with Fixed Size_
 
 ![Chart Display with Fixed Size](https://github.com/MariaGena/Images/blob/main/task19/Chart%20Display%20with%20Fixed%20Size.jpg?raw=true)
 
