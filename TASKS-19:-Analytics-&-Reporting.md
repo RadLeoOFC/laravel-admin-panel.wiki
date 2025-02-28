@@ -52,7 +52,9 @@ _Screenshot: **Dashboard Controller Code** (`dashboard_controller.png`) — Ко
 
 ![Logic in DashboardController](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20DashboardController.jpg?raw=true)
 
-![Logic in DashboardController](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20DashboardController...jpg?raw=true)
+![Membership activity and revenue count in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Membership%20activity%20and%20revenue%20count%20in%20Dashboard%20Controller.jpg?raw=true)
+
+![Revenue and occupied desks count in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Revenue%20and%20occupied%20desks%20count%20in%20Dashboard%20Controller.jpg?raw=true)
 
 ![Logic in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20Dashboard%20Controller.jpg?raw=true)
 
