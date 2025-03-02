@@ -153,19 +153,15 @@ _Screenshot: Date Filtering UI_
 
 _In February_
 
-![Dashboard View in February](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20February.jpg?raw=true)
+![Dashboard View in second part of February](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20second%20part%20of%20February.jpg?raw=true)
 
 _In March_
 
-![Dashboard View in March](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20March.jpg?raw=true)
+![Dashboard View in start of March](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20start%20of%20March.jpg?raw=true)
 
 _In February and March_
 
-![Dashboard View in February and March](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20February%20and%20March.jpg?raw=true)
-
-_In May_
-
-![Dashboard View in May](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20in%20May.jpg?raw=true)
+![Dashboard View in February and March](https://github.com/MariaGena/Images/blob/main/task19/Dashboard%20View%20%20in%20%20February%20and%20March.jpg?raw=true)
 
 ***
 
