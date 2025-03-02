@@ -105,11 +105,7 @@ _Total membership count_
 
 _Membership activity and revenue count in Dashboard Controller_
 
-![Membership activity and revenue count in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Membership%20activity%20and%20revenue%20count%20in%20Dashboard%20Controller.jpg?raw=true)
-
-_Revenue and occupied desks count in Dashboard Controller_
-
-![Revenue and occupied desks count in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Revenue%20and%20occupied%20desks%20count%20in%20%20Dashboard%20Controller.jpg?raw=true)
+![Logic in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Logic%20%20in%20%20Dashboard%20Controller.jpg?raw=true)
 
 _Count memberships by type_
 
