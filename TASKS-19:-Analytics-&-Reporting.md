@@ -103,7 +103,7 @@ _Total membership count_
 
 ![Logic in DashboardController](https://github.com/MariaGena/Images/blob/main/task19/Logic%20in%20DashboardController.jpg?raw=true)
 
-_Membership activity and revenue count in Dashboard Controller_
+_Membership activity, revenue and desk occupancy count in Dashboard Controller_
 
 ![Logic in Dashboard Controller](https://github.com/MariaGena/Images/blob/main/task19/Logic%20%20in%20%20Dashboard%20Controller.jpg?raw=true)
 
