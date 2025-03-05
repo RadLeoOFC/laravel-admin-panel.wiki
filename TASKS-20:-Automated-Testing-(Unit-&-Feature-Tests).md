@@ -49,9 +49,7 @@ public function test_membership_belongs_to_user()
 }
 ```
 
-_**Screenshot: Relationship Test (`тест-связи-моделей.png` / `model-relationship-test.png`)**_
 
-![Model relationship test](https://github.com/MariaGena/Images/blob/main/task20/Membrship%20test%20belongs%20to%20user%20and%20cannot%20create%20membership%20when%20booked.jpg?raw=true)
 
 #### 2.2. Testing Availability Logic (No Double-Booking)
 A unit test was implemented to ensure that **double-booking of a desk is not possible**:
@@ -78,7 +76,9 @@ public function test_desk_cannot_be_double_booked()
 }
 ```
 
-_**Screenshot: Availability Test (`тест-доступности.png` / `availability-test.png`)**_
+_**Screenshot: Relationship & Availability Tests**_
+
+![Model relationship test](https://github.com/MariaGena/Images/blob/main/task20/Membrship%20test%20belongs%20to%20user%20and%20cannot%20create%20membership%20when%20booked.jpg?raw=true)
 
 ***
 
