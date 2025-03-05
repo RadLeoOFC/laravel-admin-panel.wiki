@@ -12,6 +12,7 @@ Before writing tests, the testing environment was configured. The `.env.testing`
 
 _**Screenshot: Environment Setup (`установка-pest.png` / `installing-pest.png`)**_
 
+![running tests](https://github.com/MariaGena/Images/blob/main/task20/test%20run.jpg?raw=true)
 To verify the setup, a test run was performed using the command:
 
 ```bash
