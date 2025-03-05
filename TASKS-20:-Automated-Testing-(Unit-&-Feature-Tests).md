@@ -129,23 +129,38 @@ _**Screenshot: Role Access Test (`тест-ролевого-доступа.png` 
 GitHub Actions was configured to automatically run tests on every push and pull request. A workflow file `.github/workflows/tests.yml` was created:
 
 ```yaml
-name: Run Tests
+name: Run Laravel Tests
 
 on: [push, pull_request]
 
 jobs:
   test:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v3
+      - name: Checkout code
+        uses: actions/checkout@v3
+
       - name: Set up PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.1'
+          php-version: 8.2
+
       - name: Install dependencies
-        run: composer install --prefer-dist
+        run: composer install --prefer-dist --no-progress --no-suggest
+
+      - name: Copy environment file
+        run: cp .env.example .env
+
+      - name: Generate application key
+        run: php artisan key:generate
+
+      - name: Run migrations
+        run: php artisan migrate --env=testing
+
       - name: Run tests
         run: php artisan test
+
 ```
 
 _**Screenshot: CI Test Execution (`ci-тесты.png` / `ci-tests.png`)**_
