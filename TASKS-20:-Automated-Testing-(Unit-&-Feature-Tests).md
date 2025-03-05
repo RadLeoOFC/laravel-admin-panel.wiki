@@ -3,6 +3,15 @@
 ## Objective
 The goal of this task was to improve the reliability of the codebase by implementing **PHPUnit** and **Pest** tests for critical features such as **desk booking, membership creation, and payment flow**. Additionally, **Continuous Integration (CI)** was configured to ensure that tests run automatically on every push and pull request.
 
+```
+php -v
+composer -V
+mysql --version
+git --version
+php artisan --version
+laravel --version
+```
+
 ***
 
 ## Task Execution
