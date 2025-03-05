@@ -110,6 +110,8 @@ public function test_only_admin_can_access_admin_routes()
 
 _**Screenshot: Role Access Test (`тест-ролевого-доступа.png` / `role-access-test.png`)**_
 
+![Role access test](https://github.com/MariaGena/Images/blob/main/task20/Role%20access%20test.jpg?raw=true)
+
 ***
 
 ### 4. Continuous Integration (CI) Setup
