@@ -11,6 +11,7 @@ git --version
 php artisan --version
 laravel --version
 ```
+![Project settings](https://github.com/MariaGena/Images/blob/main/task20/Project%20settings.jpg?raw=true)
 
 ***
 
