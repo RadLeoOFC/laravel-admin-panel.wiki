@@ -76,7 +76,7 @@ public function test_desk_cannot_be_double_booked()
 }
 ```
 
-_**Screenshot: Relationship & Availability Tests**_
+_Screenshot: Relationship & Availability Tests_
 
 ![Model relationship test](https://github.com/MariaGena/Images/blob/main/task20/Membrship%20test%20belongs%20to%20user%20and%20cannot%20create%20membership%20when%20booked.jpg?raw=true)
 
@@ -102,7 +102,7 @@ public function test_membership_creation_via_api()
 }
 ```
 
-_**Screenshot: Membership API Test (`тест-api-членство.png` / `membership-api-test.png`)**_
+_Screenshot: Membership API Test (`тест-api-членство.png` / `membership-api-test.png`)_
 
 #### 3.2. Testing Role-Based Access Control
 A feature test was implemented to verify that only administrators can access certain routes:
@@ -118,7 +118,7 @@ public function test_only_admin_can_access_admin_routes()
 }
 ```
 
-_**Screenshot: Role Access Test (`тест-ролевого-доступа.png` / `role-access-test.png`)**_
+_Screenshot: Role Access Test_
 
 ![Role access test](https://github.com/MariaGena/Images/blob/main/task20/Role%20access%20test.jpg?raw=true)
 
@@ -163,19 +163,19 @@ jobs:
 
 ```
 
-_**Screenshot: CI Test Execution (`ci-тесты.png` / `ci-tests.png`)**_
+_Screenshot: CI Test Execution_
 
 ![ci-tests](https://github.com/MariaGena/Images/blob/main/task20/ci-tests.jpg?raw=true)
 
-Ci-tests started
+_CI-tests started_
 
 ![ci-tests](https://github.com/MariaGena/Images/blob/main/task20/ci-tests%20started.jpg?raw=true)
 
-Ci-tests continued
+_CI-tests continued_
 
 ![ci-tests](https://github.com/MariaGena/Images/blob/main/task20/ci-tests%20continued.jpg?raw=true)
 
-Ci-tests ended
+_CI-tests ended_
 
 ![ci-tests](https://github.com/MariaGena/Images/blob/main/task20/ci-tests%20ended.jpg?raw=true)
 
