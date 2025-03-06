@@ -101,8 +101,6 @@ public function test_membership_creation_via_api()
 }
 ```
 
-_Screenshot: Membership API Test (`тест-api-членство.png` / `membership-api-test.png`)_
-
 #### 3.2. Testing Role-Based Access Control
 A feature test was implemented to verify that only administrators can access certain routes:
 
