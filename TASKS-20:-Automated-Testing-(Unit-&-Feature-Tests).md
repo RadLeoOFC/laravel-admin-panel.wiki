@@ -167,9 +167,15 @@ _**Screenshot: CI Test Execution (`ci-тесты.png` / `ci-tests.png`)**_
 
 ![ci-tests](https://github.com/MariaGena/Images/blob/main/task20/ci-tests.jpg?raw=true)
 
+ci-tests started
+
 ![ci-tests](https://github.com/MariaGena/Images/blob/main/task20/ci-tests%20started.jpg?raw=true)
 
+ci-tests continued
+
 ![ci-tests](https://github.com/MariaGena/Images/blob/main/task20/ci-tests%20continued.jpg?raw=true)
+
+ci-tests ended
 
 ![ci-tests](https://github.com/MariaGena/Images/blob/main/task20/ci-tests%20ended.jpg?raw=true)
 
