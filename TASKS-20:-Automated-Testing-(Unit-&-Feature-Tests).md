@@ -87,32 +87,79 @@ _Screenshot: Relationship & Availability Tests_
 A feature test was written to verify that membership creation via an API request works as expected:
 
 ```php
-public function test_membership_creation_via_api()
-{
-    $user = User::factory()->create();
+    public function test_user_can_create_own_membership()
+    {
+        $user = User::factory()->create(['role' => 'user']);
+        $desk = Desk::factory()->create();
 
-    $response = $this->actingAs($user)->postJson('/api/memberships', [
-        'plan' => 'premium',
-        'start_date' => now()->toDateString(),
-    ]);
+        $response = $this->actingAs($user, 'sanctum')->postJson('/api/v1/memberships', [
+            'user_id' => $user->id, // Creating membership for oneself
+            'desk_id' => $desk->id,
+            'membership_type' => 'monthly',
+            'start_date' => now()->toDateString(),
+            'end_date' => now()->addMonth()->toDateString(),
+            'price' => 200.00,
+        ]);
 
-    $response->assertStatus(201);
-    $this->assertDatabaseHas('memberships', ['plan' => 'premium']);
-}
+        $response->assertStatus(201);
+        $this->assertDatabaseHas('memberships', ['user_id' => $user->id, 'desk_id' => $desk->id]);
+    }
 ```
 
 #### 3.2. Testing Role-Based Access Control
 A feature test was implemented to verify that only administrators can access certain routes:
 
 ```php
-public function test_only_admin_can_access_admin_routes()
-{
-    $admin = User::factory()->create(['role' => 'admin']);
-    $user = User::factory()->create(['role' => 'user']);
+    public function test_user_cannot_delete_paid_membership()
+    {
+        $user = User::factory()->create(['role' => 'user']);
+        $membership = Membership::factory()->create([
+            'user_id' => $user->id,
+            'amount_paid' => 100, // Paid
+            'payment_status' => 'paid', // Paid status
+        ]);
+    
+        $response = $this->actingAs($user, 'sanctum')->deleteJson("/api/v1/memberships/{$membership->id}");
+    
+        $response->assertStatus(403); // Access denied
+    }    
 
-    $this->actingAs($admin)->get('/admin/dashboard')->assertStatus(200);
-    $this->actingAs($user)->get('/admin/dashboard')->assertStatus(403);
-}
+    public function test_user_cannot_delete_others_membership()
+    {
+        $user = User::factory()->create(['role' => 'user']);
+        $otherUser = User::factory()->create();
+        $membership = Membership::factory()->create(['user_id' => $otherUser->id, 'price' => 0]); // Another user's membership
+
+        $response = $this->actingAs($user, 'sanctum')->deleteJson("/api/v1/memberships/{$membership->id}");
+
+        $response->assertStatus(403); // Access denied
+    }
+
+    public function test_admin_can_delete_any_membership()
+    {
+        $admin = User::factory()->create(['role' => 'admin']);
+    
+        // **Creating paid and unpaid memberships**
+        $paidMembership = Membership::factory()->create([
+            'amount_paid' => 100, 
+            'payment_status' => 'paid'
+        ]);
+    
+        $unpaidMembership = Membership::factory()->create([
+            'amount_paid' => 0, 
+            'payment_status' => 'pending'
+        ]);
+    
+        // **Admin deletes unpaid membership**
+        $responseUnpaid = $this->actingAs($admin, 'sanctum')->deleteJson("/api/v1/memberships/{$unpaidMembership->id}");
+        $responseUnpaid->assertStatus(204);
+        $this->assertDatabaseMissing('memberships', ['id' => $unpaidMembership->id]);
+    
+        // **Admin deletes paid membership**
+        $responsePaid = $this->actingAs($admin, 'sanctum')->deleteJson("/api/v1/memberships/{$paidMembership->id}");
+        $responsePaid->assertStatus(204);
+        $this->assertDatabaseMissing('memberships', ['id' => $paidMembership->id]);
+    } 
 ```
 
 _Screenshot: Role Access Test_
