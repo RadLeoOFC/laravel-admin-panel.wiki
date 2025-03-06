@@ -20,7 +20,7 @@ laravel --version
 ### 1. Setting Up the Testing Environment
 Before writing tests, the testing environment was configured. The `.env.testing` file was updated to ensure that the application uses a separate database (`test_database`) during test execution.
 
-_**Screenshot: Environment Setup (`установка-pest.png` / `installing-pest.png`)**_
+_Screenshot: Environment Setup_
 
 ![running tests](https://github.com/MariaGena/Images/blob/main/task20/test%20run.jpg?raw=true)
 To verify the setup, a test run was performed using the command:
@@ -29,7 +29,7 @@ To verify the setup, a test run was performed using the command:
 php artisan test
 ```
 
-_**Screenshot: Initial Test Execution (`запуск-тестов.png` / `running-tests.png`)**_
+_Screenshot: Initial Test Execution_
 
 ***
 
