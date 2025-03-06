@@ -38,14 +38,18 @@ _Screenshot: Initial Test Execution_
 A unit test was created to verify that a **Membership** belongs to a **User**:
 
 ```php
-public function test_membership_belongs_to_user()
-{
-    $user = User::factory()->create();
-    $membership = Membership::factory()->create(['user_id' => $user->id]);
+    public function test_membership_belongs_to_user()
+    {
+        // Creating a user
+        $user = User::factory()->create();
 
-    $this->assertInstanceOf(User::class, $membership->user);
-    $this->assertEquals($user->id, $membership->user->id);
-}
+        // Creating a membership related to the user
+        $membership = Membership::factory()->create(['user_id' => $user->id]);
+
+        // Checking if the relationship is working
+        $this->assertInstanceOf(User::class, $membership->user);
+        $this->assertEquals($user->id, $membership->user->id);
+    }
 ```
 
 
@@ -54,25 +58,47 @@ public function test_membership_belongs_to_user()
 A unit test was implemented to ensure that **double-booking of a desk is not possible**:
 
 ```php
-public function test_desk_cannot_be_double_booked()
-{
-    $user = User::factory()->create();
-    $desk = Desk::factory()->create();
+    public function test_cannot_create_membership_when_desk_is_already_booked()
+    {
+        // Create two users
+        $user1 = User::factory()->create();
+        $user2 = User::factory()->create();
 
-    Booking::factory()->create([
-        'user_id' => $user->id,
-        'desk_id' => $desk->id,
-        'date' => now()->toDateString(),
-    ]);
+        // Create a desk
+        $desk = Desk::factory()->create(['status' => 'available']);
 
-    $this->expectException(\Exception::class);
+        // The first user books the desk
+        $this->actingAs($user1)->post(route('memberships.store'), [
+            'user_id' => $user1->id,
+            'desk_id' => $desk->id,
+            'membership_type' => 'monthly',
+            'start_date' => now()->toDateString(),
+            'end_date' => now()->addMonth()->toDateString(),
+            'price' => 200
+        ])->assertRedirect(route('memberships.index'));
 
-    Booking::factory()->create([
-        'user_id' => $user->id,
-        'desk_id' => $desk->id,
-        'date' => now()->toDateString(),
-    ]);
-}
+        // Verify that the membership has been added
+        $this->assertDatabaseHas('memberships', [
+            'user_id' => $user1->id,
+            'desk_id' => $desk->id,
+        ]);
+
+        // The second user tries to book the same desk
+        $response = $this->actingAs($user2)->post(route('memberships.store'), [
+            'user_id' => $user2->id,
+            'desk_id' => $desk->id,
+            'membership_type' => 'monthly',
+            'start_date' => now()->toDateString(),
+            'end_date' => now()->addMonth()->toDateString(),
+            'price' => 200
+        ]);
+
+        // Expect a redirect back to the form with an error message
+        $response->assertSessionHasErrors();
+
+        // Ensure that there is only ONE membership for this desk in the database
+        $this->assertEquals(1, Membership::where('desk_id', $desk->id)->count());
+    }
 ```
 
 _Screenshot: Relationship & Availability Tests_
