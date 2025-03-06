@@ -20,9 +20,6 @@ laravel --version
 ### 1. Setting Up the Testing Environment
 Before writing tests, the testing environment was configured. The `.env.testing` file was updated to ensure that the application uses a separate database (`test_database`) during test execution.
 
-_Screenshot: Environment Setup_
-
-
 To verify the setup, a test run was performed using the command:
 
 ```bash
