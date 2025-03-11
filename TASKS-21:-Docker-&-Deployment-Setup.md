@@ -25,6 +25,8 @@ _Скриншот: Терминал с результатом команды `do
 
 ![Docker Containers Running](path_to_docker_ps_screenshot.png)
 
+![Docker containers running](https://github.com/MariaGena/Images/blob/main/task21/running_containers.jpg?raw=true)
+
 ***
 
 ## 2. Setting Up Environment Variables
@@ -38,6 +40,8 @@ _Screenshot: Displaying `.env` file with database credentials._
 _Скриншот: Файл `.env`, где указаны настройки базы данных._
 
 ![Environment Variables](path_to_env_file_screenshot.png)
+
+![env_database_config](https://github.com/MariaGena/Images/blob/main/task21/env_database_config.jpg?raw=true)
 
 ***
 
