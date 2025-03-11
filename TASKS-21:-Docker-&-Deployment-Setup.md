@@ -20,30 +20,29 @@ A `Dockerfile` and `docker-compose.yml` have been created to set up Laravel, MyS
 - **Set up MySQL and Nginx** in the `docker-compose.yml` file.
 - **Configured volumes** to persist data.
 
-Dockerfile
+_Dockerfile_
 
 ![Dockerfile](https://github.com/MariaGena/Images/blob/main/task21/Dockerfile.jpg?raw=true)
 
-docker-compose.yml file
+_docker-compose.yml file_
 
 ![docker-compose.yml file](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.yml%20file.jpg?raw=true)
 
 ![docker-compose.yml file](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.yml-2.jpg?raw=true)
 
-nginx_config file
+_nginx_config file_
 
 ![nginx_config](https://github.com/MariaGena/Images/blob/main/task21/nginx_config.jpg?raw=true)
 
-supervisord_config file
+_supervisord_config file_
 
 ![supervisort_config](https://github.com/MariaGena/Images/blob/main/task21/supervisort_config.jpg?raw=true)
 
-docker build
+_docker build_
 
 ![docker build](https://github.com/MariaGena/Images/blob/main/task21/docker%20build.jpg?raw=true)
 
 _Screenshot: Terminal output showing running containers after using `docker-compose up -d`._  
-_Скриншот: Терминал с результатом команды `docker-compose up -d`._
 
 ![Docker Containers Running](path_to_docker_ps_screenshot.png)
 
@@ -59,7 +58,6 @@ The `.env` file was configured to work seamlessly with Docker environment variab
 - **Ensured database credentials** are correctly loaded from the `.env` file.
 
 _Screenshot: Displaying `.env` file with database credentials._  
-_Скриншот: Файл `.env`, где указаны настройки базы данных._
 
 ![Environment Variables](path_to_env_file_screenshot.png)
 
@@ -75,7 +73,6 @@ To handle different environments, separate Docker Compose files were created:
 - `docker-compose.prod.yml` – optimized for production with security and performance improvements.
 
 _Screenshot: Terminal showing different Docker Compose files._  
-_Скриншот: Терминал с `docker-compose.dev.yml` и `docker-compose.prod.yml`._
 
 ![Docker Compose Files](path_to_docker_compose_files_screenshot.png)
 
@@ -92,14 +89,12 @@ The Laravel application was deployed to an AWS EC2 instance using Docker. The fo
 5. **Fixed permission issues** for Laravel storage and cache directories.
 
 _Screenshot: AWS EC2 instance with running containers._  
-_Скриншот: Сервер AWS EC2 с запущенными контейнерами._
 
 ![AWC EC2 instance with running containers](https://github.com/MariaGena/Images/blob/main/task21/Running%20containers%20on%20server.jpg?raw=true)
 
 ![AWS Deployment](path_to_aws_instance_screenshot.png)
 
 _Screenshot: Laravel application running on AWS._  
-_Скриншот: Работающее приложение Laravel на AWS._
 
 ![Laravel on AWS](path_to_laravel_running_screenshot.png)
 
