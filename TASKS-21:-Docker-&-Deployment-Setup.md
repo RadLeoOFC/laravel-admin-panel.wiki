@@ -85,8 +85,8 @@ The application is deployed and accessible at:
 
 **Admin Login Credentials:**
 
-- Email (Username): admin@example.com
-- Password: password
+- Email (Username): `admin@example.com`
+- Password: `password`
 
 These credentials can be used to log in as an administrator and manage the application.
 
