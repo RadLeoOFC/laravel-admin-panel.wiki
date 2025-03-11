@@ -20,6 +20,18 @@ A `Dockerfile` and `docker-compose.yml` have been created to set up Laravel, MyS
 - **Set up MySQL and Nginx** in the `docker-compose.yml` file.
 - **Configured volumes** to persist data.
 
+![Dockerfile](https://github.com/MariaGena/Images/blob/main/task21/Dockerfile.jpg?raw=true)
+
+![docker-compose.yml file](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.yml%20file.jpg?raw=true)
+
+![docker-compose.yml file](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.yml-2.jpg?raw=true)
+
+![nginx_config](https://github.com/MariaGena/Images/blob/main/task21/nginx_config.jpg?raw=true)
+
+![supervisort_config](https://github.com/MariaGena/Images/blob/main/task21/supervisort_config.jpg?raw=true)
+
+![docker build](https://github.com/MariaGena/Images/blob/main/task21/docker%20build.jpg?raw=true)
+
 _Screenshot: Terminal output showing running containers after using `docker-compose up -d`._  
 _Скриншот: Терминал с результатом команды `docker-compose up -d`._
 
