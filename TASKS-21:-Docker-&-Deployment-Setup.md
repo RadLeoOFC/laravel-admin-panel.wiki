@@ -90,6 +90,10 @@ The application is deployed and accessible at:
 
 These credentials can be used to log in as an administrator and manage the application.
 
+
+
+***
+
 ## Conclusion
 
 The Laravel application has been successfully containerized and deployed using Docker and AWS EC2. The environment is now more scalable and mirrors a production setup. Key takeaways from this process:
