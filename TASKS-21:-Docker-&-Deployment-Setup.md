@@ -77,6 +77,19 @@ _Скриншот: Работающее приложение Laravel на AWS._
 
 ***
 
+## 5. Admin Credentials for the Application on AWS Server
+
+The application is deployed and accessible at:
+
+**URL:** http://13.51.156.86:8080/memberships
+
+**Admin Login Credentials:**
+
+- Email (Username): admin@example.com
+- Password: password
+
+These credentials can be used to log in as an administrator and manage the application.
+
 ## Conclusion
 
 The Laravel application has been successfully containerized and deployed using Docker and AWS EC2. The environment is now more scalable and mirrors a production setup. Key takeaways from this process:
