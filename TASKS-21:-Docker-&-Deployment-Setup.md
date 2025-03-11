@@ -38,6 +38,8 @@ supervisord_config file
 
 ![supervisort_config](https://github.com/MariaGena/Images/blob/main/task21/supervisort_config.jpg?raw=true)
 
+docker build
+
 ![docker build](https://github.com/MariaGena/Images/blob/main/task21/docker%20build.jpg?raw=true)
 
 _Screenshot: Terminal output showing running containers after using `docker-compose up -d`._  
