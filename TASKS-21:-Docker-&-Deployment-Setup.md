@@ -94,6 +94,8 @@ The Laravel application was deployed to an AWS EC2 instance using Docker. The fo
 _Screenshot: AWS EC2 instance with running containers._  
 _Скриншот: Сервер AWS EC2 с запущенными контейнерами._
 
+![AWC EC2 instance with running containers](https://github.com/MariaGena/Images/blob/main/task21/Running%20containers%20on%20server.jpg?raw=true)
+
 ![AWS Deployment](path_to_aws_instance_screenshot.png)
 
 _Screenshot: Laravel application running on AWS._  
