@@ -72,13 +72,21 @@ To handle different environments, separate Docker Compose files were created:
 - `docker-compose.dev.yml` – used for local development with debugging enabled.
 - `docker-compose.prod.yml` – optimized for production with security and performance improvements.
 
-_Screenshot: Terminal showing different Docker Compose files._  
+_Screenshot: Terminal showing different Docker Compose files._ 
+
+docker-compose.dev.yml 
 
 ![Docker-compose.dev.yml file code](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.dev.yml%20file.jpg?raw=true)
 
+docker-compose.prod.yml 
+
 ![docker-compose.prod.yml file](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.prod.yml%20file.jpg?raw=true)
 
+nginx_dev_config file
+
 ![nginx_default_dev_config file](https://github.com/MariaGena/Images/blob/main/task21/nginx_default_dev_config%20file.jpg?raw=true)
+
+nginx_prod_config file
 
 ![nginx default prod config file](https://github.com/MariaGena/Images/blob/main/task21/nginx_default_prod_config%20file.jpg?raw=true)
 
