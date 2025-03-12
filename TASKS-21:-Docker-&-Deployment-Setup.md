@@ -96,6 +96,12 @@ nginx_prod_config file
 
 ![nginx default prod config file](https://github.com/MariaGena/Images/blob/main/task21/nginx_default_prod_config%20file.jpg?raw=true)
 
+Launching a local development environment
+
+![Launching a local development environment](https://github.com/MariaGena/Images/blob/main/task21/docker-compose%20-f%20docker-compose.dev.yml%20up%20-d%20--build.jpg?raw=true)
+
+![Launching a local development environment](https://github.com/MariaGena/Images/blob/main/task21/docker-compose%20-f%20docker-compose.dev.yml%20up%20-d%20%20--build.jpg?raw=true)
+
 ***
 
 ## 4. Deploying to AWS
