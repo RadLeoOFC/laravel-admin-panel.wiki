@@ -94,8 +94,6 @@ _Screenshot: AWS EC2 instance with running containers._
 
 ![AWC EC2 instance with running containers](https://github.com/MariaGena/Images/blob/main/task21/Running%20containers%20on%20server.jpg?raw=true)
 
-![AWS Deployment](path_to_aws_instance_screenshot.png)
-
 _Screenshot: Laravel application running on AWS._  
 
 ![Laravel on AWS](https://github.com/MariaGena/Images/blob/main/task21/Laravel%20on%20AWS.jpg?raw=true)
