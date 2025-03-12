@@ -74,13 +74,19 @@ To handle different environments, separate Docker Compose files were created:
 
 _Screenshot: Terminal showing different Docker Compose files._ 
 
+![Docker-compose.dev.yml](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.dev.yml%20file%20code.jpg?raw=true)
+
 docker-compose.dev.yml 
 
 ![Docker-compose.dev.yml file code](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.dev.yml%20file.jpg?raw=true)
 
+![docker-compose.dev.yml file](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.dev.yml%20file%20code.jpg?raw=true)
+
 docker-compose.prod.yml 
 
 ![docker-compose.prod.yml file](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.prod.yml%20file.jpg?raw=true)
+
+![docker-compose.prod.yml file](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.prod.yml%20file%20code.jpg?raw=true)
 
 nginx_dev_config file
 
