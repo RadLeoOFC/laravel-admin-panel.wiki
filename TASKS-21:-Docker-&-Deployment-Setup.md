@@ -106,8 +106,9 @@ The application is deployed and accessible at:
 
 **URL:** 
 
-- http://13.51.156.86:8080/register
-- http://13.51.156.86:8080/memberships
+http://13.51.156.86:8080/register
+
+http://13.51.156.86:8080/memberships
 
 **Admin Login Credentials:**
 
