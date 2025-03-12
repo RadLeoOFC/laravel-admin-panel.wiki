@@ -78,6 +78,10 @@ _Screenshot: Terminal showing different Docker Compose files._
 
 ![docker-compose.prod.yml file](https://github.com/MariaGena/Images/blob/main/task21/docker-compose.prod.yml%20file.jpg?raw=true)
 
+![nginx_default_dev_config file](https://github.com/MariaGena/Images/blob/main/task21/nginx_default_dev_config%20file.jpg?raw=true)
+
+![nginx default prod config file](https://github.com/MariaGena/Images/blob/main/task21/nginx_default_prod_config%20file.jpg?raw=true)
+
 ***
 
 ## 4. Deploying to AWS
