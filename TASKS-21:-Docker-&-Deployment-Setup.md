@@ -98,7 +98,7 @@ _Screenshot: AWS EC2 instance with running containers._
 
 _Screenshot: Laravel application running on AWS._  
 
-![Laravel on AWS](path_to_laravel_running_screenshot.png)
+![Laravel on AWS](https://github.com/MariaGena/Images/blob/main/task21/Laravel%20on%20AWS.jpg?raw=true)
 
 ***
 
