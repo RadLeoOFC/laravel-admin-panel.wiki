@@ -142,7 +142,6 @@ http://13.51.156.86:8080/memberships
 These credentials can be used to log in as an administrator and manage the application.
 
 
-
 ***
 
 ## Conclusion
@@ -156,3 +155,6 @@ The Laravel application has been successfully containerized and deployed using D
 
 Further improvements can include using a **CI/CD pipeline** to automate deployments and **adding monitoring tools** for better observability.
 
+_Final Screenshot: Push to GitHub with commit message_
+
+![Successful push to GitHub](https://github.com/MariaGena/Images/blob/main/task21/Successful%20push%20to%20GitHub.jpg?raw=true)
